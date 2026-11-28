@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-28T01:52:38.071845-03:00",
+  "atualizado_em": "2026-11-28T10:42:49.806979-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -48,85 +48,22 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "GREEN SEPETIBA",
-      "data": "27/11/2026",
-      "hora": "04:23",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH103",
-      "situacao": "BARRA IMP."
-    },
-    {
-      "navio": "STAR ISFJORD",
-      "data": "28/11/2026",
-      "hora": "06:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SKANDI ACU",
-      "data": "28/11/2026",
-      "hora": "06:30",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX906",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "REVENGER",
-      "data": "28/11/2026",
-      "hora": "07:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "STAR LOUISIANA",
-      "data": "28/11/2026",
-      "hora": "09:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH102",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "WINDERMERE",
-      "data": "28/11/2026",
-      "hora": "11:59",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX201",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "SOTKA",
       "data": "28/11/2026",
-      "hora": "11:59",
+      "hora": "11:40",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX202",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
-      "navio": "VORIAS",
+      "navio": "V BROS",
       "data": "28/11/2026",
-      "hora": "12:30",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX207",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "DIADEMA",
-      "data": "28/11/2026",
-      "hora": "13:30",
+      "hora": "12:40",
       "tipo": "ENTRADA",
       "porto": "VIX",
-      "berco": "VIX207",
-      "situacao": "PREVISTA"
+      "berco": "VIX202",
+      "situacao": "MARCADA"
     },
     {
       "navio": "SEVEN SUN",
@@ -138,39 +75,39 @@
       "situacao": "MARCADA"
     },
     {
+      "navio": "VORIAS",
+      "data": "28/11/2026",
+      "hora": "14:40",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX207",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "DIADEMA",
+      "data": "28/11/2026",
+      "hora": "15:40",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX207",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "MAERSK KATALIN",
       "data": "28/11/2026",
-      "hora": "14:00",
+      "hora": "15:40",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX905",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "V BROS",
-      "data": "28/11/2026",
-      "hora": "14:30",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX202",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "GREEN GUANGZHOU",
-      "data": "28/11/2026",
-      "hora": "15:37",
+      "navio": "WINDERMERE",
+      "data": "29/11/2026",
+      "hora": "00:36",
       "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH101",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "STAR ISFJORD",
-      "data": "28/11/2026",
-      "hora": "16:40",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH102",
+      "porto": "VIX",
+      "berco": "VIX201",
       "situacao": "PREVISTA"
     },
     {
@@ -180,6 +117,15 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX204",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "GREEN GUANGZHOU",
+      "data": "29/11/2026",
+      "hora": "12:00",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH101",
       "situacao": "PREVISTA"
     },
     {
@@ -198,6 +144,15 @@
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "STAR ISFJORD",
+      "data": "29/11/2026",
+      "hora": "16:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH102",
       "situacao": "PREVISTA"
     },
     {
