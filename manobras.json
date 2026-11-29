@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-28T23:29:19.818718-03:00",
+  "atualizado_em": "2026-11-29T07:27:49.238159-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -64,24 +64,6 @@
       "porto": "VIX",
       "berco": "VIX202",
       "situacao": "PREVISTA"
-    },
-    {
-      "navio": "MAERSK KATALIN",
-      "data": "29/11/2026",
-      "hora": "00:36",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX905",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "WINDERMERE",
-      "data": "29/11/2026",
-      "hora": "01:45",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX201",
-      "situacao": "MARCADA"
     },
     {
       "navio": "SEAHEAVEN",
