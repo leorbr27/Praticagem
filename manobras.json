@@ -1,7 +1,25 @@
 {
-  "atualizado_em": "2026-11-28T23:16:25.711265-03:00",
+  "atualizado_em": "2026-11-28T23:29:19.818718-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
+    {
+      "navio": "REVENGER",
+      "data": "02/12/2026",
+      "hora": "04:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "JAMAICA BAY",
+      "data": "02/12/2026",
+      "hora": "05:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
     {
       "navio": "COSCO SHIPPING SINCERE",
       "data": "02/12/2026",
@@ -113,19 +131,19 @@
     {
       "navio": "PEARL ISLAND",
       "data": "30/11/2026",
-      "hora": "01:00",
+      "hora": "12:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "CLARABELLE",
+      "navio": "LEGIONY POLSKIE",
       "data": "30/11/2026",
-      "hora": "02:00",
+      "hora": "13:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
-      "berco": "PRMPS2",
+      "berco": "PRMPS1",
       "situacao": "PREVISTA"
     },
     {
