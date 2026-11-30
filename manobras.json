@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-11-29T16:01:36.004732-03:00",
+  "atualizado_em": "2026-11-29T21:51:55.090695-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
       "navio": "REVENGER",
-      "data": "02/12/2026",
+      "data": "01/12/2026",
       "hora": "04:00",
       "tipo": "SAIDA",
       "porto": "PRM",
@@ -13,7 +13,7 @@
     },
     {
       "navio": "JAMAICA BAY",
-      "data": "02/12/2026",
+      "data": "01/12/2026",
       "hora": "05:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
@@ -75,45 +75,54 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "STAR ISFJORD",
-      "data": "29/11/2026",
-      "hora": "16:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH102",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "LOG-IN PANTANAL",
-      "data": "29/11/2026",
-      "hora": "17:30",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX204",
-      "situacao": "MARCADA"
-    },
-    {
       "navio": "SEAHEAVEN",
-      "data": "30/11/2026",
-      "hora": "10:00",
+      "data": "29/11/2026",
+      "hora": "23:30",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS3",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "INDEPENDENT",
       "data": "30/11/2026",
-      "hora": "11:00",
+      "hora": "00:30",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS3",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "STAR ISFJORD",
+      "data": "30/11/2026",
+      "hora": "06:30",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH102",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "DIADEMA",
+      "data": "30/11/2026",
+      "hora": "12:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX207",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SKANDI ACU",
+      "data": "30/11/2026",
+      "hora": "12:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX906",
       "situacao": "PREVISTA"
     },
     {
       "navio": "PEARL ISLAND",
       "data": "30/11/2026",
-      "hora": "12:00",
+      "hora": "13:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS2",
@@ -122,10 +131,10 @@
     {
       "navio": "LEGIONY POLSKIE",
       "data": "30/11/2026",
-      "hora": "13:00",
+      "hora": "14:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
-      "berco": "PRMPS1",
+      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
@@ -135,6 +144,24 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX102",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "MICHIGAN HIGHWAY",
+      "data": "30/11/2026",
+      "hora": "15:30",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX207",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "LOG-IN PANTANAL",
+      "data": "30/11/2026",
+      "hora": "19:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX204",
       "situacao": "PREVISTA"
     }
   ]
