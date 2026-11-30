@@ -1,32 +1,86 @@
 {
-  "atualizado_em": "2026-11-30T06:58:10.702628-03:00",
+  "atualizado_em": "2026-11-30T19:23:50.388178-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "REVENGER",
+      "navio": "LOG-IN PANTANAL",
       "data": "01/12/2026",
-      "hora": "07:00",
+      "hora": "02:01",
       "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
+      "porto": "VIX",
+      "berco": "VIX204",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "MAERSK KATALIN",
+      "data": "01/12/2026",
+      "hora": "03:01",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX905",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "LOG-IN DISCOVERY",
+      "data": "01/12/2026",
+      "hora": "07:47",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX204",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "GREEN SEPETIBA",
+      "data": "01/12/2026",
+      "hora": "18:00",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH103",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "JAMAICA BAY",
-      "data": "01/12/2026",
-      "hora": "08:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
+      "navio": "SAGA HARDAN",
+      "data": "02/12/2026",
+      "hora": "01:08",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH101",
       "situacao": "PREVISTA"
     },
     {
       "navio": "COSCO SHIPPING SINCERE",
       "data": "02/12/2026",
-      "hora": "20:38",
+      "hora": "04:12",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX203",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "INDEPENDENT",
+      "data": "02/12/2026",
+      "hora": "15:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "NORD HELSINKI",
+      "data": "02/12/2026",
+      "hora": "16:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "STAR LOUISIANA",
+      "data": "02/12/2026",
+      "hora": "17:14",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH102",
       "situacao": "PREVISTA"
     },
     {
@@ -36,6 +90,24 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX203",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "REVENGER",
+      "data": "03/12/2026",
+      "hora": "04:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "JAMAICA BAY",
+      "data": "03/12/2026",
+      "hora": "05:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
       "situacao": "PREVISTA"
     },
     {
@@ -57,12 +129,48 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "YANGON",
+      "data": "03/12/2026",
+      "hora": "14:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX207",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "GREEN RAUMA",
+      "data": "03/12/2026",
+      "hora": "15:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH103",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "COSCO SHIPPING ZHUO YUE",
+      "data": "04/12/2026",
+      "hora": "03:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH101",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "AAL SINGAPORE",
       "data": "04/12/2026",
       "hora": "11:14",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX101",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SAGA FORTUNE",
+      "data": "04/12/2026",
+      "hora": "23:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH102",
       "situacao": "PREVISTA"
     },
     {
@@ -77,52 +185,25 @@
     {
       "navio": "DIADEMA",
       "data": "30/11/2026",
-      "hora": "12:00",
+      "hora": "20:00",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX207",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SKANDI ACU",
-      "data": "30/11/2026",
-      "hora": "12:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX906",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "H38-NHO CRUZEIRO DO SUL",
-      "data": "30/11/2026",
-      "hora": "14:20",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX102",
       "situacao": "MARCADA"
     },
     {
-      "navio": "MICHIGAN HIGHWAY",
+      "navio": "SAGA HARDAN",
       "data": "30/11/2026",
-      "hora": "15:30",
+      "hora": "21:00",
       "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX207",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "LOG-IN PANTANAL",
-      "data": "30/11/2026",
-      "hora": "19:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX204",
-      "situacao": "PREVISTA"
+      "porto": "RCH",
+      "berco": "RCH101",
+      "situacao": "MARCADA"
     },
     {
       "navio": "PEARL ISLAND",
       "data": "30/11/2026",
-      "hora": "20:00",
+      "hora": "22:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS2",
@@ -131,7 +212,7 @@
     {
       "navio": "LEGIONY POLSKIE",
       "data": "30/11/2026",
-      "hora": "21:00",
+      "hora": "23:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS2",
