@@ -1,7 +1,25 @@
 {
-  "atualizado_em": "2026-11-30T19:23:50.388178-03:00",
+  "atualizado_em": "2026-11-30T20:17:57.408043-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
+    {
+      "navio": "PEARL ISLAND",
+      "data": "01/12/2026",
+      "hora": "00:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "LEGIONY POLSKIE",
+      "data": "01/12/2026",
+      "hora": "01:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
     {
       "navio": "LOG-IN PANTANAL",
       "data": "01/12/2026",
@@ -189,7 +207,7 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX207",
-      "situacao": "MARCADA"
+      "situacao": "INICIADA"
     },
     {
       "navio": "SAGA HARDAN",
@@ -199,24 +217,6 @@
       "porto": "RCH",
       "berco": "RCH101",
       "situacao": "MARCADA"
-    },
-    {
-      "navio": "PEARL ISLAND",
-      "data": "30/11/2026",
-      "hora": "22:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "LEGIONY POLSKIE",
-      "data": "30/11/2026",
-      "hora": "23:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
     }
   ]
 }
