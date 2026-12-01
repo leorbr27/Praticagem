@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-01T07:59:18.328434-03:00",
+  "atualizado_em": "2026-12-01T08:57:16.563101-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -14,7 +14,7 @@
     {
       "navio": "REVENGER",
       "data": "01/12/2026",
-      "hora": "10:00",
+      "hora": "11:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS1",
@@ -57,24 +57,6 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "INDEPENDENT",
-      "data": "02/12/2026",
-      "hora": "15:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "NORD HELSINKI",
-      "data": "02/12/2026",
-      "hora": "16:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "STAR LOUISIANA",
       "data": "02/12/2026",
       "hora": "17:14",
@@ -84,12 +66,30 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "INDEPENDENT",
+      "data": "02/12/2026",
+      "hora": "21:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "UAL COLOGNE",
       "data": "02/12/2026",
       "hora": "21:38",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX203",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "NORD HELSINKI",
+      "data": "02/12/2026",
+      "hora": "22:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
       "situacao": "PREVISTA"
     },
     {
@@ -153,6 +153,15 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX101",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "LEGIONY POLSKIE",
+      "data": "04/12/2026",
+      "hora": "12:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
