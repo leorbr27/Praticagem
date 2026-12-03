@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-03T07:31:20.587572-03:00",
+  "atualizado_em": "2026-12-03T09:54:26.384976-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "JAMAICA BAY",
-      "data": "03/12/2026",
-      "hora": "07:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "CHIEF SEATTLE",
       "data": "03/12/2026",
