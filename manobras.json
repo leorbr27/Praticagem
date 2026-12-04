@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T12:55:47.249911-03:00",
+  "atualizado_em": "2026-12-04T14:07:20.965712-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -9,7 +9,7 @@
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH502",
-      "situacao": "MARCADA"
+      "situacao": "BARRA IMP."
     },
     {
       "navio": "LEGIONY POLSKIE",
