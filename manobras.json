@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T19:51:44.076542-03:00",
+  "atualizado_em": "2026-12-04T20:53:43.711677-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -118,6 +118,15 @@
       "porto": "RCH",
       "berco": "RCH101",
       "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SEAGEMS JADE",
+      "data": "07/12/2026",
+      "hora": "06:30",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX906",
+      "situacao": "MARCADA"
     },
     {
       "navio": "JAMAICA BAY",
