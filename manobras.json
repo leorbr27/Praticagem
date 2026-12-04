@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T14:07:20.965712-03:00",
+  "atualizado_em": "2026-12-04T19:51:44.076542-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -12,9 +12,18 @@
       "situacao": "BARRA IMP."
     },
     {
+      "navio": "COSCO SHIPPING ZHUO YUE",
+      "data": "05/12/2026",
+      "hora": "04:00",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH103",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "LEGIONY POLSKIE",
-      "data": "04/12/2026",
-      "hora": "20:00",
+      "data": "05/12/2026",
+      "hora": "06:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS2",
@@ -22,57 +31,21 @@
     },
     {
       "navio": "ETHRA GOLD",
-      "data": "04/12/2026",
-      "hora": "21:00",
+      "data": "05/12/2026",
+      "hora": "07:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "COSCO SHIPPING ZHUO YUE",
-      "data": "04/12/2026",
-      "hora": "21:00",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH103",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "GREEN RAUMA",
-      "data": "05/12/2026",
-      "hora": "02:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH103",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SKANDI ACU",
-      "data": "05/12/2026",
-      "hora": "05:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX906",
-      "situacao": "MARCADA"
-    },
-    {
       "navio": "CLOVER ACE",
       "data": "05/12/2026",
-      "hora": "06:59",
+      "hora": "10:30",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX201",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "TELEMACHUS",
-      "data": "05/12/2026",
-      "hora": "10:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "GREEN PARANAGUA",
@@ -84,30 +57,48 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "BABITONGA BAY",
-      "data": "05/12/2026",
-      "hora": "11:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "AAL SINGAPORE",
       "data": "05/12/2026",
       "hora": "11:49",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX101",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "GREEN RAUMA",
+      "data": "05/12/2026",
+      "hora": "15:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH103",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "JAMAICA BAY",
+      "navio": "SKANDI ACU",
+      "data": "05/12/2026",
+      "hora": "19:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX906",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "TELEMACHUS",
       "data": "06/12/2026",
-      "hora": "10:00",
+      "hora": "08:00",
       "tipo": "SAIDA",
       "porto": "PRM",
-      "berco": "PRMPS3",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "BABITONGA BAY",
+      "data": "06/12/2026",
+      "hora": "09:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
       "situacao": "PREVISTA"
     },
     {
@@ -120,15 +111,6 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "NORD HELSINKI",
-      "data": "06/12/2026",
-      "hora": "21:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "COSCO SHIPPING SINCERE",
       "data": "07/12/2026",
       "hora": "04:00",
@@ -138,27 +120,27 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "SAGA FORTUNE",
+      "navio": "JAMAICA BAY",
       "data": "07/12/2026",
-      "hora": "04:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH103",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SAGA FORTUNE",
-      "data": "08/12/2026",
-      "hora": "04:18",
+      "hora": "07:00",
       "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH103",
+      "porto": "PRM",
+      "berco": "PRMPS3",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "STAR LYGRA",
-      "data": "08/12/2026",
-      "hora": "05:00",
+      "navio": "NORD HELSINKI",
+      "data": "07/12/2026",
+      "hora": "08:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SPANACO ADVENTURE",
+      "data": "07/12/2026",
+      "hora": "10:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH102",
