@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-05T00:53:14.666050-03:00",
+  "atualizado_em": "2026-12-05T03:07:27.877947-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -14,11 +14,11 @@
     {
       "navio": "COSCO SHIPPING ZHUO YUE",
       "data": "05/12/2026",
-      "hora": "05:00",
+      "hora": "05:53",
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH103",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "CLOVER ACE",
