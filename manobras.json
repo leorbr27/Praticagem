@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-05T17:53:54.916251-03:00",
+  "atualizado_em": "2026-12-05T19:28:03.970497-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "GREEN PARANAGUA",
-      "data": "05/12/2026",
-      "hora": "17:00",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX204",
-      "situacao": "INICIADA"
-    },
     {
       "navio": "SKANDI ACU",
       "data": "05/12/2026",
@@ -153,7 +144,7 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX103",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "NAVIO PATRULHA MACA� - P70",
