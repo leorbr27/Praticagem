@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-05T09:41:53.312865-03:00",
+  "atualizado_em": "2026-12-05T12:34:09.115991-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "CLOVER ACE",
-      "data": "05/12/2026",
-      "hora": "10:30",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX201",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "AAL SINGAPORE",
       "data": "05/12/2026",
@@ -18,15 +9,42 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX101",
+      "situacao": "INICIADA"
+    },
+    {
+      "navio": "LEGIONY POLSKIE",
+      "data": "05/12/2026",
+      "hora": "12:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "INICIADA"
+    },
+    {
+      "navio": "ETHRA GOLD",
+      "data": "05/12/2026",
+      "hora": "13:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
       "situacao": "MARCADA"
     },
     {
       "navio": "GREEN RAUMA",
       "data": "05/12/2026",
-      "hora": "15:00",
+      "hora": "14:05",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH103",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "GREEN PARANAGUA",
+      "data": "05/12/2026",
+      "hora": "17:27",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX204",
       "situacao": "PREVISTA"
     },
     {
@@ -50,7 +68,7 @@
     {
       "navio": "LOG-IN PANTANAL",
       "data": "06/12/2026",
-      "hora": "04:00",
+      "hora": "05:00",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX203",
@@ -72,15 +90,6 @@
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "GREEN PARANAGUA",
-      "data": "06/12/2026",
-      "hora": "11:23",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX204",
       "situacao": "PREVISTA"
     },
     {
@@ -113,17 +122,8 @@
     {
       "navio": "JAMAICA BAY",
       "data": "07/12/2026",
-      "hora": "07:00",
+      "hora": "10:00",
       "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "NORD HELSINKI",
-      "data": "07/12/2026",
-      "hora": "08:00",
-      "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS3",
       "situacao": "PREVISTA"
@@ -135,6 +135,15 @@
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH102",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "NORD HELSINKI",
+      "data": "07/12/2026",
+      "hora": "11:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
       "situacao": "PREVISTA"
     },
     {
