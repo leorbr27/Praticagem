@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-06T06:39:28.314425-03:00",
+  "atualizado_em": "2026-12-06T09:26:56.128041-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "YANGON",
-      "data": "06/12/2026",
-      "hora": "11:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX207",
-      "situacao": "PREVISTA"
-    },
     {
       "navio": "COSCO SHIPPING VISION",
       "data": "06/12/2026",
@@ -57,6 +48,15 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "YANGON",
+      "data": "06/12/2026",
+      "hora": "19:36",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX207",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "GREEN RAUMA",
       "data": "06/12/2026",
       "hora": "22:00",
@@ -99,6 +99,15 @@
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "GREEN PARANAGUA",
+      "data": "07/12/2026",
+      "hora": "08:04",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX204",
       "situacao": "PREVISTA"
     },
     {
