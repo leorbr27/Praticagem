@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-06T15:13:10.156511-03:00",
+  "atualizado_em": "2026-12-06T17:50:42.995584-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -12,31 +12,13 @@
       "situacao": "MARCADA"
     },
     {
-      "navio": "STAR LOUISIANA",
-      "data": "06/12/2026",
-      "hora": "21:00",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH102",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "GREEN RAUMA",
-      "data": "06/12/2026",
-      "hora": "22:00",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH103",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "FORTE DE SAO MARCOS",
       "data": "06/12/2026",
       "hora": "22:00",
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH502",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "CHIEF SEATTLE",
@@ -50,17 +32,44 @@
     {
       "navio": "COSCO SHIPPING SINCERE",
       "data": "07/12/2026",
-      "hora": "04:00",
+      "hora": "03:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH101",
       "situacao": "PREVISTA"
     },
     {
+      "navio": "GREEN RAUMA",
+      "data": "07/12/2026",
+      "hora": "04:24",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH103",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SPANACO ADVENTURE",
+      "data": "07/12/2026",
+      "hora": "05:24",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH103",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "ETHRA GOLD",
       "data": "07/12/2026",
-      "hora": "08:00",
+      "hora": "06:00",
       "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "CETUS BOTTLENOSE",
+      "data": "07/12/2026",
+      "hora": "07:00",
+      "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS2",
       "situacao": "PREVISTA"
@@ -75,51 +84,6 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "CETUS BOTTLENOSE",
-      "data": "07/12/2026",
-      "hora": "09:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SAGA FORTUNE",
-      "data": "07/12/2026",
-      "hora": "09:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH103",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "TELEMACHUS",
-      "data": "07/12/2026",
-      "hora": "10:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SPANACO ADVENTURE",
-      "data": "07/12/2026",
-      "hora": "10:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH102",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "BABITONGA BAY",
-      "data": "07/12/2026",
-      "hora": "11:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "SEAGEMS JADE",
       "data": "07/12/2026",
       "hora": "12:55",
@@ -127,6 +91,60 @@
       "porto": "VIX",
       "berco": "VIX906",
       "situacao": "MARCADA"
+    },
+    {
+      "navio": "JAMAICA BAY",
+      "data": "07/12/2026",
+      "hora": "16:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "STAR LOUISIANA",
+      "data": "07/12/2026",
+      "hora": "16:00",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH102",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "NORD HELSINKI",
+      "data": "07/12/2026",
+      "hora": "17:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SAGA FORTUNE",
+      "data": "07/12/2026",
+      "hora": "17:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH102",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "TELEMACHUS",
+      "data": "07/12/2026",
+      "hora": "18:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "BABITONGA BAY",
+      "data": "07/12/2026",
+      "hora": "19:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
     },
     {
       "navio": "UAL COLOGNE",
@@ -140,29 +158,11 @@
     {
       "navio": "ISLAND ENFORCER",
       "data": "08/12/2026",
-      "hora": "08:00",
+      "hora": "06:00",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX103",
       "situacao": "MARCADA"
-    },
-    {
-      "navio": "JAMAICA BAY",
-      "data": "08/12/2026",
-      "hora": "10:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "NORD HELSINKI",
-      "data": "08/12/2026",
-      "hora": "11:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "PREVISTA"
     },
     {
       "navio": "NAVIO PATRULHA MACA� - P70",
