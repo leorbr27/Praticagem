@@ -1,52 +1,7 @@
 {
-  "atualizado_em": "2026-12-06T09:26:56.128041-03:00",
+  "atualizado_em": "2026-12-06T15:13:10.156511-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "COSCO SHIPPING VISION",
-      "data": "06/12/2026",
-      "hora": "11:15",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX203",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "ZI JING SONG",
-      "data": "06/12/2026",
-      "hora": "11:20",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX206",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "LOG-IN PANTANAL",
-      "data": "06/12/2026",
-      "hora": "12:20",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX203",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "FORTE DE SAO MARCOS",
-      "data": "06/12/2026",
-      "hora": "15:00",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH502",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "STAR LOUISIANA",
-      "data": "06/12/2026",
-      "hora": "18:00",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH102",
-      "situacao": "PREVISTA"
-    },
     {
       "navio": "YANGON",
       "data": "06/12/2026",
@@ -54,6 +9,15 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX207",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "STAR LOUISIANA",
+      "data": "06/12/2026",
+      "hora": "21:00",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH102",
       "situacao": "PREVISTA"
     },
     {
@@ -63,6 +27,15 @@
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH103",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "FORTE DE SAO MARCOS",
+      "data": "06/12/2026",
+      "hora": "22:00",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH502",
       "situacao": "PREVISTA"
     },
     {
@@ -82,15 +55,6 @@
       "porto": "RCH",
       "berco": "RCH101",
       "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SEAGEMS JADE",
-      "data": "07/12/2026",
-      "hora": "06:30",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX906",
-      "situacao": "MARCADA"
     },
     {
       "navio": "ETHRA GOLD",
@@ -153,6 +117,24 @@
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SEAGEMS JADE",
+      "data": "07/12/2026",
+      "hora": "12:55",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX906",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "UAL COLOGNE",
+      "data": "07/12/2026",
+      "hora": "20:12",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX204",
       "situacao": "PREVISTA"
     },
     {
