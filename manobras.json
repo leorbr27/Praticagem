@@ -1,25 +1,7 @@
 {
-  "atualizado_em": "2026-12-06T00:26:17.793707-03:00",
+  "atualizado_em": "2026-12-06T06:39:28.314425-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "CLOVER ACE",
-      "data": "06/12/2026",
-      "hora": "00:31",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX201",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "COSCO SHIPPING VISION",
-      "data": "06/12/2026",
-      "hora": "11:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX203",
-      "situacao": "PREVISTA"
-    },
     {
       "navio": "YANGON",
       "data": "06/12/2026",
@@ -30,21 +12,39 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "COSCO SHIPPING VISION",
+      "data": "06/12/2026",
+      "hora": "11:15",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX203",
+      "situacao": "MARCADA"
+    },
+    {
       "navio": "ZI JING SONG",
       "data": "06/12/2026",
-      "hora": "12:10",
+      "hora": "11:20",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX206",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "LOG-IN PANTANAL",
       "data": "06/12/2026",
-      "hora": "13:10",
+      "hora": "12:20",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX203",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "FORTE DE SAO MARCOS",
+      "data": "06/12/2026",
+      "hora": "15:00",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH502",
       "situacao": "PREVISTA"
     },
     {
@@ -54,6 +54,15 @@
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH102",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "GREEN RAUMA",
+      "data": "06/12/2026",
+      "hora": "22:00",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH103",
       "situacao": "PREVISTA"
     },
     {
@@ -75,15 +84,6 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "GREEN RAUMA",
-      "data": "07/12/2026",
-      "hora": "05:00",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH103",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "SEAGEMS JADE",
       "data": "07/12/2026",
       "hora": "06:30",
@@ -91,6 +91,24 @@
       "porto": "VIX",
       "berco": "VIX906",
       "situacao": "MARCADA"
+    },
+    {
+      "navio": "ETHRA GOLD",
+      "data": "07/12/2026",
+      "hora": "08:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "CETUS BOTTLENOSE",
+      "data": "07/12/2026",
+      "hora": "09:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
     },
     {
       "navio": "SAGA FORTUNE",
@@ -126,24 +144,6 @@
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "ETHRA GOLD",
-      "data": "07/12/2026",
-      "hora": "23:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "CETUS BOTTLENOSE",
-      "data": "08/12/2026",
-      "hora": "00:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
