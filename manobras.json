@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-05T22:56:13.049424-03:00",
+  "atualizado_em": "2026-12-06T00:26:17.793707-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "SKANDI ACU",
-      "data": "05/12/2026",
-      "hora": "21:30",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX906",
-      "situacao": "INICIADA"
-    },
     {
       "navio": "CLOVER ACE",
       "data": "06/12/2026",
