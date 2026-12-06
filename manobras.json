@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-05T19:28:03.970497-03:00",
+  "atualizado_em": "2026-12-05T22:56:13.049424-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -9,21 +9,48 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX906",
+      "situacao": "INICIADA"
+    },
+    {
+      "navio": "CLOVER ACE",
+      "data": "06/12/2026",
+      "hora": "00:31",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX201",
       "situacao": "MARCADA"
     },
     {
       "navio": "COSCO SHIPPING VISION",
       "data": "06/12/2026",
-      "hora": "00:31",
+      "hora": "11:00",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX203",
       "situacao": "PREVISTA"
     },
     {
+      "navio": "YANGON",
+      "data": "06/12/2026",
+      "hora": "11:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX207",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "ZI JING SONG",
+      "data": "06/12/2026",
+      "hora": "12:10",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX206",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "LOG-IN PANTANAL",
       "data": "06/12/2026",
-      "hora": "05:00",
+      "hora": "13:10",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX203",
@@ -39,39 +66,12 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "TELEMACHUS",
+      "navio": "CHIEF SEATTLE",
       "data": "06/12/2026",
-      "hora": "20:00",
+      "hora": "23:29",
       "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "BABITONGA BAY",
-      "data": "06/12/2026",
-      "hora": "21:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "ETHRA GOLD",
-      "data": "06/12/2026",
-      "hora": "23:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "CETUS BOTTLENOSE",
-      "data": "07/12/2026",
-      "hora": "00:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
+      "porto": "VIX",
+      "berco": "VIX202",
       "situacao": "PREVISTA"
     },
     {
@@ -111,12 +111,12 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "JAMAICA BAY",
+      "navio": "TELEMACHUS",
       "data": "07/12/2026",
       "hora": "10:00",
       "tipo": "SAIDA",
       "porto": "PRM",
-      "berco": "PRMPS3",
+      "berco": "PRMPS1",
       "situacao": "PREVISTA"
     },
     {
@@ -129,12 +129,30 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "NORD HELSINKI",
+      "navio": "BABITONGA BAY",
       "data": "07/12/2026",
       "hora": "11:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
-      "berco": "PRMPS3",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "ETHRA GOLD",
+      "data": "07/12/2026",
+      "hora": "23:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "CETUS BOTTLENOSE",
+      "data": "08/12/2026",
+      "hora": "00:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
@@ -145,6 +163,24 @@
       "porto": "VIX",
       "berco": "VIX103",
       "situacao": "MARCADA"
+    },
+    {
+      "navio": "JAMAICA BAY",
+      "data": "08/12/2026",
+      "hora": "10:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "NORD HELSINKI",
+      "data": "08/12/2026",
+      "hora": "11:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
     },
     {
       "navio": "NAVIO PATRULHA MACA� - P70",
