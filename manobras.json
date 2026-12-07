@@ -1,14 +1,14 @@
 {
-  "atualizado_em": "2026-12-06T17:50:42.995584-03:00",
+  "atualizado_em": "2026-12-06T21:11:39.530136-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "YANGON",
+      "navio": "CHIEF SEATTLE",
       "data": "06/12/2026",
-      "hora": "19:36",
+      "hora": "20:40",
       "tipo": "SAIDA",
       "porto": "VIX",
-      "berco": "VIX207",
+      "berco": "VIX202",
       "situacao": "MARCADA"
     },
     {
@@ -21,18 +21,9 @@
       "situacao": "MARCADA"
     },
     {
-      "navio": "CHIEF SEATTLE",
-      "data": "06/12/2026",
-      "hora": "23:29",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX202",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "COSCO SHIPPING SINCERE",
       "data": "07/12/2026",
-      "hora": "03:00",
+      "hora": "02:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH101",
@@ -41,16 +32,16 @@
     {
       "navio": "GREEN RAUMA",
       "data": "07/12/2026",
-      "hora": "04:24",
+      "hora": "03:00",
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH103",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "SPANACO ADVENTURE",
       "data": "07/12/2026",
-      "hora": "05:24",
+      "hora": "04:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH103",
