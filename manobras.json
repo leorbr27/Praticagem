@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-06T23:10:06.992558-03:00",
+  "atualizado_em": "2026-12-07T04:58:28.138087-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "COSCO SHIPPING SINCERE",
-      "data": "07/12/2026",
-      "hora": "02:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH101",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "GREEN RAUMA",
       "data": "07/12/2026",
@@ -18,7 +9,7 @@
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH103",
-      "situacao": "MARCADA"
+      "situacao": "INICIADA"
     },
     {
       "navio": "SPANACO ADVENTURE",
@@ -32,7 +23,7 @@
     {
       "navio": "ETHRA GOLD",
       "data": "07/12/2026",
-      "hora": "06:00",
+      "hora": "07:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS2",
@@ -41,7 +32,7 @@
     {
       "navio": "CETUS BOTTLENOSE",
       "data": "07/12/2026",
-      "hora": "07:00",
+      "hora": "08:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS2",
@@ -54,6 +45,15 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX204",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "SKANDI VITORIA",
+      "data": "07/12/2026",
+      "hora": "12:30",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX103",
       "situacao": "MARCADA"
     },
     {
@@ -120,6 +120,15 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "LOG-IN PANTANAL",
+      "data": "08/12/2026",
+      "hora": "01:49",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX203",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "ISLAND ENFORCER",
       "data": "08/12/2026",
       "hora": "06:00",
@@ -136,6 +145,15 @@
       "porto": "VIX",
       "berco": "VIX906",
       "situacao": "MARCADA"
+    },
+    {
+      "navio": "LOG-IN DISCOVERY",
+      "data": "08/12/2026",
+      "hora": "08:36",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX203",
+      "situacao": "PREVISTA"
     },
     {
       "navio": "NAVIO PATRULHA MACA� - P70",
