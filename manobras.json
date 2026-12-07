@@ -1,25 +1,7 @@
 {
-  "atualizado_em": "2026-12-06T21:11:39.530136-03:00",
+  "atualizado_em": "2026-12-06T23:10:06.992558-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "CHIEF SEATTLE",
-      "data": "06/12/2026",
-      "hora": "20:40",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX202",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "FORTE DE SAO MARCOS",
-      "data": "06/12/2026",
-      "hora": "22:00",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH502",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "COSCO SHIPPING SINCERE",
       "data": "07/12/2026",
@@ -27,7 +9,7 @@
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH101",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "GREEN RAUMA",
@@ -45,7 +27,7 @@
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH103",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "ETHRA GOLD",
@@ -72,15 +54,6 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX204",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SEAGEMS JADE",
-      "data": "07/12/2026",
-      "hora": "12:55",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX906",
       "situacao": "MARCADA"
     },
     {
@@ -153,6 +126,15 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX103",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "SEAGEMS JADE",
+      "data": "08/12/2026",
+      "hora": "07:31",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX906",
       "situacao": "MARCADA"
     },
     {
