@@ -1,92 +1,29 @@
 {
-  "atualizado_em": "2026-12-07T08:35:18.690041-03:00",
+  "atualizado_em": "2026-12-07T18:21:49.480941-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "GREEN PARANAGUA",
-      "data": "07/12/2026",
-      "hora": "08:04",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX204",
-      "situacao": "INICIADA"
-    },
-    {
-      "navio": "ETHRA GOLD",
-      "data": "07/12/2026",
-      "hora": "08:35",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "CETUS BOTTLENOSE",
-      "data": "07/12/2026",
-      "hora": "09:35",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "ETHRA GOLD",
-      "data": "07/12/2026",
-      "hora": "09:35",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX202",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "SKANDI VITORIA",
-      "data": "07/12/2026",
-      "hora": "12:30",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX103",
-      "situacao": "MARCADA"
-    },
-    {
       "navio": "TELEMACHUS",
       "data": "07/12/2026",
-      "hora": "16:00",
+      "hora": "21:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "STAR LOUISIANA",
-      "data": "07/12/2026",
-      "hora": "16:00",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH102",
       "situacao": "PREVISTA"
     },
     {
       "navio": "BABITONGA BAY",
       "data": "07/12/2026",
-      "hora": "17:00",
+      "hora": "22:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS1",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "SAGA FORTUNE",
-      "data": "07/12/2026",
-      "hora": "17:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH102",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "JAMAICA BAY",
       "data": "07/12/2026",
-      "hora": "18:00",
+      "hora": "23:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS3",
@@ -94,20 +31,11 @@
     },
     {
       "navio": "NORD HELSINKI",
-      "data": "07/12/2026",
-      "hora": "19:00",
+      "data": "08/12/2026",
+      "hora": "00:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "UAL COLOGNE",
-      "data": "07/12/2026",
-      "hora": "20:12",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX204",
       "situacao": "PREVISTA"
     },
     {
@@ -120,12 +48,21 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "LOG-IN DISCOVERY",
+      "navio": "UAL COLOGNE",
       "data": "08/12/2026",
-      "hora": "05:00",
+      "hora": "02:49",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX203",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "STAR LOUISIANA",
+      "data": "08/12/2026",
+      "hora": "04:00",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH102",
       "situacao": "PREVISTA"
     },
     {
@@ -134,7 +71,7 @@
       "hora": "06:00",
       "tipo": "ENTRADA",
       "porto": "VIX",
-      "berco": "VIX103",
+      "berco": "VIX101",
       "situacao": "MARCADA"
     },
     {
@@ -147,12 +84,66 @@
       "situacao": "MARCADA"
     },
     {
+      "navio": "LOG-IN DISCOVERY",
+      "data": "08/12/2026",
+      "hora": "08:36",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX204",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "GRANDE SIERRA LEONE",
+      "data": "08/12/2026",
+      "hora": "12:31",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX206",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "SAGA FORTUNE",
+      "data": "08/12/2026",
+      "hora": "15:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH102",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "NAVIO PATRULHA MACA� - P70",
       "data": "08/12/2026",
-      "hora": "13:00",
+      "hora": "15:00",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX102",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "SKANDI VITORIA",
+      "data": "08/12/2026",
+      "hora": "19:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX103",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "COSCO SHIPPING SINCERE",
+      "data": "08/12/2026",
+      "hora": "21:02",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH101",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "ARACARI ARROW",
+      "data": "08/12/2026",
+      "hora": "22:02",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH101",
       "situacao": "PREVISTA"
     },
     {
@@ -162,6 +153,24 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX102",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SPANACO ADVENTURE",
+      "data": "10/12/2026",
+      "hora": "02:05",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH103",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "STAR LINDESNES",
+      "data": "10/12/2026",
+      "hora": "22:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH103",
       "situacao": "PREVISTA"
     },
     {
