@@ -1,25 +1,7 @@
 {
-  "atualizado_em": "2026-12-08T04:09:19.868200-03:00",
+  "atualizado_em": "2026-12-08T08:21:51.000090-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "JAMAICA BAY",
-      "data": "08/12/2026",
-      "hora": "04:40",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "BABITONGA BAY",
-      "data": "08/12/2026",
-      "hora": "05:40",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "SEAGEMS JADE",
       "data": "08/12/2026",
@@ -27,7 +9,7 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX906",
-      "situacao": "MARCADA"
+      "situacao": "INICIADA"
     },
     {
       "navio": "ISLAND ENFORCER",
@@ -36,7 +18,7 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX101",
-      "situacao": "MARCADA"
+      "situacao": "INICIADA"
     },
     {
       "navio": "LOG-IN DISCOVERY",
@@ -102,15 +84,6 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "NAVIO PATRULHA MACA� - P70",
-      "data": "08/12/2026",
-      "hora": "15:00",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX102",
-      "situacao": "MARCADA"
-    },
-    {
       "navio": "COSCO SHIPPING SINCERE",
       "data": "08/12/2026",
       "hora": "21:02",
@@ -126,15 +99,6 @@
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH101",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "NAVIO PATRULHA MACA� - P70",
-      "data": "09/12/2026",
-      "hora": "05:50",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX102",
       "situacao": "PREVISTA"
     },
     {
