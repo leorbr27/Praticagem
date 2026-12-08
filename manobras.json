@@ -1,33 +1,24 @@
 {
-  "atualizado_em": "2026-12-07T21:46:07.088540-03:00",
+  "atualizado_em": "2026-12-08T04:09:19.868200-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "STAR LOUISIANA",
-      "data": "08/12/2026",
-      "hora": "01:10",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH102",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "LOG-IN PANTANAL",
-      "data": "08/12/2026",
-      "hora": "01:49",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX203",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "JAMAICA BAY",
       "data": "08/12/2026",
-      "hora": "07:00",
+      "hora": "04:40",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS3",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "BABITONGA BAY",
+      "data": "08/12/2026",
+      "hora": "05:40",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "MARCADA"
     },
     {
       "navio": "SEAGEMS JADE",
@@ -39,15 +30,6 @@
       "situacao": "MARCADA"
     },
     {
-      "navio": "BABITONGA BAY",
-      "data": "08/12/2026",
-      "hora": "08:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "ISLAND ENFORCER",
       "data": "08/12/2026",
       "hora": "08:00",
@@ -57,40 +39,13 @@
       "situacao": "MARCADA"
     },
     {
-      "navio": "UAL COLOGNE",
-      "data": "08/12/2026",
-      "hora": "08:36",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX203",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "LOG-IN DISCOVERY",
       "data": "08/12/2026",
       "hora": "08:36",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX204",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "TELEMACHUS",
-      "data": "08/12/2026",
-      "hora": "09:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "MED LIGURIA",
-      "data": "08/12/2026",
-      "hora": "10:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "GRANDE SIERRA LEONE",
@@ -102,6 +57,15 @@
       "situacao": "MARCADA"
     },
     {
+      "navio": "TELEMACHUS",
+      "data": "08/12/2026",
+      "hora": "13:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "SKANDI VITORIA",
       "data": "08/12/2026",
       "hora": "13:00",
@@ -109,6 +73,15 @@
       "porto": "VIX",
       "berco": "VIX103",
       "situacao": "MARCADA"
+    },
+    {
+      "navio": "MED LIGURIA",
+      "data": "08/12/2026",
+      "hora": "14:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
     },
     {
       "navio": "SAPURA TOPAZIO",
