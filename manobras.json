@@ -1,92 +1,47 @@
 {
-  "atualizado_em": "2026-12-08T08:21:51.000090-03:00",
+  "atualizado_em": "2026-12-08T16:28:45.135810-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "SEAGEMS JADE",
+      "navio": "SKANDI VITORIA",
       "data": "08/12/2026",
-      "hora": "07:31",
-      "tipo": "ENTRADA",
+      "hora": "15:00",
+      "tipo": "SAIDA",
       "porto": "VIX",
-      "berco": "VIX906",
+      "berco": "VIX103",
       "situacao": "INICIADA"
     },
     {
-      "navio": "ISLAND ENFORCER",
+      "navio": "SAPURA TOPAZIO",
       "data": "08/12/2026",
-      "hora": "08:00",
+      "hora": "16:00",
       "tipo": "ENTRADA",
       "porto": "VIX",
-      "berco": "VIX101",
-      "situacao": "INICIADA"
-    },
-    {
-      "navio": "LOG-IN DISCOVERY",
-      "data": "08/12/2026",
-      "hora": "08:36",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX204",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "GRANDE SIERRA LEONE",
-      "data": "08/12/2026",
-      "hora": "12:31",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX206",
+      "berco": "VIX103",
       "situacao": "MARCADA"
     },
     {
       "navio": "TELEMACHUS",
       "data": "08/12/2026",
-      "hora": "13:00",
+      "hora": "17:50",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SKANDI VITORIA",
-      "data": "08/12/2026",
-      "hora": "13:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX103",
       "situacao": "MARCADA"
     },
     {
       "navio": "MED LIGURIA",
       "data": "08/12/2026",
-      "hora": "14:00",
+      "hora": "18:50",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SAPURA TOPAZIO",
-      "data": "08/12/2026",
-      "hora": "14:00",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX103",
       "situacao": "MARCADA"
-    },
-    {
-      "navio": "SAGA FORTUNE",
-      "data": "08/12/2026",
-      "hora": "15:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH102",
-      "situacao": "PREVISTA"
     },
     {
       "navio": "COSCO SHIPPING SINCERE",
       "data": "08/12/2026",
-      "hora": "21:02",
+      "hora": "23:00",
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH101",
@@ -94,27 +49,45 @@
     },
     {
       "navio": "ARACARI ARROW",
-      "data": "08/12/2026",
-      "hora": "22:02",
+      "data": "09/12/2026",
+      "hora": "00:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH101",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "CETUS BOTTLENOSE",
+      "navio": "LOG-IN DISCOVERY",
       "data": "09/12/2026",
-      "hora": "13:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
+      "hora": "02:29",
+      "tipo": "MANOBRA",
+      "porto": "VIX",
+      "berco": "VIX204 VIX204",
       "situacao": "PREVISTA"
+    },
+    {
+      "navio": "NAVIO PATRULHA MACA� - P70",
+      "data": "09/12/2026",
+      "hora": "06:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX102",
+      "situacao": "MARCADA"
     },
     {
       "navio": "SPANACO STAR",
       "data": "09/12/2026",
       "hora": "14:00",
       "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "CETUS BOTTLENOSE",
+      "data": "09/12/2026",
+      "hora": "15:00",
+      "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS2",
       "situacao": "PREVISTA"
@@ -129,12 +102,30 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "NAVIO PATRULHA MACA� - P70",
+      "data": "10/12/2026",
+      "hora": "06:30",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX102",
+      "situacao": "MARCADA"
+    },
+    {
       "navio": "STAR LINDESNES",
       "data": "10/12/2026",
       "hora": "22:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH103",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "BABITONGA BAY",
+      "data": "11/12/2026",
+      "hora": "13:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
       "situacao": "PREVISTA"
     },
     {
