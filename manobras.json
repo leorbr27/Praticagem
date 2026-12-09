@@ -1,25 +1,7 @@
 {
-  "atualizado_em": "2026-12-09T01:13:29.121791-03:00",
+  "atualizado_em": "2026-12-09T04:04:02.870795-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "GRANDE SIERRA LEONE",
-      "data": "09/12/2026",
-      "hora": "01:15",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX206",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "LOG-IN DISCOVERY",
-      "data": "09/12/2026",
-      "hora": "02:29",
-      "tipo": "MANOBRA",
-      "porto": "VIX",
-      "berco": "VIX204 VIX204",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "COSCO SHIPPING SINCERE",
       "data": "09/12/2026",
@@ -27,7 +9,7 @@
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH101",
-      "situacao": "MARCADA"
+      "situacao": "INICIADA"
     },
     {
       "navio": "NAVIO PATRULHA MACA� - P70",
