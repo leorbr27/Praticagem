@@ -1,29 +1,29 @@
 {
-  "atualizado_em": "2026-12-09T14:54:06.896461-03:00",
+  "atualizado_em": "2026-12-09T19:20:34.504286-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "ARACARI ARROW",
-      "data": "09/12/2026",
-      "hora": "16:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH101",
-      "situacao": "MARCADA"
+      "navio": "BABITONGA BAY",
+      "data": "10/12/2026",
+      "hora": "00:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
     },
     {
-      "navio": "SAGA FORTUNE",
-      "data": "09/12/2026",
-      "hora": "17:30",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH102",
-      "situacao": "MARCADA"
+      "navio": "ANGELE N",
+      "data": "10/12/2026",
+      "hora": "01:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
     },
     {
       "navio": "UAL COLOGNE",
-      "data": "09/12/2026",
-      "hora": "21:27",
+      "data": "10/12/2026",
+      "hora": "01:00",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX203",
@@ -32,7 +32,7 @@
     {
       "navio": "SPANACO ADVENTURE",
       "data": "10/12/2026",
-      "hora": "02:05",
+      "hora": "01:09",
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH103",
@@ -66,9 +66,18 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "MORNING CAROL",
+      "data": "10/12/2026",
+      "hora": "09:47",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX207",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "ETHRA GOLD",
       "data": "10/12/2026",
-      "hora": "14:40",
+      "hora": "11:00",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX202",
@@ -93,30 +102,12 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "MED LIGURIA",
-      "data": "10/12/2026",
-      "hora": "20:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "STAR LINDESNES",
-      "data": "10/12/2026",
-      "hora": "22:00",
+      "data": "11/12/2026",
+      "hora": "00:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
-      "berco": "RCH103",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "BABITONGA BAY",
-      "data": "11/12/2026",
-      "hora": "13:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
+      "berco": "RCH102",
       "situacao": "PREVISTA"
     },
     {
@@ -126,6 +117,15 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX202",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "MED LIGURIA",
+      "data": "18/12/2026",
+      "hora": "02:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
       "situacao": "PREVISTA"
     }
   ]
