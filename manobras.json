@@ -1,24 +1,15 @@
 {
-  "atualizado_em": "2026-12-08T19:31:05.986803-03:00",
+  "atualizado_em": "2026-12-09T01:13:29.121791-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "SAPURA TOPAZIO",
-      "data": "08/12/2026",
-      "hora": "16:00",
-      "tipo": "ENTRADA",
+      "navio": "GRANDE SIERRA LEONE",
+      "data": "09/12/2026",
+      "hora": "01:15",
+      "tipo": "SAIDA",
       "porto": "VIX",
-      "berco": "VIX103",
-      "situacao": "INICIADA"
-    },
-    {
-      "navio": "MED LIGURIA",
-      "data": "08/12/2026",
-      "hora": "18:50",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "INICIADA"
+      "berco": "VIX206",
+      "situacao": "MARCADA"
     },
     {
       "navio": "LOG-IN DISCOVERY",
@@ -32,11 +23,11 @@
     {
       "navio": "COSCO SHIPPING SINCERE",
       "data": "09/12/2026",
-      "hora": "04:00",
+      "hora": "03:45",
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH101",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "NAVIO PATRULHA MACA� - P70",
@@ -48,13 +39,13 @@
       "situacao": "MARCADA"
     },
     {
-      "navio": "GRANDE SIERRA LEONE",
+      "navio": "ISLAND ENFORCER",
       "data": "09/12/2026",
-      "hora": "09:08",
+      "hora": "07:30",
       "tipo": "SAIDA",
       "porto": "VIX",
-      "berco": "VIX206",
-      "situacao": "PREVISTA"
+      "berco": "VIX101",
+      "situacao": "MARCADA"
     },
     {
       "navio": "UAL COLOGNE",
@@ -108,15 +99,6 @@
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH101",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "ISLAND ENFORCER",
-      "data": "09/12/2026",
-      "hora": "23:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX101",
       "situacao": "PREVISTA"
     },
     {
