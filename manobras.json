@@ -1,86 +1,32 @@
 {
-  "atualizado_em": "2026-12-09T04:04:02.870795-03:00",
+  "atualizado_em": "2026-12-09T14:54:06.896461-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "COSCO SHIPPING SINCERE",
+      "navio": "ARACARI ARROW",
       "data": "09/12/2026",
-      "hora": "03:45",
-      "tipo": "SAIDA",
+      "hora": "16:00",
+      "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH101",
-      "situacao": "INICIADA"
-    },
-    {
-      "navio": "NAVIO PATRULHA MACA� - P70",
-      "data": "09/12/2026",
-      "hora": "06:00",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX102",
       "situacao": "MARCADA"
     },
     {
-      "navio": "ISLAND ENFORCER",
+      "navio": "SAGA FORTUNE",
       "data": "09/12/2026",
-      "hora": "07:30",
+      "hora": "17:30",
       "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX101",
+      "porto": "RCH",
+      "berco": "RCH102",
       "situacao": "MARCADA"
     },
     {
       "navio": "UAL COLOGNE",
       "data": "09/12/2026",
-      "hora": "12:06",
+      "hora": "21:27",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX203",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "GREEN KOTKA",
-      "data": "09/12/2026",
-      "hora": "13:06",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX203",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "CETUS BOTTLENOSE",
-      "data": "09/12/2026",
-      "hora": "15:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "NORD HELSINKI",
-      "data": "09/12/2026",
-      "hora": "16:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SAGA FORTUNE",
-      "data": "09/12/2026",
-      "hora": "17:57",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH102",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "ARACARI ARROW",
-      "data": "09/12/2026",
-      "hora": "21:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH101",
       "situacao": "PREVISTA"
     },
     {
@@ -93,6 +39,15 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "SEAGEMS JADE",
+      "data": "10/12/2026",
+      "hora": "04:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX906",
+      "situacao": "MARCADA"
+    },
+    {
       "navio": "NAVIO PATRULHA MACA� - P70",
       "data": "10/12/2026",
       "hora": "05:00",
@@ -102,12 +57,48 @@
       "situacao": "MARCADA"
     },
     {
+      "navio": "GREEN KOTKA",
+      "data": "10/12/2026",
+      "hora": "09:47",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX203",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "ETHRA GOLD",
+      "data": "10/12/2026",
+      "hora": "14:40",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX202",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "CETUS BOTTLENOSE",
+      "data": "10/12/2026",
+      "hora": "15:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "SPANACO STAR",
       "data": "10/12/2026",
-      "hora": "05:54",
+      "hora": "16:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "MED LIGURIA",
+      "data": "10/12/2026",
+      "hora": "20:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
       "situacao": "PREVISTA"
     },
     {
