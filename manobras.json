@@ -1,50 +1,23 @@
 {
-  "atualizado_em": "2026-12-09T19:20:34.504286-03:00",
+  "atualizado_em": "2026-12-10T04:10:24.904497-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
       "navio": "BABITONGA BAY",
       "data": "10/12/2026",
-      "hora": "00:00",
+      "hora": "03:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS3",
-      "situacao": "PREVISTA"
+      "situacao": "INICIADA"
     },
     {
       "navio": "ANGELE N",
       "data": "10/12/2026",
-      "hora": "01:00",
+      "hora": "04:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "UAL COLOGNE",
-      "data": "10/12/2026",
-      "hora": "01:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX203",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SPANACO ADVENTURE",
-      "data": "10/12/2026",
-      "hora": "01:09",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH103",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SEAGEMS JADE",
-      "data": "10/12/2026",
-      "hora": "04:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX906",
       "situacao": "MARCADA"
     },
     {
@@ -57,13 +30,31 @@
       "situacao": "MARCADA"
     },
     {
+      "navio": "SEAGEMS JADE",
+      "data": "10/12/2026",
+      "hora": "05:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX906",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "SPANACO ADVENTURE",
+      "data": "10/12/2026",
+      "hora": "07:30",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH103",
+      "situacao": "MARCADA"
+    },
+    {
       "navio": "GREEN KOTKA",
       "data": "10/12/2026",
       "hora": "09:47",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX203",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "MORNING CAROL",
@@ -72,7 +63,7 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX207",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "ETHRA GOLD",
@@ -102,13 +93,31 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "ARACARI ARROW",
+      "data": "10/12/2026",
+      "hora": "23:00",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH101",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "STAR LINDESNES",
       "data": "11/12/2026",
-      "hora": "00:00",
+      "hora": "01:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH102",
       "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SKANDI OLINDA",
+      "data": "11/12/2026",
+      "hora": "13:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX102",
+      "situacao": "MARCADA"
     },
     {
       "navio": "ALLIANCE DIVA",
