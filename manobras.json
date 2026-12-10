@@ -1,43 +1,7 @@
 {
-  "atualizado_em": "2026-12-10T04:10:24.904497-03:00",
+  "atualizado_em": "2026-12-10T07:33:58.410390-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "BABITONGA BAY",
-      "data": "10/12/2026",
-      "hora": "03:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "INICIADA"
-    },
-    {
-      "navio": "ANGELE N",
-      "data": "10/12/2026",
-      "hora": "04:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "NAVIO PATRULHA MACA� - P70",
-      "data": "10/12/2026",
-      "hora": "05:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX102",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "SEAGEMS JADE",
-      "data": "10/12/2026",
-      "hora": "05:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX906",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "SPANACO ADVENTURE",
       "data": "10/12/2026",
@@ -66,9 +30,18 @@
       "situacao": "MARCADA"
     },
     {
+      "navio": "MORNING CAROL",
+      "data": "10/12/2026",
+      "hora": "11:35",
+      "tipo": "MANOBRA",
+      "porto": "VIX",
+      "berco": "VIX207 VIX207",
+      "situacao": "MARCADA"
+    },
+    {
       "navio": "ETHRA GOLD",
       "data": "10/12/2026",
-      "hora": "11:00",
+      "hora": "12:35",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX202",
