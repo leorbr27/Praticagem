@@ -1,47 +1,20 @@
 {
-  "atualizado_em": "2026-12-11T11:02:30.245692-03:00",
+  "atualizado_em": "2026-12-11T17:14:04.633400-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "MORNING CAROL",
-      "data": "11/12/2026",
-      "hora": "10:19",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX207",
-      "situacao": "INICIADA"
-    },
-    {
-      "navio": "VORIAS",
-      "data": "11/12/2026",
-      "hora": "11:45",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX905",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "SKANDI OLINDA",
-      "data": "11/12/2026",
-      "hora": "14:30",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX102",
-      "situacao": "MARCADA"
-    },
-    {
       "navio": "STAR LINDESNES",
       "data": "11/12/2026",
-      "hora": "18:00",
+      "hora": "17:30",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH102",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "SPANACO STAR",
-      "data": "12/12/2026",
-      "hora": "00:00",
+      "data": "11/12/2026",
+      "hora": "22:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS2",
@@ -49,8 +22,8 @@
     },
     {
       "navio": "BBC AUSTRIA",
-      "data": "12/12/2026",
-      "hora": "01:00",
+      "data": "11/12/2026",
+      "hora": "23:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS2",
@@ -59,10 +32,28 @@
     {
       "navio": "COSCO SHIPPING JIN XIU",
       "data": "12/12/2026",
-      "hora": "03:00",
+      "hora": "04:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH101",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SKANDI OLINDA",
+      "data": "12/12/2026",
+      "hora": "13:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX102",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "LOG-IN PANTANAL",
+      "data": "13/12/2026",
+      "hora": "11:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX204",
       "situacao": "PREVISTA"
     },
     {
