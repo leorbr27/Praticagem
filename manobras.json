@@ -1,52 +1,7 @@
 {
-  "atualizado_em": "2026-12-11T00:49:16.363804-03:00",
+  "atualizado_em": "2026-12-11T11:02:30.245692-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "ETHRA GOLD",
-      "data": "11/12/2026",
-      "hora": "01:30",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX202",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "LOG-IN DISCOVERY",
-      "data": "11/12/2026",
-      "hora": "02:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX204",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "SAPURA TOPAZIO",
-      "data": "11/12/2026",
-      "hora": "06:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX103",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "STAITHES",
-      "data": "11/12/2026",
-      "hora": "07:00",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX201",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "ARACARI ARROW",
-      "data": "11/12/2026",
-      "hora": "08:00",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH101",
-      "situacao": "PREVISTA"
-    },
     {
       "navio": "MORNING CAROL",
       "data": "11/12/2026",
@@ -54,34 +9,25 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX207",
-      "situacao": "PREVISTA"
+      "situacao": "INICIADA"
     },
     {
       "navio": "VORIAS",
       "data": "11/12/2026",
-      "hora": "11:19",
+      "hora": "11:45",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX905",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "SKANDI OLINDA",
       "data": "11/12/2026",
-      "hora": "13:00",
+      "hora": "14:30",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX102",
       "situacao": "MARCADA"
-    },
-    {
-      "navio": "SPANACO STAR",
-      "data": "11/12/2026",
-      "hora": "18:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
     },
     {
       "navio": "STAR LINDESNES",
@@ -93,9 +39,18 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "SPANACO STAR",
+      "data": "12/12/2026",
+      "hora": "00:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "BBC AUSTRIA",
-      "data": "11/12/2026",
-      "hora": "19:00",
+      "data": "12/12/2026",
+      "hora": "01:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS2",
@@ -131,7 +86,7 @@
     {
       "navio": "MED LIGURIA",
       "data": "14/12/2026",
-      "hora": "12:00",
+      "hora": "18:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS1",
