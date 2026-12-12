@@ -1,25 +1,7 @@
 {
-  "atualizado_em": "2026-12-12T04:00:04.490223-03:00",
+  "atualizado_em": "2026-12-12T07:35:27.967354-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "BBC AUSTRIA",
-      "data": "12/12/2026",
-      "hora": "03:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "INICIADA"
-    },
-    {
-      "navio": "COSCO SHIPPING JIN XIU",
-      "data": "12/12/2026",
-      "hora": "03:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH101",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "SKANDI OLINDA",
       "data": "12/12/2026",
@@ -30,12 +12,30 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "ANGELE N",
+      "navio": "COSCO SHIPPING JIN XIU",
+      "data": "12/12/2026",
+      "hora": "22:00",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH101",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "BBC AUSTRIA",
       "data": "13/12/2026",
-      "hora": "04:00",
+      "hora": "10:00",
       "tipo": "SAIDA",
       "porto": "PRM",
-      "berco": "PRMPS3",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "NORD HELSINKI",
+      "data": "13/12/2026",
+      "hora": "11:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
@@ -48,21 +48,39 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "UROPHYLLA",
-      "data": "14/12/2026",
-      "hora": "10:00",
-      "tipo": "ENTRADA",
+      "navio": "ANGELE N",
+      "data": "13/12/2026",
+      "hora": "15:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "STAR LINDESNES",
+      "data": "13/12/2026",
+      "hora": "15:00",
+      "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH102",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "MED LIGURIA",
-      "data": "14/12/2026",
-      "hora": "18:00",
-      "tipo": "SAIDA",
+      "navio": "BABITONGA BAY",
+      "data": "13/12/2026",
+      "hora": "16:00",
+      "tipo": "ENTRADA",
       "porto": "PRM",
-      "berco": "PRMPS1",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "UROPHYLLA",
+      "data": "14/12/2026",
+      "hora": "03:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH103",
       "situacao": "PREVISTA"
     },
     {
@@ -81,6 +99,15 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX202",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "MED LIGURIA",
+      "data": "18/12/2026",
+      "hora": "10:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
       "situacao": "PREVISTA"
     }
   ]
