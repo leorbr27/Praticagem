@@ -1,51 +1,24 @@
 {
-  "atualizado_em": "2026-12-12T07:35:27.967354-03:00",
+  "atualizado_em": "2026-12-12T19:56:25.184894-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "SKANDI OLINDA",
-      "data": "12/12/2026",
-      "hora": "13:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX102",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "COSCO SHIPPING JIN XIU",
       "data": "12/12/2026",
-      "hora": "22:00",
+      "hora": "23:10",
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH101",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
-      "navio": "BBC AUSTRIA",
+      "navio": "SKANDI OLINDA",
       "data": "13/12/2026",
-      "hora": "10:00",
+      "hora": "05:00",
       "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "NORD HELSINKI",
-      "data": "13/12/2026",
-      "hora": "11:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "LOG-IN PANTANAL",
-      "data": "13/12/2026",
-      "hora": "11:00",
-      "tipo": "ENTRADA",
       "porto": "VIX",
-      "berco": "VIX204",
-      "situacao": "PREVISTA"
+      "berco": "VIX102",
+      "situacao": "MARCADA"
     },
     {
       "navio": "ANGELE N",
@@ -75,21 +48,66 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "BBC AUSTRIA",
+      "data": "13/12/2026",
+      "hora": "18:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "LOG-IN PANTANAL",
+      "data": "13/12/2026",
+      "hora": "18:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX204",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "NORD HELSINKI",
+      "data": "13/12/2026",
+      "hora": "19:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "GREEN KOTKA",
+      "data": "13/12/2026",
+      "hora": "22:00",
+      "tipo": "MANOBRA",
+      "porto": "VIX",
+      "berco": "VIX203 VIX206",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "VORIAS",
+      "data": "13/12/2026",
+      "hora": "23:53",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX905",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "UROPHYLLA",
       "data": "14/12/2026",
       "hora": "03:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
-      "berco": "RCH103",
+      "berco": "RCH102",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "GREEN KOTKA",
-      "data": "15/12/2026",
-      "hora": "06:10",
-      "tipo": "MANOBRA",
+      "navio": "GREEN VITORIA",
+      "data": "14/12/2026",
+      "hora": "04:56",
+      "tipo": "ENTRADA",
       "porto": "VIX",
-      "berco": "VIX203 VIX206",
+      "berco": "VIX206",
       "situacao": "PREVISTA"
     },
     {
@@ -103,7 +121,7 @@
     },
     {
       "navio": "MED LIGURIA",
-      "data": "18/12/2026",
+      "data": "19/12/2026",
       "hora": "10:00",
       "tipo": "SAIDA",
       "porto": "PRM",
