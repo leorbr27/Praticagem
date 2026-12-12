@@ -1,42 +1,24 @@
 {
-  "atualizado_em": "2026-12-11T17:14:04.633400-03:00",
+  "atualizado_em": "2026-12-12T04:00:04.490223-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "STAR LINDESNES",
-      "data": "11/12/2026",
-      "hora": "17:30",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH102",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "SPANACO STAR",
-      "data": "11/12/2026",
-      "hora": "22:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "BBC AUSTRIA",
-      "data": "11/12/2026",
-      "hora": "23:00",
+      "data": "12/12/2026",
+      "hora": "03:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS2",
-      "situacao": "PREVISTA"
+      "situacao": "INICIADA"
     },
     {
       "navio": "COSCO SHIPPING JIN XIU",
       "data": "12/12/2026",
-      "hora": "04:00",
+      "hora": "03:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH101",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "SKANDI OLINDA",
@@ -48,21 +30,21 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "ANGELE N",
+      "data": "13/12/2026",
+      "hora": "04:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "LOG-IN PANTANAL",
       "data": "13/12/2026",
       "hora": "11:00",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX204",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "ANGELE N",
-      "data": "13/12/2026",
-      "hora": "18:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
       "situacao": "PREVISTA"
     },
     {
