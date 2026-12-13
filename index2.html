@@ -185,7 +185,7 @@ function renderComparativoDiario(){
   const tipo=norm(r.tipo),situacao=norm(r.situacao);
   if((tipo!=="ENTRADA"&&tipo!=="SAIDA")||situacao==="CANCELADA")return;
   if(porto&&norm(r.porto)!==porto)return;
-  const m=String(r.data||"").match(/^(\\d{1,2})\\/(\\d{1,2})\\/(\\d{4})$/);
+  const m=String(r.data||"").match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
   if(!m)return;
   const dia=new Date(Number(m[3]),Number(m[2])-1,Number(m[1]));
   if(isNaN(dia.getTime()))return;
