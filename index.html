@@ -286,7 +286,7 @@ function renderEstadiaNavios(){
    inicioBarra=entradaFutura.momento;
    const saidaCorrespondente=g.saidas.find(s=>s.momento>inicioBarra);
    if(saidaCorrespondente){fimBarra=saidaCorrespondente.momento;tipo="atracada";}
-   else{fimBarra=new Date(inicioBarra.getTime()+12*3600000);tipo="prevista";estimada=true;}
+   else{fimBarra=new Date(inicioBarra.getTime()+18*3600000);tipo="prevista";estimada=true;}
   }else if(saidaFutura){
    inicioBarra=agora;
    fimBarra=saidaFutura.momento;
@@ -297,7 +297,7 @@ function renderEstadiaNavios(){
    inicioBarra=agora;
    const saidaDepois=g.saidas.find(s=>s.momento>agora);
    if(saidaDepois){fimBarra=saidaDepois.momento;tipo="atracada";}
-   else{fimBarra=new Date(agora.getTime()+12*3600000);tipo="atracada";estimada=true;}
+   else{fimBarra=new Date(agora.getTime()+18*3600000);tipo="atracada";estimada=true;}
   }
   if(fimBarra<=inicioBarra)return;
   itens.push({navio:g.navio,berco:g.berco||"",inicio:inicioBarra,fim:fimBarra,tipo,estimada});
@@ -313,8 +313,8 @@ function renderEstadiaNavios(){
  const agoraX=(agora-inicio)/3600000*56;
  const linhas=itens.map(x=>{
   const x1=Math.max(0,(x.inicio-inicio)/3600000*56),x2=Math.max(x1+3,(x.fim-inicio)/3600000*56),w=Math.max(3,x2-x1);
-  const fade=x.estimada?'background:linear-gradient(90deg,'+(x.tipo==="atracada"?'#16845b':'#2383c6')+' 0%, '+(x.tipo==="atracada"?'#16845b':'#2383c6')+' 55%, transparent 100%);':'';
-  const label=(x.inicio<=agora?'Desde agora':x.inicio.toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}))+' → '+(x.estimada?'estimativa 12h':x.fim.toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}));
+  const fade=x.estimada?'background:linear-gradient(90deg,'+(x.tipo==="atracada"?'#16845b':'#2383c6')+' 0%, '+(x.tipo==="atracada"?'#16845b':'#2383c6')+' 66.7%, transparent 100%);':'';
+  const label=(x.inicio<=agora?'Desde agora':x.inicio.toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}))+' → '+(x.estimada?'12h + esmaecimento':x.fim.toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}));
   return '<div class="estadia-linha"><div class="estadia-nome" title="'+esc(x.navio)+'"><span>'+esc(x.navio)+'</span><small class="estadia-berco">'+esc(x.berco)+'</small></div><div class="estadia-trilho" style="width:'+largura+'px"><div class="estadia-agora" style="left:'+agoraX+'px"></div><div class="estadia-barra '+x.tipo+'" style="left:'+x1+'px;width:'+w+'px;'+fade+'" title="'+esc(label)+'"><span class="estadia-barra-label">'+esc(label)+'</span></div></div></div>';
  }).join("");
  grafico.innerHTML='<div class="estadia-scroll"><div class="estadia-cabecalho"><div class="estadia-nome">Navio / berço</div><div class="estadia-horas">'+cabecalho+'</div></div>'+linhas+'</div>';
