@@ -268,18 +268,21 @@ function instalarCursorEstadia(scroll){
  const linha=scroll.querySelector(".estadia-cursor-line");
  const etiqueta=scroll.querySelector(".estadia-cursor-label");
  const cabecalho=scroll.querySelector(".estadia-horas");
- if(!overlay||!linha||!etiqueta||!cabecalho)return;
+ const colunaNome=scroll.querySelector(".estadia-cabecalho .estadia-nome");
+ if(!overlay||!linha||!etiqueta||!cabecalho||!colunaNome)return;
+ const larguraColuna=colunaNome.offsetWidth;
+ overlay.style.width=(larguraColuna+Number(scroll.dataset.larguraHoras||0))+"px";
  let ativo=false;
  const ocultar=()=>{linha.style.display="none";etiqueta.style.display="none";cabecalho.querySelectorAll(".estadia-hora-destaque").forEach(el=>el.classList.remove("estadia-hora-destaque"));};
  const atualizar=e=>{
   const rect=scroll.getBoundingClientRect();
-  const x=e.clientX-rect.left+scroll.scrollLeft-150;
+  const x=e.clientX-rect.left+scroll.scrollLeft-larguraColuna;
   const largura=Number(scroll.dataset.larguraHoras||0);
   if(x<0||x>largura){ocultar();return;}
   const indice=Math.min(Math.floor(x/11.2),cabecalho.children.length-1);
   if(indice<0)return;
   const instante=new Date(Number(scroll.dataset.inicioMs)+x/11.2*3600000);
-  linha.style.left=(150+x)+"px";linha.style.display="block";
+  linha.style.left=(larguraColuna+x)+"px";linha.style.display="block";
   etiqueta.style.left=(150+x)+"px";
   etiqueta.textContent=String(instante.getHours()).padStart(2,"0")+":"+String(instante.getMinutes()).padStart(2,"0");
   etiqueta.style.display="block";
