@@ -68,6 +68,36 @@ footer{text-align:center;color:#74818c;font-size:11px;padding:12px 4px}
 @media(max-width:520px){.comparativo-dia{grid-template-columns:68px minmax(0,1fr) 76px;gap:6px}.comparativo-data,.comparativo-numeros{font-size:11px}.comparativo-indicador{min-width:calc(50% - 8px)}}
 
 
+
+/* Linha do tempo de estadia dos navios */
+.estadia-section{background:#fff;border-radius:14px;padding:14px;margin:0 0 12px;box-shadow:0 2px 12px #0000000a}
+.estadia-section h2{margin:0 0 4px;font-size:18px;color:#0b1f33}
+.estadia-sub{margin:0 0 12px;color:#687684;font-size:12px}
+.estadia-resumo{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.estadia-indicador{background:#f3f6f9;border-radius:10px;padding:9px 12px;min-width:130px;flex:1}
+.estadia-indicador b{display:block;font-size:20px;color:#0b1f33}
+.estadia-indicador span{font-size:11px;color:#687684}
+.estadia-legenda{display:flex;gap:14px;flex-wrap:wrap;margin:0 0 10px;font-size:12px;color:#526273}
+.estadia-legenda span{display:inline-flex;align-items:center;gap:6px}
+.estadia-legenda i{width:12px;height:9px;border-radius:3px;display:inline-block}
+.estadia-scroll{overflow-x:auto;border:1px solid #e8edf2;border-radius:10px}
+.estadia-cabecalho,.estadia-linha{display:grid;grid-template-columns:150px max-content;min-width:max-content}
+.estadia-cabecalho{position:sticky;top:0;background:#eef3f7;z-index:2}
+.estadia-nome{width:150px;padding:8px;font-size:11px;font-weight:800;color:#344454;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-right:1px solid #e1e7ed}
+.estadia-horas{display:grid;grid-auto-columns:56px;grid-auto-flow:column}
+.estadia-hora{width:56px;text-align:center;padding:7px 0;font-size:10px;color:#526273;border-left:1px solid #dfe6ec}
+.estadia-linha{min-height:38px;border-top:1px solid #edf0f2}
+.estadia-linha .estadia-nome{display:flex;align-items:center;justify-content:space-between;gap:5px}
+.estadia-berco{font-size:9px;color:#74818c;font-weight:500}
+.estadia-trilho{position:relative;height:38px;background-color:#fbfcfd;background-image:linear-gradient(to right,#e8edf2 1px,transparent 1px);background-size:56px 100%}
+.estadia-agora{position:absolute;top:0;bottom:0;width:2px;background:#dc2626;z-index:1;pointer-events:none}
+.estadia-barra{position:absolute;top:8px;height:22px;border-radius:5px;background:#2383c6;z-index:1;min-width:3px}
+.estadia-barra.prevista{background:#2383c6}
+.estadia-barra.atracada{background:#16845b}
+.estadia-barra .estadia-barra-label{display:block;color:white;font-size:10px;font-weight:800;line-height:22px;padding:0 6px;white-space:nowrap;overflow:hidden;text-overflow:clip}
+.estadia-vazio{padding:18px;text-align:center;background:#f3f6f9;color:#687684;border-radius:10px;font-size:13px}
+@media(max-width:520px){.estadia-cabecalho,.estadia-linha{grid-template-columns:120px max-content}.estadia-nome{width:120px}.estadia-horas{grid-auto-columns:52px}.estadia-hora{width:52px}.estadia-trilho{background-size:52px 100%}}
+
 </style>
 </head>
 <body>
@@ -91,6 +121,14 @@ footer{text-align:center;color:#74818c;font-size:11px;padding:12px 4px}
  <div id="comparativoResumo" class="comparativo-resumo"></div>
  <div class="comparativo-legenda"><span><i style="background:#2383c6"></i> Entradas</span><span><i style="background:#e58b32"></i> Saídas</span></div>
  <div id="comparativoLista" class="comparativo-lista"><div class="comparativo-vazio">Aguardando dados...</div></div>
+</section>
+
+<section id="estadiaNavios" class="estadia-section">
+ <h2>⚓ Previsão de navios atracados</h2>
+ <p class="estadia-sub">Linha do tempo da estadia estimada por navio. A grade é horária; a linha vermelha indica o horário atual. O filtro de porto acima também é aplicado.</p>
+ <div id="estadiaResumo" class="estadia-resumo"></div>
+ <div class="estadia-legenda"><span><i style="background:#16845b"></i> Atracado / com saída prevista</span><span><i style="background:#2383c6"></i> Entrada prevista</span><span><i style="background:linear-gradient(90deg,#2383c6,transparent)"></i> Estimativa sem desatracação informada</span></div>
+ <div id="estadiaGrafico"><div class="estadia-vazio">Aguardando dados...</div></div>
 </section>
 <footer id="rodape">Fonte: Praticagem Espírito Santo · Última atualização: —</footer>
 <div id="ultimoCommitGitHub" style="text-align:center;color:#74818c;font-size:11px;padding:4px 4px 12px">Último commit do GitHub: consultando…</div>
@@ -215,6 +253,73 @@ function renderComparativoDiario(){
  }).join("");
 }
 
+
+function renderEstadiaNavios(){
+ const resumo=$("estadiaResumo"),grafico=$("estadiaGrafico");
+ if(!resumo||!grafico)return;
+ const agora=new Date(),inicio=new Date(agora);inicio.setMinutes(0,0,0);
+ const porto=norm($("porto")?.value||"");
+ const eventos=rows.filter(r=>{
+  const tipo=norm(r.tipo),sit=norm(r.situacao);
+  return (tipo==="ENTRADA"||tipo==="SAIDA")&&sit!=="CANCELADA"&&(!porto||norm(r.porto)===porto);
+ }).map(r=>{
+  const m=String(r.data||"").match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/),h=String(r.hora||"").match(/^(\d{1,2}):(\d{2})$/);
+  if(!m||!h)return null;
+  const dt=new Date(Number(m[3]),Number(m[2])-1,Number(m[1]),Number(h[1]),Number(h[2]),0,0);
+  if(isNaN(dt.getTime()))return null;
+  return {...r,tipo: norm(r.tipo),situacao:norm(r.situacao),momento:dt};
+ }).filter(Boolean);
+ const porNavio=new Map();
+ eventos.forEach(e=>{
+  const nome=norm(e.navio);if(!nome)return;
+  const chave=nome+"|"+norm(e.porto);
+  if(!porNavio.has(chave))porNavio.set(chave,{navio:e.navio,porto:e.porto,berco:e.berco,entradas:[],saidas:[]});
+  const g=porNavio.get(chave);if(e.tipo==="ENTRADA")g.entradas.push(e);else g.saidas.push(e);
+ });
+ const itens=[];
+ porNavio.forEach(g=>{
+  g.entradas.sort((a,b)=>a.momento-b.momento);g.saidas.sort((a,b)=>a.momento-b.momento);
+  const entradaFutura=g.entradas.find(e=>e.momento>=agora);
+  const saidaFutura=g.saidas.find(e=>e.momento>=agora);
+  let inicioBarra, fimBarra, tipo,estimada=false;
+  if(entradaFutura){
+   inicioBarra=entradaFutura.momento;
+   const saidaCorrespondente=g.saidas.find(s=>s.momento>inicioBarra);
+   if(saidaCorrespondente){fimBarra=saidaCorrespondente.momento;tipo="atracada";}
+   else{fimBarra=new Date(inicioBarra.getTime()+12*3600000);tipo="prevista";estimada=true;}
+  }else if(saidaFutura){
+   inicioBarra=agora;
+   fimBarra=saidaFutura.momento;
+   tipo="atracada";
+  }else{
+   const entradaPassada=g.entradas.filter(e=>e.momento<agora).sort((a,b)=>b.momento-a.momento)[0];
+   if(!entradaPassada)return;
+   inicioBarra=agora;
+   const saidaDepois=g.saidas.find(s=>s.momento>agora);
+   if(saidaDepois){fimBarra=saidaDepois.momento;tipo="atracada";}
+   else{fimBarra=new Date(agora.getTime()+12*3600000);tipo="atracada";estimada=true;}
+  }
+  if(fimBarra<=inicioBarra)return;
+  itens.push({navio:g.navio,berco:g.berco||"",inicio:inicioBarra,fim:fimBarra,tipo,estimada});
+ });
+ itens.sort((a,b)=>a.inicio-b.inicio||String(a.navio).localeCompare(String(b.navio),"pt-BR"));
+ const atracadosAgora=itens.filter(x=>x.inicio<=agora&&x.fim>agora).length;
+ const proximasEntradas=itens.filter(x=>x.inicio>agora).length;
+ resumo.innerHTML='<div class="estadia-indicador"><b>'+atracadosAgora+'</b><span>Navios atracados / previstos agora</span></div><div class="estadia-indicador"><b>'+proximasEntradas+'</b><span>Próximas entradas previstas</span></div><div class="estadia-indicador"><b>'+itens.length+'</b><span>Navios na linha do tempo</span></div>';
+ if(!itens.length){grafico.innerHTML='<div class="estadia-vazio">Nenhuma entrada ou saída futura/presente encontrada'+(porto?' para este porto.':'.')+'</div>';return;}
+ const fimMax=new Date(Math.max(agora.getTime()+24*3600000,...itens.map(x=>x.fim.getTime())));
+ const horas=Math.max(24,Math.ceil((fimMax-inicio)/3600000)+1),largura=horas*56;
+ const cabecalho=Array.from({length:horas},(_,i)=>{const d=new Date(inicio.getTime()+i*3600000);return '<div class="estadia-hora">'+(d.getHours()===0?d.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"})+'<br>':'')+String(d.getHours()).padStart(2,"0")+'h</div>';}).join("");
+ const agoraX=(agora-inicio)/3600000*56;
+ const linhas=itens.map(x=>{
+  const x1=Math.max(0,(x.inicio-inicio)/3600000*56),x2=Math.max(x1+3,(x.fim-inicio)/3600000*56),w=Math.max(3,x2-x1);
+  const fade=x.estimada?'background:linear-gradient(90deg,'+(x.tipo==="atracada"?'#16845b':'#2383c6')+' 0%, '+(x.tipo==="atracada"?'#16845b':'#2383c6')+' 55%, transparent 100%);':'';
+  const label=(x.inicio<=agora?'Desde agora':x.inicio.toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}))+' → '+(x.estimada?'estimativa 12h':x.fim.toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}));
+  return '<div class="estadia-linha"><div class="estadia-nome" title="'+esc(x.navio)+'"><span>'+esc(x.navio)+'</span><small class="estadia-berco">'+esc(x.berco)+'</small></div><div class="estadia-trilho" style="width:'+largura+'px"><div class="estadia-agora" style="left:'+agoraX+'px"></div><div class="estadia-barra '+x.tipo+'" style="left:'+x1+'px;width:'+w+'px;'+fade+'" title="'+esc(label)+'"><span class="estadia-barra-label">'+esc(label)+'</span></div></div></div>';
+ }).join("");
+ grafico.innerHTML='<div class="estadia-scroll"><div class="estadia-cabecalho"><div class="estadia-nome">Navio / berço</div><div class="estadia-horas">'+cabecalho+'</div></div>'+linhas+'</div>';
+}
+
 function render(){
  const q=norm($("busca").value).toLowerCase(),t=norm($("tipo").value),s=norm($("situacao").value),p=norm($("porto").value);
  const data=rows.filter(r=>{
@@ -223,6 +328,7 @@ function render(){
  });
  $("tabela").innerHTML=data.length?data.map(r=>'<tr class="'+statusClass(r.situacao)+'"><td><input class="monitor-navio" type="checkbox" data-navio="'+esc(norm(r.navio))+'" aria-label="Monitorar '+esc(r.navio)+'" '+(monitoredShips.has(norm(r.navio))?'checked':'')+'></td><td><strong>'+esc(r.navio)+'</strong></td><td>'+esc(r.data)+'</td><td>'+esc(r.hora)+'</td><td>'+esc(r.tipo)+'</td><td>'+esc(r.porto)+'</td><td>'+esc(r.berco)+'</td><td><span class="status-pill '+statusClass(r.situacao)+'">'+esc(r.situacao)+'</span></td></tr>').join(""):'<tr><td colspan="8" class="empty">Nenhuma manobra encontrada.</td></tr>';
  renderComparativoDiario();
+ renderEstadiaNavios();
  $("meta").innerHTML=data.length+" de "+rows.length+" manobra(s) monitorada(s)<br>Última atualização: "+(window.ultimaAtualizacao||"—");
 }
 const BERCOS_MONITORADOS=new Set(["VIX101","VIX102","VIX103","VIX201","VIX202","VIX203","VIX204","VIX206","VIX207","VIX904","VIX905","VIX906","PRMPS1","PRMPS2","PRMPS3","RCH101","RCH102","RCH103","RCH501","RCH502","RCH503","RCH504"]);
