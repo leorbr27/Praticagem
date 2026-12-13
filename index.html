@@ -96,6 +96,12 @@ footer{text-align:center;color:#74818c;font-size:11px;padding:12px 4px}
 .estadia-barra.atracada{background:#16845b}
 .estadia-barra .estadia-barra-label{display:block;color:white;font-size:10px;font-weight:800;line-height:22px;padding:0 6px;white-space:nowrap;overflow:hidden;text-overflow:clip}
 .estadia-vazio{padding:18px;text-align:center;background:#f3f6f9;color:#687684;border-radius:10px;font-size:13px}
+.estadia-scroll{position:relative;touch-action:pan-x pan-y}
+.estadia-hora.estadia-hora-destaque{background:#0b1f33;color:#fff;font-weight:900;box-shadow:inset 0 -3px 0 #f59e0b}
+.estadia-cursor-overlay{position:absolute;top:0;left:0;height:100%;pointer-events:none;z-index:5}
+.estadia-cursor-line{position:absolute;top:0;bottom:0;width:2px;background:#f59e0b;box-shadow:0 0 0 1px #fff;display:none}
+.estadia-cursor-label{position:absolute;top:2px;transform:translateX(-50%);padding:4px 7px;border-radius:6px;background:#0b1f33;color:#fff;font-size:11px;font-weight:900;white-space:nowrap;display:none;box-shadow:0 2px 6px #0003}
+
 @media(max-width:520px){.estadia-cabecalho,.estadia-linha{grid-template-columns:120px max-content}.estadia-nome{width:120px}.estadia-horas{grid-auto-columns:10.4px}.estadia-hora{width:10.4px}.estadia-trilho{background-size:10.4px 100%}}
 
 </style>
@@ -254,6 +260,40 @@ function renderComparativoDiario(){
 }
 
 
+
+function instalarCursorEstadia(scroll){
+ if(!scroll||scroll.dataset.cursorAtivo==="1")return;
+ scroll.dataset.cursorAtivo="1";
+ const overlay=scroll.querySelector(".estadia-cursor-overlay");
+ const linha=scroll.querySelector(".estadia-cursor-line");
+ const etiqueta=scroll.querySelector(".estadia-cursor-label");
+ const cabecalho=scroll.querySelector(".estadia-horas");
+ if(!overlay||!linha||!etiqueta||!cabecalho)return;
+ let ativo=false;
+ const ocultar=()=>{linha.style.display="none";etiqueta.style.display="none";cabecalho.querySelectorAll(".estadia-hora-destaque").forEach(el=>el.classList.remove("estadia-hora-destaque"));};
+ const atualizar=e=>{
+  const rect=scroll.getBoundingClientRect();
+  const x=e.clientX-rect.left+scroll.scrollLeft-150;
+  const largura=Number(scroll.dataset.larguraHoras||0);
+  if(x<0||x>largura){ocultar();return;}
+  const indice=Math.min(Math.floor(x/11.2),cabecalho.children.length-1);
+  if(indice<0)return;
+  const instante=new Date(Number(scroll.dataset.inicioMs)+x/11.2*3600000);
+  linha.style.left=(150+x)+"px";linha.style.display="block";
+  etiqueta.style.left=(150+x)+"px";
+  etiqueta.textContent=String(instante.getHours()).padStart(2,"0")+":"+String(instante.getMinutes()).padStart(2,"0");
+  etiqueta.style.display="block";
+  cabecalho.querySelectorAll(".estadia-hora-destaque").forEach(el=>el.classList.remove("estadia-hora-destaque"));
+  cabecalho.children[indice]?.classList.add("estadia-hora-destaque");
+ };
+ scroll.addEventListener("pointerdown",e=>{ativo=true;atualizar(e);});
+ scroll.addEventListener("pointermove",e=>{if(ativo)atualizar(e);});
+ const encerrar=()=>{ativo=false;ocultar();};
+ scroll.addEventListener("pointerup",encerrar);
+ scroll.addEventListener("pointercancel",encerrar);
+ scroll.addEventListener("pointerleave",e=>{if(e.pointerType!=="touch")encerrar();});
+}
+
 function renderEstadiaNavios(){
  const resumo=$("estadiaResumo"),grafico=$("estadiaGrafico");
  if(!resumo||!grafico)return;
@@ -317,7 +357,8 @@ function renderEstadiaNavios(){
   const label=(x.inicio<=agora?'Desde agora':x.inicio.toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}))+' → '+(x.estimada?'12h + esmaecimento':x.fim.toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}));
   return '<div class="estadia-linha"><div class="estadia-nome" title="'+esc(x.navio)+'"><span>'+esc(x.navio)+'</span><small class="estadia-berco">'+esc(x.berco)+'</small></div><div class="estadia-trilho" style="width:'+largura+'px"><div class="estadia-agora" style="left:'+agoraX+'px"></div><div class="estadia-barra '+x.tipo+'" style="left:'+x1+'px;width:'+w+'px;'+fade+'" title="'+esc(label)+'"><span class="estadia-barra-label">'+esc(label)+'</span></div></div></div>';
  }).join("");
- grafico.innerHTML='<div class="estadia-scroll"><div class="estadia-cabecalho"><div class="estadia-nome">Navio / berço</div><div class="estadia-horas">'+cabecalho+'</div></div>'+linhas+'</div>';
+ grafico.innerHTML='<div class="estadia-scroll" data-inicio-ms="'+inicio.getTime()+'" data-largura-horas="'+largura+'"><div class="estadia-cabecalho"><div class="estadia-nome">Navio / berço</div><div class="estadia-horas">'+cabecalho+'</div></div>'+linhas+'<div class="estadia-cursor-overlay" style="width:'+(150+largura)+'px"><div class="estadia-cursor-line"></div><div class="estadia-cursor-label"></div></div></div>';
+ instalarCursorEstadia(grafico.querySelector(".estadia-scroll"));
 }
 
 function render(){
