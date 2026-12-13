@@ -85,7 +85,7 @@ footer{text-align:center;color:#74818c;font-size:11px;padding:12px 4px}
 .estadia-cabecalho{position:sticky;top:0;background:#eef3f7;z-index:2}
 .estadia-nome{width:150px;padding:8px;font-size:11px;font-weight:800;color:#344454;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-right:1px solid #e1e7ed}
 .estadia-horas{display:grid;grid-auto-columns:11.2px;grid-auto-flow:column}
-.estadia-hora{width:11.2px;text-align:center;padding:7px 0;font-size:10px;color:#526273;border-left:1px solid #dfe6ec}
+.estadia-hora{width:11.2px;text-align:center;padding:7px 0;font-size:10px;color:#526273;border-left:1px solid #dfe6ec}.estadia-hora.dia-claro{background:#f7f8fa}.estadia-hora.dia-escuro{background:#e9edf1}.estadia-trilho{background-color:transparent}.estadia-faixa-dia{position:absolute;top:0;bottom:0;pointer-events:none}.estadia-faixa-dia.dia-claro{background:#f7f8fa}.estadia-faixa-dia.dia-escuro{background:#e9edf1}
 .estadia-linha{min-height:38px;border-top:1px solid #edf0f2}
 .estadia-linha .estadia-nome{display:flex;align-items:center;justify-content:space-between;gap:5px}
 .estadia-berco{font-size:9px;color:#74818c;font-weight:500}
@@ -353,13 +353,18 @@ function renderEstadiaNavios(){
  if(!itens.length){grafico.innerHTML='<div class="estadia-vazio">Nenhuma entrada ou saída futura/presente encontrada'+(porto?' para este porto.':'.')+'</div>';return;}
  const fimMax=new Date(Math.max(agora.getTime()+24*3600000,...itens.map(x=>x.fim.getTime())));
  const horas=Math.max(24,Math.ceil((fimMax-inicio)/3600000)+1),largura=horas*11.2;
- const cabecalho=Array.from({length:horas},(_,i)=>{const d=new Date(inicio.getTime()+i*3600000);return '<div class="estadia-hora">'+(d.getHours()===0?d.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"})+'<br>':'')+String(d.getHours()).padStart(2,"0")+'h</div>';}).join("");
+ const diaReferencia=new Date(agora.getFullYear(),agora.getMonth(),agora.getDate()).getTime();
+ const indiceDia=d=>Math.round((new Date(d.getFullYear(),d.getMonth(),d.getDate()).getTime()-diaReferencia)/86400000);
+ const cabecalho=Array.from({length:horas},(_,i)=>{const d=new Date(inicio.getTime()+i*3600000),tom=indiceDia(d)%2===0?"claro":"escuro";return '<div class="estadia-hora dia-'+tom+'">'+(d.getHours()===0?d.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"})+'<br>':'')+String(d.getHours()).padStart(2,"0")+'h</div>';}).join("");
+ const faixasDia=[];let faixaInicio=0,faixaData=new Date(inicio);
+ for(let i=1;i<=horas;i++){const d=i<horas?new Date(inicio.getTime()+i*3600000):null;if(!d||d.getDate()!==faixaData.getDate()||d.getMonth()!==faixaData.getMonth()||d.getFullYear()!==faixaData.getFullYear()){const tom=indiceDia(faixaData)%2===0?"claro":"escuro";faixasDia.push('<div class="estadia-faixa-dia dia-'+tom+'" style="left:'+(faixaInicio*11.2)+'px;width:'+((i-faixaInicio)*11.2)+'px"></div>');faixaInicio=i;if(d)faixaData=d;}}
+ const fundoDias=faixasDia.join("");
  const agoraX=(agora-inicio)/3600000*11.2;
  const linhas=itens.map(x=>{
   const x1=Math.max(0,(x.inicio-inicio)/3600000*11.2),x2=Math.max(x1+3,(x.fim-inicio)/3600000*11.2),w=Math.max(3,x2-x1);
   const fade=x.estimada?'background:linear-gradient(90deg,'+(x.tipo==="atracada"?'#16845b':'#2383c6')+' 0%, '+(x.tipo==="atracada"?'#16845b':'#2383c6')+' 66.7%, transparent 100%);':'';
   const label=(x.inicio<=agora?'Desde agora':x.inicio.toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}))+' → '+(x.estimada?'12h + esmaecimento':x.fim.toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}));
-  return '<div class="estadia-linha"><div class="estadia-nome" title="'+esc(x.navio)+'"><span>'+esc(x.navio)+'</span><small class="estadia-berco">'+esc(x.berco)+'</small></div><div class="estadia-trilho" style="width:'+largura+'px"><div class="estadia-agora" style="left:'+agoraX+'px"></div><div class="estadia-barra '+x.tipo+'" style="left:'+x1+'px;width:'+w+'px;'+fade+'" title="'+esc(label)+'"><span class="estadia-barra-label">'+esc(label)+'</span></div></div></div>';
+  return '<div class="estadia-linha"><div class="estadia-nome" title="'+esc(x.navio)+'"><span>'+esc(x.navio)+'</span><small class="estadia-berco">'+esc(x.berco)+'</small></div><div class="estadia-trilho" style="width:'+largura+'px">'+fundoDias+'<div class="estadia-agora" style="left:'+agoraX+'px"></div><div class="estadia-barra '+x.tipo+'" style="left:'+x1+'px;width:'+w+'px;'+fade+'" title="'+esc(label)+'"><span class="estadia-barra-label">'+esc(label)+'</span></div></div></div>';
  }).join("");
  grafico.innerHTML='<div class="estadia-scroll" data-inicio-ms="'+inicio.getTime()+'" data-largura-horas="'+largura+'"><div class="estadia-cabecalho"><div class="estadia-nome">Navio / berço</div><div class="estadia-horas">'+cabecalho+'</div></div>'+linhas+'<div class="estadia-cursor-overlay" style="width:'+(150+largura)+'px"><div class="estadia-cursor-line"></div><div class="estadia-cursor-label"></div></div></div>';
  instalarCursorEstadia(grafico.querySelector(".estadia-scroll"));
