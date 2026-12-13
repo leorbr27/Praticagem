@@ -355,7 +355,7 @@ function renderEstadiaNavios(){
  const horas=Math.max(24,Math.ceil((fimMax-inicio)/3600000)+1),largura=horas*11.2;
  const diaReferencia=new Date(agora.getFullYear(),agora.getMonth(),agora.getDate()).getTime();
  const indiceDia=d=>Math.round((new Date(d.getFullYear(),d.getMonth(),d.getDate()).getTime()-diaReferencia)/86400000);
- const cabecalho=Array.from({length:horas},(_,i)=>{const d=new Date(inicio.getTime()+i*3600000),tom=indiceDia(d)%2===0?"claro":"escuro";return '<div class="estadia-hora dia-'+tom+'">'+(d.getHours()===0?d.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"})+'<br>':'')+String(d.getHours()).padStart(2,"0")+'h</div>';}).join("");
+ const cabecalho=Array.from({length:horas},(_,i)=>{const d=new Date(inicio.getTime()+i*3600000),tom=indiceDia(d)%2===0?"claro":"escuro",hora=d.getHours();return '<div class="estadia-hora dia-'+tom+'">'+(hora===0?d.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"})+'<br>':'')+([1,7,13,19].includes(hora)?String(hora).padStart(2,"0")+'h':'')+'</div>';}).join("");
  const faixasDia=[];let faixaInicio=0,faixaData=new Date(inicio);
  for(let i=1;i<=horas;i++){const d=i<horas?new Date(inicio.getTime()+i*3600000):null;if(!d||d.getDate()!==faixaData.getDate()||d.getMonth()!==faixaData.getMonth()||d.getFullYear()!==faixaData.getFullYear()){const tom=indiceDia(faixaData)%2===0?"claro":"escuro";faixasDia.push('<div class="estadia-faixa-dia dia-'+tom+'" style="left:'+(faixaInicio*11.2)+'px;width:'+((i-faixaInicio)*11.2)+'px"></div>');faixaInicio=i;if(d)faixaData=d;}}
  const fundoDias=faixasDia.join("");
