@@ -43,6 +43,31 @@ tr.status-impedida:hover td{background:#fecaca}
 footer{text-align:center;color:#74818c;font-size:11px;padding:12px 4px}
 @media(max-width:720px){.filters{grid-template-columns:1fr 1fr}.filters input{grid-column:1/-1}.filters button{width:100%}}
 .header-actions #limparMonitoramentos{background:#526170}@media(max-width:520px){header .header-actions{float:none;display:flex;flex-direction:column;width:100%;margin-top:12px}.header-actions .analysis-link,.header-actions button{width:100%}}
+/* Comparativo diário de entradas e saídas */
+.comparativo-diario{background:#fff;border-radius:14px;padding:14px;margin:0 0 12px;box-shadow:0 2px 12px #0000000a}
+.comparativo-diario h2{margin:0 0 4px;font-size:18px;color:#0b1f33}
+.comparativo-diario .comparativo-sub{margin:0 0 12px;color:#687684;font-size:12px}
+.comparativo-legenda{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:12px;font-size:12px;color:#526273}
+.comparativo-legenda span{display:inline-flex;align-items:center;gap:6px}
+.comparativo-legenda i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.comparativo-lista{display:grid;gap:10px}
+.comparativo-dia{display:grid;grid-template-columns:90px minmax(0,1fr) 88px;gap:10px;align-items:center}
+.comparativo-data{font-size:12px;font-weight:800;color:#344454}
+.comparativo-barras{display:grid;gap:4px;min-width:0}
+.comparativo-barra-linha{height:13px;background:#eef2f6;border-radius:99px;overflow:hidden}
+.comparativo-barra{height:100%;min-width:0;border-radius:99px;transition:width .25s ease}
+.comparativo-barra.entrada{background:#2383c6}
+.comparativo-barra.saida{background:#e58b32}
+.comparativo-numeros{text-align:right;font-size:12px;font-weight:700;color:#344454;white-space:nowrap}
+.comparativo-total{font-size:10px;color:#74818c;font-weight:500}
+.comparativo-vazio{text-align:center;padding:18px;color:#687684;font-size:13px;background:#f3f6f9;border-radius:10px}
+.comparativo-resumo{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.comparativo-indicador{background:#f3f6f9;border-radius:10px;padding:9px 12px;flex:1;min-width:110px}
+.comparativo-indicador b{display:block;font-size:20px;color:#0b1f33}
+.comparativo-indicador span{font-size:11px;color:#687684}
+@media(max-width:520px){.comparativo-dia{grid-template-columns:68px minmax(0,1fr) 76px;gap:6px}.comparativo-data,.comparativo-numeros{font-size:11px}.comparativo-indicador{min-width:calc(50% - 8px)}}
+
+
 </style>
 </head>
 <body>
@@ -60,7 +85,14 @@ footer{text-align:center;color:#74818c;font-size:11px;padding:12px 4px}
 <thead><tr><th>Monitorar</th><th>Nome do navio</th><th>Data</th><th>Hora</th><th>Tipo</th><th>Porto</th><th>Berço</th><th>Situação</th></tr></thead>
 <tbody id="tabela"><tr><td colspan="8" class="empty">Carregando...</td></tr></tbody>
 </table></section>
-<section id="historicoOperacional" style="margin-top:14px;background:#fff;border-radius:14px;padding:14px;box-shadow:0 2px 12px #0000000a"><h2 style="margin:0 0 5px;font-size:18px;color:#0b1f33">📊 Histórico operacional</h2><p style="margin:0 0 12px;color:#687684;font-size:12px">Registros coletados neste dispositivo enquanto a página estiver aberta. Retenção local dos últimos 30 dias.</p><div id="historicoResumo" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px"></div><div style="margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:12px"><div><strong style="font-size:13px">Berços com mais manobras</strong><div id="historicoBercos" style="font-size:13px;color:#344454;margin-top:6px">Aguardando dados…</div></div><div><strong style="font-size:13px">Paralisações observadas</strong><div id="historicoParalisacoes" style="font-size:13px;color:#344454;margin-top:6px">Aguardando dados…</div></div></div><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px;flex-wrap:wrap"><small id="historicoAtualizado" style="color:#74818c">Nenhum histórico local ainda.</small><button id="limparHistorico" type="button" style="background:#526170;min-height:34px;padding:6px 10px;font-size:12px">Limpar histórico local</button></div></section><style>.status-pill{display:inline-block;border-radius:999px;padding:4px 7px;font-size:11px;font-weight:800;background:#e8edf2;color:#344454}.status-pill.status-marcada{background:#dcfce7;color:#166534}.status-pill.status-iniciada{background:#fef3c7;color:#92400e}.status-pill.status-impedida{background:#fee2e2;color:#991b1b}.historico-card{background:#f3f6f9;border-radius:10px;padding:10px;min-width:0}.historico-card b{display:block;font-size:20px;color:#0b1f33}.historico-card span{font-size:11px;color:#687684}@media(max-width:520px){#historicoOperacional>div:nth-of-type(2){grid-template-columns:1fr!important}}</style><footer id="rodape">Fonte: Praticagem Espírito Santo · Última atualização: —</footer>
+<section id="historicoOperacional" style="margin-top:14px;background:#fff;border-radius:14px;padding:14px;box-shadow:0 2px 12px #0000000a"><h2 style="margin:0 0 5px;font-size:18px;color:#0b1f33">📊 Histórico operacional</h2><p style="margin:0 0 12px;color:#687684;font-size:12px">Registros coletados neste dispositivo enquanto a página estiver aberta. Retenção local dos últimos 30 dias.</p><div id="historicoResumo" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px"></div><div style="margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:12px"><div><strong style="font-size:13px">Berços com mais manobras</strong><div id="historicoBercos" style="font-size:13px;color:#344454;margin-top:6px">Aguardando dados…</div></div><div><strong style="font-size:13px">Paralisações observadas</strong><div id="historicoParalisacoes" style="font-size:13px;color:#344454;margin-top:6px">Aguardando dados…</div></div></div><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px;flex-wrap:wrap"><small id="historicoAtualizado" style="color:#74818c">Nenhum histórico local ainda.</small><button id="limparHistorico" type="button" style="background:#526170;min-height:34px;padding:6px 10px;font-size:12px">Limpar histórico local</button></div></section><style>.status-pill{display:inline-block;border-radius:999px;padding:4px 7px;font-size:11px;font-weight:800;background:#e8edf2;color:#344454}.status-pill.status-marcada{background:#dcfce7;color:#166534}.status-pill.status-iniciada{background:#fef3c7;color:#92400e}.status-pill.status-impedida{background:#fee2e2;color:#991b1b}.historico-card{background:#f3f6f9;border-radius:10px;padding:10px;min-width:0}.historico-card b{display:block;font-size:20px;color:#0b1f33}.historico-card span{font-size:11px;color:#687684}@media(max-width:520px){#historicoOperacional>div:nth-of-type(2){grid-template-columns:1fr!important}}</style><section id="comparativoDiario" class="comparativo-diario">
+ <h2>📅 Previsão diária de movimentação</h2>
+ <p class="comparativo-sub">Navios distintos previstos para entrada e saída por dia. Manobras intermediárias e canceladas não entram nesta contagem. O filtro de porto acima também é aplicado.</p>
+ <div id="comparativoResumo" class="comparativo-resumo"></div>
+ <div class="comparativo-legenda"><span><i style="background:#2383c6"></i> Entradas</span><span><i style="background:#e58b32"></i> Saídas</span></div>
+ <div id="comparativoLista" class="comparativo-lista"><div class="comparativo-vazio">Aguardando dados...</div></div>
+</section>
+<footer id="rodape">Fonte: Praticagem Espírito Santo · Última atualização: —</footer>
 <div id="ultimoCommitGitHub" style="text-align:center;color:#74818c;font-size:11px;padding:4px 4px 12px">Último commit do GitHub: consultando…</div>
 <script>
 (async function mostrarUltimoCommitGitHub(){
@@ -141,6 +173,48 @@ function preencherPortos(){
  $("porto").innerHTML='<option value="">Todos os portos</option>'+portos.map(p=>'<option value="'+esc(p)+'">'+esc(p)+'</option>').join("");
  if(portos.includes(atual))$("porto").value=atual;
 }
+function renderComparativoDiario(){
+ const resumo=$("comparativoResumo"),lista=$("comparativoLista");
+ if(!resumo||!lista)return;
+ const porto=norm($("porto")?.value||"");
+ const porDia=new Map();
+ rows.forEach(r=>{
+  const tipo=norm(r.tipo),situacao=norm(r.situacao);
+  if((tipo!=="ENTRADA"&&tipo!=="SAIDA")||situacao==="CANCELADA")return;
+  if(porto&&norm(r.porto)!==porto)return;
+  const m=String(r.data||"").match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+  if(!m)return;
+  const dia=new Date(Number(m[3]),Number(m[2])-1,Number(m[1]));
+  if(isNaN(dia.getTime()))return;
+  const chave=dia.getFullYear()+"-"+String(dia.getMonth()+1).padStart(2,"0")+"-"+String(dia.getDate()).padStart(2,"0");
+  if(!porDia.has(chave))porDia.set(chave,{data:dia,entradas:new Set(),saidas:new Set()});
+  const grupo=porDia.get(chave),navio=norm(r.navio);
+  if(!navio)return;
+  if(tipo==="ENTRADA")grupo.entradas.add(navio);
+  if(tipo==="SAIDA")grupo.saidas.add(navio);
+ });
+ if(!porDia.size){
+  resumo.innerHTML="";
+  lista.innerHTML='<div class="comparativo-vazio">Nenhuma previsão de entrada ou saída encontrada'+(porto?' para este porto.':'.')+'</div>';
+  return;
+ }
+ const datas=[...porDia.keys()].sort(),inicio=porDia.get(datas[0]).data,fim=porDia.get(datas[datas.length-1]).data;
+ const dias=[];
+ for(let d=new Date(inicio);d<=fim;d.setDate(d.getDate()+1)){
+  const chave=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+  const g=porDia.get(chave)||{entradas:new Set(),saidas:new Set()};
+  dias.push({chave,data:new Date(d),entradas:g.entradas.size,saidas:g.saidas.size});
+ }
+ const totalEntradas=dias.reduce((s,d)=>s+d.entradas,0),totalSaidas=dias.reduce((s,d)=>s+d.saidas,0);
+ const pico=Math.max(1,...dias.map(d=>Math.max(d.entradas,d.saidas)));
+ resumo.innerHTML='<div class="comparativo-indicador"><b>'+totalEntradas+'</b><span>Entradas no período</span></div><div class="comparativo-indicador"><b>'+totalSaidas+'</b><span>Saídas no período</span></div><div class="comparativo-indicador"><b>'+dias.length+'</b><span>Dias no intervalo</span></div>';
+ lista.innerHTML=dias.map(d=>{
+  const label=d.data.toLocaleDateString("pt-BR",{weekday:"short",day:"2-digit",month:"2-digit"}).replace(".","");
+  const wi=d.entradas?Math.max(2,d.entradas/pico*100):0,ws=d.saidas?Math.max(2,d.saidas/pico*100):0;
+  return '<div class="comparativo-dia"><div class="comparativo-data">'+label+'</div><div class="comparativo-barras"><div class="comparativo-barra-linha" title="Entradas: '+d.entradas+'"><div class="comparativo-barra entrada" style="width:'+wi+'%"></div></div><div class="comparativo-barra-linha" title="Saídas: '+d.saidas+'"><div class="comparativo-barra saida" style="width:'+ws+'%"></div></div></div><div class="comparativo-numeros">'+d.entradas+' / '+d.saidas+'<div class="comparativo-total">Total: '+(d.entradas+d.saidas)+'</div></div></div>';
+ }).join("");
+}
+
 function render(){
  const q=norm($("busca").value).toLowerCase(),t=norm($("tipo").value),s=norm($("situacao").value),p=norm($("porto").value);
  const data=rows.filter(r=>{
@@ -148,6 +222,7 @@ function render(){
   return (!q||texto.includes(q))&&(!t||norm(r.tipo)===t)&&(!s||norm(r.situacao)===s)&&(!p||norm(r.porto)===p);
  });
  $("tabela").innerHTML=data.length?data.map(r=>'<tr class="'+statusClass(r.situacao)+'"><td><input class="monitor-navio" type="checkbox" data-navio="'+esc(norm(r.navio))+'" aria-label="Monitorar '+esc(r.navio)+'" '+(monitoredShips.has(norm(r.navio))?'checked':'')+'></td><td><strong>'+esc(r.navio)+'</strong></td><td>'+esc(r.data)+'</td><td>'+esc(r.hora)+'</td><td>'+esc(r.tipo)+'</td><td>'+esc(r.porto)+'</td><td>'+esc(r.berco)+'</td><td><span class="status-pill '+statusClass(r.situacao)+'">'+esc(r.situacao)+'</span></td></tr>').join(""):'<tr><td colspan="8" class="empty">Nenhuma manobra encontrada.</td></tr>';
+ renderComparativoDiario();
  $("meta").innerHTML=data.length+" de "+rows.length+" manobra(s) monitorada(s)<br>Última atualização: "+(window.ultimaAtualizacao||"—");
 }
 const BERCOS_MONITORADOS=new Set(["VIX101","VIX102","VIX103","VIX201","VIX202","VIX203","VIX204","VIX206","VIX207","VIX904","VIX905","VIX906","PRMPS1","PRMPS2","PRMPS3","RCH101","RCH102","RCH103","RCH501","RCH502","RCH503","RCH504"]);
