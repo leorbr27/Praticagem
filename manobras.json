@@ -1,25 +1,7 @@
 {
-  "atualizado_em": "2026-12-13T13:14:55.903876-03:00",
+  "atualizado_em": "2026-12-13T22:24:12.437170-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "LOG-IN PANTANAL",
-      "data": "13/12/2026",
-      "hora": "19:00",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX204",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "GREEN KOTKA",
-      "data": "13/12/2026",
-      "hora": "22:00",
-      "tipo": "MANOBRA",
-      "porto": "VIX",
-      "berco": "VIX203 VIX206",
-      "situacao": "PREVISTA"
-    },
     {
       "navio": "VORIAS",
       "data": "13/12/2026",
@@ -27,7 +9,7 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX905",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "MAERSK KATALIN",
@@ -36,16 +18,7 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX905",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "UROPHYLLA",
-      "data": "14/12/2026",
-      "hora": "03:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH102",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "GREEN VITORIA",
@@ -54,7 +27,7 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX203",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "BBC AUSTRIA",
@@ -63,6 +36,15 @@
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SSI VIGILANT",
+      "data": "14/12/2026",
+      "hora": "06:15",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX202",
       "situacao": "PREVISTA"
     },
     {
@@ -77,10 +59,19 @@
     {
       "navio": "ECO AVALON",
       "data": "14/12/2026",
-      "hora": "09:00",
+      "hora": "08:30",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX201",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "UROPHYLLA",
+      "data": "14/12/2026",
+      "hora": "15:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH102",
       "situacao": "PREVISTA"
     },
     {
