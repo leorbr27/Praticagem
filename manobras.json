@@ -1,25 +1,7 @@
 {
-  "atualizado_em": "2026-12-13T22:24:12.437170-03:00",
+  "atualizado_em": "2026-12-14T03:31:45.263228-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "VORIAS",
-      "data": "13/12/2026",
-      "hora": "23:53",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX905",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "MAERSK KATALIN",
-      "data": "14/12/2026",
-      "hora": "00:53",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX905",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "GREEN VITORIA",
       "data": "14/12/2026",
@@ -32,11 +14,20 @@
     {
       "navio": "BBC AUSTRIA",
       "data": "14/12/2026",
-      "hora": "06:00",
+      "hora": "05:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS2",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "NORD HELSINKI",
+      "data": "14/12/2026",
+      "hora": "06:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "MARCADA"
     },
     {
       "navio": "SSI VIGILANT",
@@ -45,15 +36,6 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX202",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "NORD HELSINKI",
-      "data": "14/12/2026",
-      "hora": "07:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
@@ -72,6 +54,24 @@
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH102",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "BABITONGA BAY",
+      "data": "15/12/2026",
+      "hora": "04:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "ELEFSIS",
+      "data": "15/12/2026",
+      "hora": "05:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
       "situacao": "PREVISTA"
     },
     {
