@@ -1,25 +1,7 @@
 {
-  "atualizado_em": "2026-12-14T12:52:56.939851-03:00",
+  "atualizado_em": "2026-12-14T23:35:10.620547-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "SSI VIGILANT",
-      "data": "14/12/2026",
-      "hora": "18:00",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX202",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "UROPHYLLA",
-      "data": "14/12/2026",
-      "hora": "21:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH102",
-      "situacao": "PREVISTA"
-    },
     {
       "navio": "LOG-IN PANTANAL",
       "data": "15/12/2026",
@@ -27,16 +9,16 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX204",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
-      "navio": "LOG-IN DISCOVERY",
+      "navio": "SSI VIGILANT",
       "data": "15/12/2026",
-      "hora": "08:04",
+      "hora": "04:30",
       "tipo": "ENTRADA",
       "porto": "VIX",
-      "berco": "VIX204",
-      "situacao": "PREVISTA"
+      "berco": "VIX202",
+      "situacao": "MARCADA"
     },
     {
       "navio": "ECO AVALON",
@@ -45,6 +27,51 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX201",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "GREEN KOTKA",
+      "data": "15/12/2026",
+      "hora": "17:33",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX206",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "LOG-IN DISCOVERY",
+      "data": "16/12/2026",
+      "hora": "07:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX204",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "STAR LYGRA",
+      "data": "17/12/2026",
+      "hora": "02:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH101",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "BABITONGA BAY",
+      "data": "17/12/2026",
+      "hora": "07:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "ELEFSIS",
+      "data": "17/12/2026",
+      "hora": "08:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
       "situacao": "PREVISTA"
     },
     {
@@ -57,30 +84,39 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "BABITONGA BAY",
+      "navio": "NORD HELSINKI",
       "data": "17/12/2026",
       "hora": "21:00",
       "tipo": "SAIDA",
       "porto": "PRM",
-      "berco": "PRMPS3",
+      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "ELEFSIS",
+      "navio": "UROPHYLLA",
+      "data": "17/12/2026",
+      "hora": "21:00",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH102",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "ASTRO NEKKAR",
       "data": "17/12/2026",
       "hora": "22:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
-      "berco": "PRMPS3",
+      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "NORD HELSINKI",
+      "navio": "SAGA FANTASY",
       "data": "18/12/2026",
-      "hora": "07:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
+      "hora": "09:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH103",
       "situacao": "PREVISTA"
     },
     {
@@ -94,11 +130,29 @@
     },
     {
       "navio": "MED LIGURIA",
-      "data": "21/12/2026",
-      "hora": "21:00",
+      "data": "20/12/2026",
+      "hora": "01:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "CHARIOTEER",
+      "data": "20/12/2026",
+      "hora": "02:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SW SUNBRIGHT",
+      "data": "21/12/2026",
+      "hora": "19:19",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX207",
       "situacao": "PREVISTA"
     }
   ]
