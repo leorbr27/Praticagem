@@ -1,25 +1,7 @@
 {
-  "atualizado_em": "2026-12-14T23:35:10.620547-03:00",
+  "atualizado_em": "2026-12-15T09:16:35.832120-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "LOG-IN PANTANAL",
-      "data": "15/12/2026",
-      "hora": "00:31",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX204",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "SSI VIGILANT",
-      "data": "15/12/2026",
-      "hora": "04:30",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX202",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "ECO AVALON",
       "data": "15/12/2026",
