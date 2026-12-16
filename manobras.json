@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-16T16:42:50.964993-03:00",
+  "atualizado_em": "2026-12-16T20:14:07.568962-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "MAERSK KATALIN",
-      "data": "16/12/2026",
-      "hora": "17:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX905",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "BOW AGATHE",
       "data": "16/12/2026",
@@ -18,39 +9,48 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX207",
-      "situacao": "MARCADA"
+      "situacao": "INICIADA"
     },
     {
-      "navio": "STAR LYGRA",
+      "navio": "BABITONGA BAY",
       "data": "16/12/2026",
-      "hora": "21:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH101",
-      "situacao": "PREVISTA"
+      "hora": "19:40",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "INICIADA"
     },
     {
       "navio": "ELEFSIS",
       "data": "16/12/2026",
-      "hora": "22:00",
+      "hora": "20:40",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS3",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "UROPHYLLA",
+      "data": "17/12/2026",
+      "hora": "03:00",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH102",
       "situacao": "PREVISTA"
     },
     {
       "navio": "SSI VIGILANT",
       "data": "17/12/2026",
-      "hora": "02:30",
+      "hora": "03:00",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX202",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "ALLIANCE DIVA",
+      "navio": "DAHLIA",
       "data": "17/12/2026",
-      "hora": "08:16",
+      "hora": "04:00",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX202",
@@ -59,7 +59,7 @@
     {
       "navio": "GREEN KOTKA",
       "data": "17/12/2026",
-      "hora": "08:16",
+      "hora": "15:14",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX206",
@@ -84,12 +84,12 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "BABITONGA BAY",
+      "navio": "SAGA FANTASY",
       "data": "17/12/2026",
       "hora": "21:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH103",
       "situacao": "PREVISTA"
     },
     {
@@ -102,21 +102,12 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "UROPHYLLA",
+      "navio": "STAR LYGRA",
       "data": "17/12/2026",
-      "hora": "23:41",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH102",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SAGA FANTASY",
-      "data": "18/12/2026",
-      "hora": "02:00",
+      "hora": "23:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
-      "berco": "RCH103",
+      "berco": "RCH101",
       "situacao": "PREVISTA"
     },
     {
