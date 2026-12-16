@@ -1,42 +1,15 @@
 {
-  "atualizado_em": "2026-12-16T06:50:08.522583-03:00",
+  "atualizado_em": "2026-12-16T13:38:16.000167-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "LOG-IN DISCOVERY",
-      "data": "16/12/2026",
-      "hora": "07:04",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX204",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "GREEN KOTKA",
-      "data": "16/12/2026",
-      "hora": "14:01",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX206",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "DELOS II",
       "data": "16/12/2026",
-      "hora": "15:30",
+      "hora": "13:10",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX201",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "DAHLIA",
-      "data": "16/12/2026",
-      "hora": "18:00",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX207",
-      "situacao": "PREVISTA"
+      "situacao": "INICIADA"
     },
     {
       "navio": "MAERSK KATALIN",
@@ -45,6 +18,24 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX905",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "BOW AGATHE",
+      "data": "16/12/2026",
+      "hora": "20:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX207",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SSI VIGILANT",
+      "data": "17/12/2026",
+      "hora": "02:30",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX202",
       "situacao": "PREVISTA"
     },
     {
@@ -72,6 +63,24 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX202",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "GREEN KOTKA",
+      "data": "17/12/2026",
+      "hora": "08:16",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX206",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "LOG-IN DISCOVERY",
+      "data": "17/12/2026",
+      "hora": "19:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX204",
       "situacao": "PREVISTA"
     },
     {
