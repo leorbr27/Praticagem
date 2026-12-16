@@ -1,32 +1,41 @@
 {
-  "atualizado_em": "2026-12-16T13:38:16.000167-03:00",
+  "atualizado_em": "2026-12-16T16:42:50.964993-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "DELOS II",
-      "data": "16/12/2026",
-      "hora": "13:10",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX201",
-      "situacao": "INICIADA"
-    },
-    {
       "navio": "MAERSK KATALIN",
       "data": "16/12/2026",
-      "hora": "19:06",
+      "hora": "17:00",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX905",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "BOW AGATHE",
       "data": "16/12/2026",
-      "hora": "20:00",
+      "hora": "18:30",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX207",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "STAR LYGRA",
+      "data": "16/12/2026",
+      "hora": "21:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH101",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "ELEFSIS",
+      "data": "16/12/2026",
+      "hora": "22:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
       "situacao": "PREVISTA"
     },
     {
@@ -36,24 +45,6 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX202",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "BABITONGA BAY",
-      "data": "17/12/2026",
-      "hora": "07:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "ELEFSIS",
-      "data": "17/12/2026",
-      "hora": "08:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
       "situacao": "PREVISTA"
     },
     {
@@ -93,12 +84,12 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "STAR LYGRA",
+      "navio": "BABITONGA BAY",
       "data": "17/12/2026",
       "hora": "21:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH101",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
       "situacao": "PREVISTA"
     },
     {
