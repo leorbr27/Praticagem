@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-15T19:07:58.664983-03:00",
+  "atualizado_em": "2026-12-16T02:58:03.490481-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "ECO AVALON",
-      "data": "16/12/2026",
-      "hora": "00:19",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX201",
-      "situacao": "PREVISTA"
-    },
     {
       "navio": "LOG-IN DISCOVERY",
       "data": "16/12/2026",
