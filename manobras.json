@@ -1,11 +1,20 @@
 {
-  "atualizado_em": "2026-12-17T00:14:42.773481-03:00",
+  "atualizado_em": "2026-12-17T04:15:45.791754-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
+      "navio": "UROPHYLLA",
+      "data": "17/12/2026",
+      "hora": "06:00",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH102",
+      "situacao": "MARCADA"
+    },
+    {
       "navio": "SSI VIGILANT",
       "data": "17/12/2026",
-      "hora": "03:00",
+      "hora": "07:00",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX202",
@@ -14,19 +23,10 @@
     {
       "navio": "DAHLIA",
       "data": "17/12/2026",
-      "hora": "04:00",
+      "hora": "08:00",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX202",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "UROPHYLLA",
-      "data": "17/12/2026",
-      "hora": "07:00",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH102",
       "situacao": "PREVISTA"
     },
     {
