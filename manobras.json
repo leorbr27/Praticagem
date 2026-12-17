@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T04:15:45.791754-03:00",
+  "atualizado_em": "2026-12-17T06:50:06.316178-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -9,12 +9,12 @@
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH102",
-      "situacao": "MARCADA"
+      "situacao": "INICIADA"
     },
     {
       "navio": "SSI VIGILANT",
       "data": "17/12/2026",
-      "hora": "07:00",
+      "hora": "09:00",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX202",
@@ -23,7 +23,7 @@
     {
       "navio": "DAHLIA",
       "data": "17/12/2026",
-      "hora": "08:00",
+      "hora": "10:00",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX202",
