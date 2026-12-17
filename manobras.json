@@ -1,43 +1,7 @@
 {
-  "atualizado_em": "2026-12-16T20:14:07.568962-03:00",
+  "atualizado_em": "2026-12-16T22:07:37.551224-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "BOW AGATHE",
-      "data": "16/12/2026",
-      "hora": "18:30",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX207",
-      "situacao": "INICIADA"
-    },
-    {
-      "navio": "BABITONGA BAY",
-      "data": "16/12/2026",
-      "hora": "19:40",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "INICIADA"
-    },
-    {
-      "navio": "ELEFSIS",
-      "data": "16/12/2026",
-      "hora": "20:40",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "UROPHYLLA",
-      "data": "17/12/2026",
-      "hora": "03:00",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH102",
-      "situacao": "PREVISTA"
-    },
     {
       "navio": "SSI VIGILANT",
       "data": "17/12/2026",
@@ -54,6 +18,15 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX202",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "UROPHYLLA",
+      "data": "17/12/2026",
+      "hora": "07:00",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH102",
       "situacao": "PREVISTA"
     },
     {
