@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T16:14:24.867897-03:00",
+  "atualizado_em": "2026-12-17T17:30:01.937830-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -9,16 +9,7 @@
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH103",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "STAR LYGRA",
-      "data": "17/12/2026",
-      "hora": "23:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH101",
-      "situacao": "PREVISTA"
+      "situacao": "INICIADA"
     },
     {
       "navio": "LOG-IN DISCOVERY",
@@ -27,6 +18,15 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX204",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "BOW AGATHE",
+      "data": "18/12/2026",
+      "hora": "04:30",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX207",
       "situacao": "PREVISTA"
     },
     {
@@ -39,21 +39,12 @@
       "situacao": "MARCADA"
     },
     {
-      "navio": "BOW AGATHE",
-      "data": "18/12/2026",
-      "hora": "12:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX207",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "GREEN KOTKA",
+      "navio": "STAR LYGRA",
       "data": "18/12/2026",
       "hora": "15:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
-      "berco": "RCH102",
+      "berco": "RCH101",
       "situacao": "PREVISTA"
     },
     {
@@ -84,12 +75,30 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "SEAGEMS DIAMANTE",
+      "data": "19/12/2026",
+      "hora": "07:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX103",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "MED LIGURIA",
       "data": "20/12/2026",
       "hora": "01:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SAGA FANTASY",
+      "data": "20/12/2026",
+      "hora": "01:54",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH103",
       "situacao": "PREVISTA"
     },
     {
@@ -102,12 +111,30 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "SAGA FALCON",
+      "data": "20/12/2026",
+      "hora": "03:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH103",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "ELEFSIS",
       "data": "20/12/2026",
       "hora": "12:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "GREEN KOTKA",
+      "data": "21/12/2026",
+      "hora": "02:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH102",
       "situacao": "PREVISTA"
     },
     {
