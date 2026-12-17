@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-17T17:30:01.937830-03:00",
+  "atualizado_em": "2026-12-17T19:53:00.075178-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "SAGA FANTASY",
-      "data": "17/12/2026",
-      "hora": "16:30",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH103",
-      "situacao": "INICIADA"
-    },
     {
       "navio": "LOG-IN DISCOVERY",
       "data": "18/12/2026",
