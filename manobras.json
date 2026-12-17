@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-17T11:28:23.046524-03:00",
+  "atualizado_em": "2026-12-17T13:06:24.106781-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "SSI VIGILANT",
-      "data": "17/12/2026",
-      "hora": "10:20",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX202",
-      "situacao": "INICIADA"
-    },
     {
       "navio": "DAHLIA",
       "data": "17/12/2026",
@@ -18,16 +9,7 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX202",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "GREEN KOTKA",
-      "data": "17/12/2026",
-      "hora": "15:14",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX206",
-      "situacao": "PREVISTA"
+      "situacao": "INICIADA"
     },
     {
       "navio": "SAGA FANTASY",
@@ -39,21 +21,12 @@
       "situacao": "MARCADA"
     },
     {
-      "navio": "NORD HELSINKI",
+      "navio": "GREEN KOTKA",
       "data": "17/12/2026",
-      "hora": "21:00",
+      "hora": "17:34",
       "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "ASTRO NEKKAR",
-      "data": "17/12/2026",
-      "hora": "22:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
+      "porto": "VIX",
+      "berco": "VIX206",
       "situacao": "PREVISTA"
     },
     {
@@ -81,6 +54,24 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX207",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "NORD HELSINKI",
+      "data": "18/12/2026",
+      "hora": "21:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "ASTRO NEKKAR",
+      "data": "18/12/2026",
+      "hora": "22:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
@@ -117,6 +108,15 @@
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "ELEFSIS",
+      "data": "20/12/2026",
+      "hora": "12:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
       "situacao": "PREVISTA"
     },
     {
