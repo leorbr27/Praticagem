@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-18T11:37:10.474056-03:00",
+  "atualizado_em": "2026-12-18T12:24:51.291360-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "BOW AGATHE",
-      "data": "18/12/2026",
-      "hora": "14:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX207",
-      "situacao": "PREVISTA"
-    },
     {
       "navio": "STAR LYGRA",
       "data": "18/12/2026",
@@ -19,6 +10,15 @@
       "porto": "RCH",
       "berco": "RCH101",
       "situacao": "MARCADA"
+    },
+    {
+      "navio": "BOW AGATHE",
+      "data": "18/12/2026",
+      "hora": "16:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX207",
+      "situacao": "PREVISTA"
     },
     {
       "navio": "GREEN VITORIA",
