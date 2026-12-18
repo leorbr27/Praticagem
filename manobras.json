@@ -1,29 +1,11 @@
 {
-  "atualizado_em": "2026-12-18T05:50:33.963993-03:00",
+  "atualizado_em": "2026-12-18T11:37:10.474056-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "LOG-IN DISCOVERY",
-      "data": "18/12/2026",
-      "hora": "08:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX204",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "GREEN KOTKA",
-      "data": "18/12/2026",
-      "hora": "09:29",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX206",
-      "situacao": "MARCADA"
-    },
-    {
       "navio": "BOW AGATHE",
       "data": "18/12/2026",
-      "hora": "10:00",
+      "hora": "14:00",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX207",
@@ -32,37 +14,28 @@
     {
       "navio": "STAR LYGRA",
       "data": "18/12/2026",
-      "hora": "15:00",
+      "hora": "16:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH101",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "GREEN VITORIA",
       "data": "18/12/2026",
-      "hora": "23:00",
+      "hora": "21:00",
       "tipo": "MANOBRA",
       "porto": "VIX",
       "berco": "VIX203 VIX206",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "MED LIGURIA",
+      "navio": "GREEN SHANGHAI",
       "data": "19/12/2026",
-      "hora": "01:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "CHARIOTEER",
-      "data": "19/12/2026",
-      "hora": "02:00",
+      "hora": "05:08",
       "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
+      "porto": "VIX",
+      "berco": "VIX206",
       "situacao": "PREVISTA"
     },
     {
@@ -72,6 +45,15 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX103",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "DAHLIA",
+      "data": "19/12/2026",
+      "hora": "12:27",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX202",
       "situacao": "PREVISTA"
     },
     {
@@ -120,12 +102,39 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "JAMAICA BAY",
+      "data": "20/12/2026",
+      "hora": "23:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "GREEN KOTKA",
       "data": "21/12/2026",
       "hora": "02:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH102",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "MED LIGURIA",
+      "data": "21/12/2026",
+      "hora": "12:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "CHARIOTEER",
+      "data": "21/12/2026",
+      "hora": "13:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
       "situacao": "PREVISTA"
     },
     {
