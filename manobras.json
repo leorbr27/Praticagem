@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T20:46:00.889232-03:00",
+  "atualizado_em": "2026-12-17T22:55:07.025691-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -39,30 +39,30 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "NORD HELSINKI",
-      "data": "18/12/2026",
-      "hora": "21:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "ASTRO NEKKAR",
-      "data": "18/12/2026",
-      "hora": "22:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "GREEN VITORIA",
       "data": "18/12/2026",
       "hora": "23:00",
       "tipo": "MANOBRA",
       "porto": "VIX",
       "berco": "VIX203 VIX206",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "MED LIGURIA",
+      "data": "19/12/2026",
+      "hora": "01:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "CHARIOTEER",
+      "data": "19/12/2026",
+      "hora": "02:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
       "situacao": "PREVISTA"
     },
     {
@@ -75,12 +75,21 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "MED LIGURIA",
-      "data": "20/12/2026",
-      "hora": "01:00",
+      "navio": "NORD HELSINKI",
+      "data": "19/12/2026",
+      "hora": "19:00",
       "tipo": "SAIDA",
       "porto": "PRM",
-      "berco": "PRMPS1",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "ASTRO NEKKAR",
+      "data": "19/12/2026",
+      "hora": "20:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
@@ -90,15 +99,6 @@
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH103",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "CHARIOTEER",
-      "data": "20/12/2026",
-      "hora": "02:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
       "situacao": "PREVISTA"
     },
     {
@@ -113,7 +113,7 @@
     {
       "navio": "ELEFSIS",
       "data": "20/12/2026",
-      "hora": "12:00",
+      "hora": "22:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS3",
