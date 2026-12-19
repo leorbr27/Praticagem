@@ -1,29 +1,38 @@
 {
-  "atualizado_em": "2026-12-19T10:35:31.176636-03:00",
+  "atualizado_em": "2026-12-19T14:48:33.996956-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "DAHLIA",
+      "navio": "DRAWSKO",
       "data": "19/12/2026",
-      "hora": "11:00",
-      "tipo": "SAIDA",
+      "hora": "17:30",
+      "tipo": "ENTRADA",
       "porto": "VIX",
-      "berco": "VIX202",
+      "berco": "VIX207",
       "situacao": "MARCADA"
     },
     {
-      "navio": "ALLIANCE DIVA",
+      "navio": "SAGA FANTASY",
       "data": "19/12/2026",
-      "hora": "12:20",
+      "hora": "21:30",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH103",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "SAGA FALCON",
+      "data": "19/12/2026",
+      "hora": "22:30",
       "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX202",
+      "porto": "RCH",
+      "berco": "RCH103",
       "situacao": "MARCADA"
     },
     {
       "navio": "ELEFSIS",
-      "data": "19/12/2026",
-      "hora": "22:00",
+      "data": "20/12/2026",
+      "hora": "09:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS3",
@@ -31,29 +40,20 @@
     },
     {
       "navio": "JAMAICA BAY",
-      "data": "19/12/2026",
-      "hora": "23:00",
+      "data": "20/12/2026",
+      "hora": "10:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS3",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "SAGA FANTASY",
+      "navio": "GREEN SHANGHAI",
       "data": "20/12/2026",
-      "hora": "01:54",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH103",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SAGA FALCON",
-      "data": "20/12/2026",
-      "hora": "03:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH103",
+      "hora": "14:00",
+      "tipo": "MANOBRA",
+      "porto": "VIX",
+      "berco": "VIX203 VIX905",
       "situacao": "PREVISTA"
     },
     {
