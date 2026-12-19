@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "2026-12-18T20:10:38.242759-03:00",
+  "atualizado_em": "2026-12-18T22:52:26.202311-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
       "navio": "GREEN VITORIA",
-      "data": "18/12/2026",
-      "hora": "22:00",
+      "data": "19/12/2026",
+      "hora": "01:30",
       "tipo": "MANOBRA",
       "porto": "VIX",
       "berco": "VIX203 VIX206",
@@ -17,7 +17,7 @@
       "hora": "05:08",
       "tipo": "ENTRADA",
       "porto": "VIX",
-      "berco": "VIX206",
+      "berco": "VIX203",
       "situacao": "PREVISTA"
     },
     {
