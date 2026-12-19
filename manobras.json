@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-19T17:37:14.037505-03:00",
+  "atualizado_em": "2026-12-19T20:25:43.919011-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "DRAWSKO",
-      "data": "19/12/2026",
-      "hora": "17:30",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX207",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "SAGA FANTASY",
       "data": "19/12/2026",
@@ -48,6 +39,15 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "VIKING BRASILIA",
+      "data": "20/12/2026",
+      "hora": "13:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX101",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "GREEN SHANGHAI",
       "data": "20/12/2026",
       "hora": "14:00",
@@ -57,12 +57,39 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "LOG-IN PANTANAL",
+      "data": "20/12/2026",
+      "hora": "18:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX204",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "DRAWSKO",
+      "data": "20/12/2026",
+      "hora": "19:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX207",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "STAR LYGRA",
       "data": "21/12/2026",
       "hora": "03:40",
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH101",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "VORIAS",
+      "data": "21/12/2026",
+      "hora": "06:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX905",
       "situacao": "PREVISTA"
     },
     {
