@@ -1,42 +1,24 @@
 {
-  "atualizado_em": "2026-12-19T04:42:52.542984-03:00",
+  "atualizado_em": "2026-12-19T10:26:56.442503-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "GREEN SHANGHAI",
-      "data": "19/12/2026",
-      "hora": "05:08",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX203",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "NORD HELSINKI",
-      "data": "19/12/2026",
-      "hora": "07:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "LOYALTY",
-      "data": "19/12/2026",
-      "hora": "08:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "DAHLIA",
       "data": "19/12/2026",
-      "hora": "12:27",
+      "hora": "11:00",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX202",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "ALLIANCE DIVA",
+      "data": "19/12/2026",
+      "hora": "12:20",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX202",
+      "situacao": "MARCADA"
     },
     {
       "navio": "ELEFSIS",
