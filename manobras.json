@@ -1,24 +1,24 @@
 {
-  "atualizado_em": "2026-12-20T05:27:49.442918-03:00",
+  "atualizado_em": "2026-12-20T10:50:04.699207-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "ELEFSIS",
+      "navio": "GREEN SHANGHAI",
       "data": "20/12/2026",
-      "hora": "09:00",
+      "hora": "11:30",
       "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "PREVISTA"
+      "porto": "VIX",
+      "berco": "VIX203",
+      "situacao": "MARCADA"
     },
     {
-      "navio": "JAMAICA BAY",
+      "navio": "GREEN MUNGUBA",
       "data": "20/12/2026",
-      "hora": "10:00",
+      "hora": "12:30",
       "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "PREVISTA"
+      "porto": "VIX",
+      "berco": "VIX203",
+      "situacao": "MARCADA"
     },
     {
       "navio": "VIKING BRASILIA",
@@ -30,13 +30,13 @@
       "situacao": "MARCADA"
     },
     {
-      "navio": "GREEN SHANGHAI",
+      "navio": "STAR LYGRA",
       "data": "20/12/2026",
-      "hora": "14:00",
-      "tipo": "MANOBRA",
-      "porto": "VIX",
-      "berco": "VIX203 VIX905",
-      "situacao": "PREVISTA"
+      "hora": "14:30",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH101",
+      "situacao": "MARCADA"
     },
     {
       "navio": "LOG-IN PANTANAL",
@@ -45,7 +45,7 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX204",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "DRAWSKO",
@@ -57,12 +57,39 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "STAR LYGRA",
+      "navio": "ELEFSIS",
       "data": "21/12/2026",
-      "hora": "03:40",
+      "hora": "03:00",
       "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH101",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "JAMAICA BAY",
+      "data": "21/12/2026",
+      "hora": "04:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "LOYALTY",
+      "data": "21/12/2026",
+      "hora": "05:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "ASTRO NEKKAR",
+      "data": "21/12/2026",
+      "hora": "06:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
@@ -75,21 +102,30 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "GREEN VITORIA",
+      "data": "21/12/2026",
+      "hora": "07:08",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX206",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "BYD CHANGZHOU",
+      "data": "21/12/2026",
+      "hora": "08:40",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH101",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "GREEN KOTKA",
       "data": "21/12/2026",
       "hora": "09:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH102",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "BYD CHANGZHOU",
-      "data": "21/12/2026",
-      "hora": "10:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH101",
       "situacao": "PREVISTA"
     },
     {
