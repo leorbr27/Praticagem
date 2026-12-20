@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T20:31:04.451785-03:00",
+  "atualizado_em": "2026-12-19T23:02:33.771050-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -9,7 +9,7 @@
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH103",
-      "situacao": "MARCADA"
+      "situacao": "INICIADA"
     },
     {
       "navio": "SAGA FALCON",
@@ -45,7 +45,7 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX101",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "GREEN SHANGHAI",
