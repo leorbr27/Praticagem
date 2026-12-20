@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20T18:00:02.216151-03:00",
+  "atualizado_em": "2026-12-20T19:10:53.664156-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -23,7 +23,7 @@
     {
       "navio": "STAR LYGRA",
       "data": "21/12/2026",
-      "hora": "00:00",
+      "hora": "02:45",
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH101",
@@ -93,6 +93,15 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "SAKAR",
+      "data": "21/12/2026",
+      "hora": "11:30",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX207",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "LOYALTY",
       "data": "21/12/2026",
       "hora": "14:00",
@@ -111,12 +120,12 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "SW SUNBRIGHT",
+      "navio": "DELOS II",
       "data": "21/12/2026",
-      "hora": "19:19",
-      "tipo": "ENTRADA",
+      "hora": "20:30",
+      "tipo": "SAIDA",
       "porto": "VIX",
-      "berco": "VIX207",
+      "berco": "VIX201",
       "situacao": "PREVISTA"
     },
     {
@@ -126,6 +135,15 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX905",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SW SUNBRIGHT",
+      "data": "21/12/2026",
+      "hora": "21:30",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX201",
       "situacao": "PREVISTA"
     },
     {
