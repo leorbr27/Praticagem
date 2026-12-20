@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20T15:55:36.469561-03:00",
+  "atualizado_em": "2026-12-20T18:00:02.216151-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -9,69 +9,24 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX204",
-      "situacao": "MARCADA"
+      "situacao": "INICIADA"
     },
     {
-      "navio": "DRAWSKO",
+      "navio": "VIKING BRASILIA",
       "data": "20/12/2026",
-      "hora": "19:00",
+      "hora": "23:59",
       "tipo": "SAIDA",
       "porto": "VIX",
-      "berco": "VIX207",
+      "berco": "VIX101",
       "situacao": "PREVISTA"
     },
     {
       "navio": "STAR LYGRA",
-      "data": "20/12/2026",
-      "hora": "21:53",
+      "data": "21/12/2026",
+      "hora": "00:00",
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH101",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "ELEFSIS",
-      "data": "21/12/2026",
-      "hora": "03:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "JAMAICA BAY",
-      "data": "21/12/2026",
-      "hora": "04:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "LOYALTY",
-      "data": "21/12/2026",
-      "hora": "05:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "ASTRO NEKKAR",
-      "data": "21/12/2026",
-      "hora": "06:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "VORIAS",
-      "data": "21/12/2026",
-      "hora": "06:00",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX905",
       "situacao": "PREVISTA"
     },
     {
@@ -84,6 +39,15 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "DRAWSKO",
+      "data": "21/12/2026",
+      "hora": "08:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX207",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "BYD CHANGZHOU",
       "data": "21/12/2026",
       "hora": "08:40",
@@ -93,30 +57,57 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "ELEFSIS",
+      "data": "21/12/2026",
+      "hora": "10:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "GREEN KOTKA",
       "data": "21/12/2026",
-      "hora": "09:00",
+      "hora": "10:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH102",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "MED LIGURIA",
+      "navio": "JAMAICA BAY",
       "data": "21/12/2026",
-      "hora": "15:00",
-      "tipo": "SAIDA",
+      "hora": "11:00",
+      "tipo": "ENTRADA",
       "porto": "PRM",
-      "berco": "PRMPS1",
+      "berco": "PRMPS3",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "CHARIOTEER",
+      "navio": "GREEN SHANGHAI",
       "data": "21/12/2026",
-      "hora": "16:00",
+      "hora": "11:08",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX206",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "LOYALTY",
+      "data": "21/12/2026",
+      "hora": "14:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "ASTRO NEKKAR",
+      "data": "21/12/2026",
+      "hora": "15:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
-      "berco": "PRMPS1",
+      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
@@ -126,6 +117,42 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX207",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "VORIAS",
+      "data": "21/12/2026",
+      "hora": "20:30",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX905",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "MED LIGURIA",
+      "data": "21/12/2026",
+      "hora": "22:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "CHARIOTEER",
+      "data": "21/12/2026",
+      "hora": "23:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SAGA FALCON",
+      "data": "24/12/2026",
+      "hora": "12:00",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH103",
       "situacao": "PREVISTA"
     }
   ]
