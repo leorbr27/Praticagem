@@ -1,25 +1,7 @@
 {
-  "atualizado_em": "2026-12-19T23:18:58.904346-03:00",
+  "atualizado_em": "2026-12-20T04:52:15.388840-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "SAGA FANTASY",
-      "data": "19/12/2026",
-      "hora": "21:30",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH103",
-      "situacao": "INICIADA"
-    },
-    {
-      "navio": "SAGA FALCON",
-      "data": "19/12/2026",
-      "hora": "22:30",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH103",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "ELEFSIS",
       "data": "20/12/2026",
