@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-20T21:13:24.936721-03:00",
+  "atualizado_em": "2026-12-20T22:17:47.079558-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "VIKING BRASILIA",
-      "data": "20/12/2026",
-      "hora": "23:59",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX101",
-      "situacao": "PREVISTA"
-    },
     {
       "navio": "STAR LYGRA",
       "data": "21/12/2026",
@@ -19,6 +10,15 @@
       "porto": "RCH",
       "berco": "RCH101",
       "situacao": "MARCADA"
+    },
+    {
+      "navio": "VIKING BRASILIA",
+      "data": "21/12/2026",
+      "hora": "07:08",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX101",
+      "situacao": "PREVISTA"
     },
     {
       "navio": "GREEN VITORIA",
