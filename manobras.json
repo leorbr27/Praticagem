@@ -1,34 +1,7 @@
 {
-  "atualizado_em": "2026-12-21T14:03:01.189051-03:00",
+  "atualizado_em": "2026-12-21T18:46:20.652600-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "JAMAICA BAY",
-      "data": "21/12/2026",
-      "hora": "12:40",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "INICIADA"
-    },
-    {
-      "navio": "LOYALTY",
-      "data": "21/12/2026",
-      "hora": "17:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "ASTRO NEKKAR",
-      "data": "21/12/2026",
-      "hora": "18:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
     {
       "navio": "DRAWSKO",
       "data": "21/12/2026",
@@ -37,15 +10,6 @@
       "porto": "VIX",
       "berco": "VIX207",
       "situacao": "MARCADA"
-    },
-    {
-      "navio": "SAKAR",
-      "data": "21/12/2026",
-      "hora": "20:19",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX207",
-      "situacao": "PREVISTA"
     },
     {
       "navio": "VORIAS",
@@ -57,39 +21,30 @@
       "situacao": "MARCADA"
     },
     {
-      "navio": "DELOS II",
+      "navio": "LOYALTY",
       "data": "21/12/2026",
-      "hora": "21:30",
+      "hora": "21:00",
       "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX201",
+      "porto": "PRM",
+      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "SW SUNBRIGHT",
+      "navio": "ASTRO NEKKAR",
       "data": "21/12/2026",
-      "hora": "22:30",
+      "hora": "22:00",
       "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX201",
+      "porto": "PRM",
+      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "MED LIGURIA",
+      "navio": "SAKAR",
       "data": "21/12/2026",
       "hora": "23:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "CHARIOTEER",
-      "data": "22/12/2026",
-      "hora": "00:00",
       "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
+      "porto": "VIX",
+      "berco": "VIX207",
       "situacao": "PREVISTA"
     },
     {
@@ -102,6 +57,24 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "MED LIGURIA",
+      "data": "22/12/2026",
+      "hora": "07:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "CHARIOTEER",
+      "data": "22/12/2026",
+      "hora": "08:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "LOG-IN DISCOVERY",
       "data": "22/12/2026",
       "hora": "08:01",
@@ -111,10 +84,73 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "GREEN SHANGHAI",
+      "data": "22/12/2026",
+      "hora": "09:01",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX206",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "BRASILIA HIGHWAY",
+      "data": "22/12/2026",
+      "hora": "10:01",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX206",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "DELOS II",
+      "data": "22/12/2026",
+      "hora": "11:01",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX201",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SW SUNBRIGHT",
+      "data": "22/12/2026",
+      "hora": "12:01",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX201",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "GREEN KOTKA",
+      "data": "23/12/2026",
+      "hora": "21:00",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH102",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "SAGA FALCON",
       "data": "24/12/2026",
-      "hora": "12:00",
+      "hora": "02:48",
       "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH103",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "BYD CHANGZHOU",
+      "data": "24/12/2026",
+      "hora": "04:30",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH101",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "COSCO SHIPPING FAN RONG",
+      "data": "24/12/2026",
+      "hora": "05:00",
+      "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH103",
       "situacao": "PREVISTA"
