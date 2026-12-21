@@ -1,34 +1,7 @@
 {
-  "atualizado_em": "2026-12-21T10:27:58.641422-03:00",
+  "atualizado_em": "2026-12-21T14:03:01.189051-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "SEVEN SUN",
-      "data": "21/12/2026",
-      "hora": "10:00",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX906",
-      "situacao": "INICIADA"
-    },
-    {
-      "navio": "GREEN SHANGHAI",
-      "data": "21/12/2026",
-      "hora": "11:08",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX206",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "ELEFSIS",
-      "data": "21/12/2026",
-      "hora": "11:40",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "JAMAICA BAY",
       "data": "21/12/2026",
@@ -36,12 +9,12 @@
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS3",
-      "situacao": "MARCADA"
+      "situacao": "INICIADA"
     },
     {
       "navio": "LOYALTY",
       "data": "21/12/2026",
-      "hora": "16:00",
+      "hora": "17:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS2",
@@ -50,7 +23,7 @@
     {
       "navio": "ASTRO NEKKAR",
       "data": "21/12/2026",
-      "hora": "17:00",
+      "hora": "18:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS2",
@@ -63,7 +36,7 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX207",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "SAKAR",
@@ -77,16 +50,16 @@
     {
       "navio": "VORIAS",
       "data": "21/12/2026",
-      "hora": "20:19",
+      "hora": "20:30",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX905",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "DELOS II",
       "data": "21/12/2026",
-      "hora": "21:19",
+      "hora": "21:30",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX201",
@@ -95,7 +68,7 @@
     {
       "navio": "SW SUNBRIGHT",
       "data": "21/12/2026",
-      "hora": "22:19",
+      "hora": "22:30",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX201",
@@ -131,7 +104,7 @@
     {
       "navio": "LOG-IN DISCOVERY",
       "data": "22/12/2026",
-      "hora": "09:01",
+      "hora": "08:01",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX204",
