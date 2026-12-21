@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-21T02:35:54.156153-03:00",
+  "atualizado_em": "2026-12-21T04:24:00.989014-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "STAR LYGRA",
-      "data": "21/12/2026",
-      "hora": "00:30",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH101",
-      "situacao": "INICIADA"
-    },
     {
       "navio": "GREEN KOTKA",
       "data": "21/12/2026",
@@ -54,7 +45,7 @@
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH101",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "SEVEN SUN",
