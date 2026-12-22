@@ -1,69 +1,15 @@
 {
-  "atualizado_em": "2026-12-22T08:33:41.604948-03:00",
+  "atualizado_em": "2026-12-22T14:10:46.446409-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "LOG-IN PANTANAL",
-      "data": "22/12/2026",
-      "hora": "08:01",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX204",
-      "situacao": "INICIADA"
-    },
-    {
-      "navio": "GREEN SHANGHAI",
-      "data": "22/12/2026",
-      "hora": "08:01",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX206",
-      "situacao": "INICIADA"
-    },
-    {
-      "navio": "BRASILIA HIGHWAY",
-      "data": "22/12/2026",
-      "hora": "09:01",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX206",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "DELOS II",
-      "data": "22/12/2026",
-      "hora": "10:53",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX201",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "LOG-IN DISCOVERY",
-      "data": "22/12/2026",
-      "hora": "11:53",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX204",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "SW SUNBRIGHT",
-      "data": "22/12/2026",
-      "hora": "12:01",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX201",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "SAKAR",
       "data": "22/12/2026",
-      "hora": "12:30",
+      "hora": "14:00",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX207",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "SAPURA ONIX",
