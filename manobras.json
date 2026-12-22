@@ -1,25 +1,7 @@
 {
-  "atualizado_em": "2026-12-22T15:14:47.912560-03:00",
+  "atualizado_em": "2026-12-22T18:54:50.443532-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "SAKAR",
-      "data": "22/12/2026",
-      "hora": "14:00",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX207",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "SAPURA ONIX",
-      "data": "23/12/2026",
-      "hora": "00:00",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX103",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "MED LIGURIA",
       "data": "23/12/2026",
@@ -39,21 +21,39 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "GREEN KOTKA",
+      "navio": "BRASILIA HIGHWAY",
       "data": "23/12/2026",
-      "hora": "21:00",
+      "hora": "08:47",
       "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH102",
+      "porto": "VIX",
+      "berco": "VIX206",
       "situacao": "PREVISTA"
     },
     {
       "navio": "SAGA FALCON",
-      "data": "24/12/2026",
-      "hora": "02:48",
+      "data": "23/12/2026",
+      "hora": "10:00",
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH103",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SKANDI RECIFE",
+      "data": "23/12/2026",
+      "hora": "12:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX102",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "GREEN KOTKA",
+      "data": "24/12/2026",
+      "hora": "03:30",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH102",
       "situacao": "PREVISTA"
     },
     {
@@ -68,10 +68,19 @@
     {
       "navio": "COSCO SHIPPING FAN RONG",
       "data": "24/12/2026",
-      "hora": "05:00",
+      "hora": "05:30",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH103",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "GREEN SHANGHAI",
+      "data": "24/12/2026",
+      "hora": "16:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH102",
       "situacao": "PREVISTA"
     },
     {
