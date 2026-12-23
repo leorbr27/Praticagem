@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-23T04:54:37.798301-03:00",
+  "atualizado_em": "2026-12-23T07:42:22.778772-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "SAPURA ONIX",
-      "data": "23/12/2026",
-      "hora": "02:30",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX103",
-      "situacao": "INICIADA"
-    },
     {
       "navio": "BRASILIA HIGHWAY",
       "data": "23/12/2026",
@@ -45,7 +36,7 @@
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH103",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "SKANDI RECIFE",
