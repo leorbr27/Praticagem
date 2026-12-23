@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-23T17:43:48.802992-03:00",
+  "atualizado_em": "2026-12-23T19:11:20.935130-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "SKANDI RECIFE",
-      "data": "23/12/2026",
-      "hora": "16:30",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX102",
-      "situacao": "INICIADA"
-    },
     {
       "navio": "JAMAICA BAY",
       "data": "24/12/2026",
