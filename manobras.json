@@ -1,25 +1,7 @@
 {
-  "atualizado_em": "2026-12-23T14:36:23.475708-03:00",
+  "atualizado_em": "2026-12-23T17:43:48.802992-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "CHARIOTEER",
-      "data": "23/12/2026",
-      "hora": "14:45",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "COSCO SHIPPING FAN RONG",
-      "data": "23/12/2026",
-      "hora": "15:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH103",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "SKANDI RECIFE",
       "data": "23/12/2026",
@@ -27,7 +9,7 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX102",
-      "situacao": "MARCADA"
+      "situacao": "INICIADA"
     },
     {
       "navio": "JAMAICA BAY",
@@ -36,15 +18,6 @@
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "GREEN KOTKA",
-      "data": "24/12/2026",
-      "hora": "03:30",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH102",
       "situacao": "PREVISTA"
     },
     {
@@ -57,12 +30,30 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "GREEN KOTKA",
+      "data": "24/12/2026",
+      "hora": "05:30",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH102",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "GREEN SHANGHAI",
       "data": "24/12/2026",
-      "hora": "16:00",
+      "hora": "09:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH102",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "TASSOS N",
+      "data": "24/12/2026",
+      "hora": "19:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
       "situacao": "PREVISTA"
     },
     {
@@ -84,12 +75,30 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "DEEP ORIENT",
+      "data": "26/12/2026",
+      "hora": "06:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH101",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "GREEN MUNGUBA",
       "data": "26/12/2026",
       "hora": "10:59",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX203",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "COSCO SHIPPING FAN RONG",
+      "data": "27/12/2026",
+      "hora": "10:04",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH103",
       "situacao": "PREVISTA"
     },
     {
