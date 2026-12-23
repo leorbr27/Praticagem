@@ -1,34 +1,7 @@
 {
-  "atualizado_em": "2026-12-23T07:42:22.778772-03:00",
+  "atualizado_em": "2026-12-23T12:16:21.115391-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "BRASILIA HIGHWAY",
-      "data": "23/12/2026",
-      "hora": "08:47",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX206",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "MED LIGURIA",
-      "data": "23/12/2026",
-      "hora": "10:30",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "CHARIOTEER",
-      "data": "23/12/2026",
-      "hora": "11:30",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
     {
       "navio": "SAGA FALCON",
       "data": "23/12/2026",
@@ -36,15 +9,24 @@
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH103",
+      "situacao": "INICIADA"
+    },
+    {
+      "navio": "MED LIGURIA",
+      "data": "23/12/2026",
+      "hora": "13:45",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
       "situacao": "MARCADA"
     },
     {
-      "navio": "SKANDI RECIFE",
+      "navio": "CHARIOTEER",
       "data": "23/12/2026",
-      "hora": "12:00",
+      "hora": "14:45",
       "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX102",
+      "porto": "PRM",
+      "berco": "PRMPS1",
       "situacao": "MARCADA"
     },
     {
@@ -54,6 +36,24 @@
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH103",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "SKANDI RECIFE",
+      "data": "23/12/2026",
+      "hora": "16:30",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX102",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "JAMAICA BAY",
+      "data": "24/12/2026",
+      "hora": "01:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
       "situacao": "PREVISTA"
     },
     {
@@ -84,21 +84,21 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "JAMAICA BAY",
-      "data": "25/12/2026",
-      "hora": "06:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "LOG-IN DISCOVERY",
       "data": "25/12/2026",
       "hora": "15:00",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX204",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "ASTRO NEKKAR",
+      "data": "25/12/2026",
+      "hora": "21:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
