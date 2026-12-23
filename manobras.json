@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T00:25:42.767043-03:00",
+  "atualizado_em": "2026-12-23T04:54:37.798301-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -9,25 +9,7 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX103",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "MED LIGURIA",
-      "data": "23/12/2026",
-      "hora": "07:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "CHARIOTEER",
-      "data": "23/12/2026",
-      "hora": "08:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
+      "situacao": "INICIADA"
     },
     {
       "navio": "BRASILIA HIGHWAY",
@@ -37,6 +19,24 @@
       "porto": "VIX",
       "berco": "VIX206",
       "situacao": "MARCADA"
+    },
+    {
+      "navio": "MED LIGURIA",
+      "data": "23/12/2026",
+      "hora": "10:30",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "CHARIOTEER",
+      "data": "23/12/2026",
+      "hora": "11:30",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
     },
     {
       "navio": "SAGA FALCON",
