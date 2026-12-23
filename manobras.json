@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22T20:17:47.241450-03:00",
+  "atualizado_em": "2026-12-22T22:49:32.827230-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -10,6 +10,15 @@
       "porto": "PRM",
       "berco": "PRMPS1",
       "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SAPURA ONIX",
+      "data": "23/12/2026",
+      "hora": "02:30",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX103",
+      "situacao": "MARCADA"
     },
     {
       "navio": "CHARIOTEER",
@@ -27,12 +36,12 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX206",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "SAGA FALCON",
       "data": "23/12/2026",
-      "hora": "10:00",
+      "hora": "11:30",
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH103",
@@ -46,6 +55,15 @@
       "porto": "VIX",
       "berco": "VIX102",
       "situacao": "MARCADA"
+    },
+    {
+      "navio": "COSCO SHIPPING FAN RONG",
+      "data": "23/12/2026",
+      "hora": "15:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH103",
+      "situacao": "PREVISTA"
     },
     {
       "navio": "GREEN KOTKA",
@@ -66,15 +84,6 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "COSCO SHIPPING FAN RONG",
-      "data": "24/12/2026",
-      "hora": "05:30",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH103",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "GREEN SHANGHAI",
       "data": "24/12/2026",
       "hora": "16:00",
@@ -90,6 +99,15 @@
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "LOG-IN DISCOVERY",
+      "data": "25/12/2026",
+      "hora": "15:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX204",
       "situacao": "PREVISTA"
     },
     {
