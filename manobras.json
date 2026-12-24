@@ -1,20 +1,20 @@
 {
-  "atualizado_em": "2026-12-24T11:26:58.573366-03:00",
+  "atualizado_em": "2026-12-24T13:45:57.583222-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
       "navio": "JAMAICA BAY",
       "data": "24/12/2026",
-      "hora": "16:00",
+      "hora": "18:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS3",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "NORSE HOKKAIDO",
+      "navio": "TASSOS N",
       "data": "24/12/2026",
-      "hora": "17:00",
+      "hora": "19:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS3",
@@ -66,9 +66,18 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "GLOVIS COUNTESS",
+      "data": "25/12/2026",
+      "hora": "22:44",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX206",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "GREEN SHANGHAI",
       "data": "26/12/2026",
-      "hora": "04:00",
+      "hora": "04:32",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH102",
