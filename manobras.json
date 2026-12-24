@@ -1,24 +1,24 @@
 {
-  "atualizado_em": "2026-12-24T13:45:57.583222-03:00",
+  "atualizado_em": "2026-12-24T17:05:28.271700-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
       "navio": "JAMAICA BAY",
       "data": "24/12/2026",
-      "hora": "18:00",
+      "hora": "18:30",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS3",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "TASSOS N",
       "data": "24/12/2026",
-      "hora": "19:00",
+      "hora": "19:30",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS3",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "VORIAS",
@@ -126,6 +126,24 @@
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH103",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SAKAR",
+      "data": "27/12/2026",
+      "hora": "12:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX207",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "ELLA",
+      "data": "27/12/2026",
+      "hora": "13:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX207",
       "situacao": "PREVISTA"
     },
     {
