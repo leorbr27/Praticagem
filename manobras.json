@@ -1,56 +1,29 @@
 {
-  "atualizado_em": "2026-12-24T03:49:06.428378-03:00",
+  "atualizado_em": "2026-12-24T06:27:30.995143-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "SKANDI RECIFE",
-      "data": "24/12/2026",
-      "hora": "04:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX102",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "BYD CHANGZHOU",
-      "data": "24/12/2026",
-      "hora": "04:30",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH101",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "GREEN KOTKA",
-      "data": "24/12/2026",
-      "hora": "06:00",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH102",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "JAMAICA BAY",
-      "data": "24/12/2026",
-      "hora": "08:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "GREEN SHANGHAI",
       "data": "24/12/2026",
-      "hora": "09:00",
+      "hora": "11:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH102",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "TASSOS N",
+      "navio": "JAMAICA BAY",
       "data": "24/12/2026",
-      "hora": "19:00",
+      "hora": "16:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "NORSE HOKKAIDO",
+      "data": "24/12/2026",
+      "hora": "17:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS3",
@@ -66,21 +39,30 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "ASTRO NEKKAR",
+      "data": "25/12/2026",
+      "hora": "12:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "CS JENNA",
+      "data": "25/12/2026",
+      "hora": "13:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "LOG-IN DISCOVERY",
       "data": "25/12/2026",
       "hora": "15:00",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX204",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "ASTRO NEKKAR",
-      "data": "25/12/2026",
-      "hora": "21:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
@@ -117,6 +99,15 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX202",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "CHARIOTEER",
+      "data": "30/12/2026",
+      "hora": "08:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
       "situacao": "PREVISTA"
     }
   ]
