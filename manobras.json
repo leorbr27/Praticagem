@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T19:11:20.935130-03:00",
+  "atualizado_em": "2026-12-23T21:50:46.930170-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -10,6 +10,15 @@
       "porto": "PRM",
       "berco": "PRMPS3",
       "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SKANDI RECIFE",
+      "data": "24/12/2026",
+      "hora": "04:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX102",
+      "situacao": "MARCADA"
     },
     {
       "navio": "BYD CHANGZHOU",
@@ -45,6 +54,15 @@
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "VORIAS",
+      "data": "24/12/2026",
+      "hora": "21:55",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX905",
       "situacao": "PREVISTA"
     },
     {
