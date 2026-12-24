@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-23T23:41:32.207437-03:00",
+  "atualizado_em": "2026-12-24T03:49:06.428378-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "JAMAICA BAY",
-      "data": "24/12/2026",
-      "hora": "04:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
     {
       "navio": "SKANDI RECIFE",
       "data": "24/12/2026",
@@ -32,10 +23,19 @@
     {
       "navio": "GREEN KOTKA",
       "data": "24/12/2026",
-      "hora": "05:30",
+      "hora": "06:00",
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH102",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "JAMAICA BAY",
+      "data": "24/12/2026",
+      "hora": "08:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
       "situacao": "PREVISTA"
     },
     {
