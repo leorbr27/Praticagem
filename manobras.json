@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "2026-12-23T21:50:46.930170-03:00",
+  "atualizado_em": "2026-12-23T23:41:32.207437-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
       "navio": "JAMAICA BAY",
       "data": "24/12/2026",
-      "hora": "01:00",
+      "hora": "04:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS3",
@@ -27,7 +27,7 @@
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH101",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "GREEN KOTKA",
