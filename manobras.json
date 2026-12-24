@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-24T06:27:30.995143-03:00",
+  "atualizado_em": "2026-12-24T11:26:58.573366-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "GREEN SHANGHAI",
-      "data": "24/12/2026",
-      "hora": "11:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH102",
-      "situacao": "PREVISTA"
-    },
     {
       "navio": "JAMAICA BAY",
       "data": "24/12/2026",
@@ -59,10 +50,28 @@
     {
       "navio": "LOG-IN DISCOVERY",
       "data": "25/12/2026",
-      "hora": "15:00",
+      "hora": "14:16",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX204",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "COSCO SHIPPING CHANG QING",
+      "data": "25/12/2026",
+      "hora": "15:16",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX204",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "GREEN SHANGHAI",
+      "data": "26/12/2026",
+      "hora": "04:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH102",
       "situacao": "PREVISTA"
     },
     {
@@ -75,10 +84,28 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "SEVEN SUN",
+      "data": "26/12/2026",
+      "hora": "15:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX906",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "GREEN MUNGUBA",
       "data": "26/12/2026",
-      "hora": "10:59",
+      "hora": "16:01",
       "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX203",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "LOG-IN PANTANAL",
+      "data": "27/12/2026",
+      "hora": "02:00",
+      "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX203",
       "situacao": "PREVISTA"
@@ -90,6 +117,24 @@
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH103",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SAPURA ONIX",
+      "data": "27/12/2026",
+      "hora": "16:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX103",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SKANDI ACU",
+      "data": "28/12/2026",
+      "hora": "12:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX103",
       "situacao": "PREVISTA"
     },
     {
