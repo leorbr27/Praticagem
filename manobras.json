@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-25T12:55:58.580564-03:00",
+  "atualizado_em": "2026-12-25T15:57:29.583118-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "VORIAS",
-      "data": "25/12/2026",
-      "hora": "15:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX905",
-      "situacao": "PREVISTA"
-    },
     {
       "navio": "LOG-IN DISCOVERY",
       "data": "25/12/2026",
@@ -63,7 +54,16 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX206",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "VORIAS",
+      "data": "26/12/2026",
+      "hora": "00:15",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX905",
+      "situacao": "MARCADA"
     },
     {
       "navio": "GREEN SHANGHAI",
@@ -77,11 +77,11 @@
     {
       "navio": "DEEP ORIENT",
       "data": "26/12/2026",
-      "hora": "06:00",
+      "hora": "05:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH101",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "SEVEN SUN",
