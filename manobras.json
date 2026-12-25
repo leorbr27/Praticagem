@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T22:52:30.668628-03:00",
+  "atualizado_em": "2026-12-25T02:42:17.803670-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -14,7 +14,7 @@
     {
       "navio": "LOG-IN DISCOVERY",
       "data": "25/12/2026",
-      "hora": "14:16",
+      "hora": "15:16",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX204",
@@ -23,7 +23,7 @@
     {
       "navio": "COSCO SHIPPING CHANG QING",
       "data": "25/12/2026",
-      "hora": "15:16",
+      "hora": "16:16",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX204",
