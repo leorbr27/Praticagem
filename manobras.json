@@ -1,24 +1,24 @@
 {
-  "atualizado_em": "2026-12-25T18:11:31.289033-03:00",
+  "atualizado_em": "2026-12-25T20:15:41.867044-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
       "navio": "ASTRO NEKKAR",
       "data": "25/12/2026",
-      "hora": "21:00",
+      "hora": "20:40",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS2",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "CS JENNA",
       "data": "25/12/2026",
-      "hora": "22:00",
+      "hora": "21:40",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS2",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "GLOVIS COUNTESS",
@@ -48,21 +48,30 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "GREEN SHANGHAI",
+      "data": "26/12/2026",
+      "hora": "04:32",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH102",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "DEEP ORIENT",
       "data": "26/12/2026",
-      "hora": "05:00",
+      "hora": "06:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH101",
       "situacao": "MARCADA"
     },
     {
-      "navio": "GREEN SHANGHAI",
+      "navio": "GLOVIS COUNTESS",
       "data": "26/12/2026",
-      "hora": "06:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH102",
+      "hora": "15:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX206",
       "situacao": "PREVISTA"
     },
     {
@@ -81,6 +90,15 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX203",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "ELLA",
+      "data": "26/12/2026",
+      "hora": "17:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX206",
       "situacao": "PREVISTA"
     },
     {
