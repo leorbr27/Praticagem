@@ -1,38 +1,11 @@
 {
-  "atualizado_em": "2026-12-25T15:57:29.583118-03:00",
+  "atualizado_em": "2026-12-25T18:11:31.289033-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "LOG-IN DISCOVERY",
-      "data": "25/12/2026",
-      "hora": "15:16",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX204",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "COSCO SHIPPING CHANG QING",
-      "data": "25/12/2026",
-      "hora": "16:16",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX204",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "MAERSK KATALIN",
-      "data": "25/12/2026",
-      "hora": "18:00",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX905",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "ASTRO NEKKAR",
       "data": "25/12/2026",
-      "hora": "19:00",
+      "hora": "21:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS2",
@@ -41,7 +14,7 @@
     {
       "navio": "CS JENNA",
       "data": "25/12/2026",
-      "hora": "20:00",
+      "hora": "22:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS2",
@@ -66,12 +39,12 @@
       "situacao": "MARCADA"
     },
     {
-      "navio": "GREEN SHANGHAI",
+      "navio": "MAERSK KATALIN",
       "data": "26/12/2026",
-      "hora": "04:32",
+      "hora": "01:15",
       "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH102",
+      "porto": "VIX",
+      "berco": "VIX905",
       "situacao": "PREVISTA"
     },
     {
@@ -82,6 +55,15 @@
       "porto": "RCH",
       "berco": "RCH101",
       "situacao": "MARCADA"
+    },
+    {
+      "navio": "GREEN SHANGHAI",
+      "data": "26/12/2026",
+      "hora": "06:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH102",
+      "situacao": "PREVISTA"
     },
     {
       "navio": "SEVEN SUN",
