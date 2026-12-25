@@ -1,7 +1,16 @@
 {
-  "atualizado_em": "2026-12-25T09:36:47.789154-03:00",
+  "atualizado_em": "2026-12-25T12:55:58.580564-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
+    {
+      "navio": "VORIAS",
+      "data": "25/12/2026",
+      "hora": "15:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX905",
+      "situacao": "PREVISTA"
+    },
     {
       "navio": "LOG-IN DISCOVERY",
       "data": "25/12/2026",
@@ -9,16 +18,7 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX204",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "VORIAS",
-      "data": "25/12/2026",
-      "hora": "15:16",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX905",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "COSCO SHIPPING CHANG QING",
@@ -27,7 +27,7 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX204",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "MAERSK KATALIN",
