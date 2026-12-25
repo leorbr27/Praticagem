@@ -1,25 +1,7 @@
 {
-  "atualizado_em": "2026-12-24T18:40:00.480523-03:00",
+  "atualizado_em": "2026-12-24T21:03:29.934518-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "JAMAICA BAY",
-      "data": "24/12/2026",
-      "hora": "18:30",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "INICIADA"
-    },
-    {
-      "navio": "TASSOS N",
-      "data": "24/12/2026",
-      "hora": "19:30",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "VORIAS",
       "data": "25/12/2026",
