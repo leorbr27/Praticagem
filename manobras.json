@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-25T20:15:41.867044-03:00",
+  "atualizado_em": "2026-12-25T22:13:55.514073-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "ASTRO NEKKAR",
-      "data": "25/12/2026",
-      "hora": "20:40",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "CS JENNA",
       "data": "25/12/2026",
@@ -41,7 +32,7 @@
     {
       "navio": "MAERSK KATALIN",
       "data": "26/12/2026",
-      "hora": "01:15",
+      "hora": "03:00",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX905",
@@ -54,7 +45,7 @@
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH102",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "DEEP ORIENT",
