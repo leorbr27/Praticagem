@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-26T16:45:46.165222-03:00",
+  "atualizado_em": "2026-12-26T19:41:51.710153-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -18,7 +18,16 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX206",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "SEVEN SUN",
+      "data": "26/12/2026",
+      "hora": "23:31",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX906",
+      "situacao": "MARCADA"
     },
     {
       "navio": "ELLA",
@@ -30,21 +39,21 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "MAERSK KATALIN",
-      "data": "27/12/2026",
-      "hora": "00:31",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX905",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "DEEP ORIENT",
       "data": "27/12/2026",
       "hora": "02:00",
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH101",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "MAERSK KATALIN",
+      "data": "27/12/2026",
+      "hora": "04:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX905",
       "situacao": "MARCADA"
     },
     {
@@ -72,15 +81,6 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX207",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SEVEN SUN",
-      "data": "27/12/2026",
-      "hora": "12:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX906",
       "situacao": "PREVISTA"
     },
     {
