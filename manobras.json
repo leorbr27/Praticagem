@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-26T15:58:32.691166-03:00",
+  "atualizado_em": "2026-12-26T16:45:46.165222-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -108,6 +108,33 @@
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH102",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SAGA JANDAIA",
+      "data": "29/12/2026",
+      "hora": "05:33",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH102",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SAGA FJORD",
+      "data": "29/12/2026",
+      "hora": "07:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH103",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SAGA NAVIGATOR",
+      "data": "29/12/2026",
+      "hora": "10:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH101",
       "situacao": "PREVISTA"
     },
     {
