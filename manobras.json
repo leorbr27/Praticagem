@@ -1,38 +1,20 @@
 {
-  "atualizado_em": "2026-12-26T11:20:47.567066-03:00",
+  "atualizado_em": "2026-12-26T12:53:03.101754-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
       "navio": "GLOVIS COUNTESS",
       "data": "26/12/2026",
-      "hora": "15:00",
+      "hora": "23:31",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX206",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "SEVEN SUN",
-      "data": "26/12/2026",
-      "hora": "15:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX906",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "GREEN MUNGUBA",
-      "data": "26/12/2026",
-      "hora": "16:01",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX203",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "ELLA",
-      "data": "26/12/2026",
-      "hora": "17:00",
+      "data": "27/12/2026",
+      "hora": "00:31",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX206",
@@ -41,7 +23,7 @@
     {
       "navio": "MAERSK KATALIN",
       "data": "27/12/2026",
-      "hora": "00:00",
+      "hora": "00:31",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX905",
@@ -75,12 +57,30 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "GREEN MUNGUBA",
+      "data": "27/12/2026",
+      "hora": "11:44",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX203",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "SAKAR",
       "data": "27/12/2026",
       "hora": "12:00",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX207",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SEVEN SUN",
+      "data": "27/12/2026",
+      "hora": "12:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX906",
       "situacao": "PREVISTA"
     },
     {
@@ -95,10 +95,19 @@
     {
       "navio": "SKANDI ACU",
       "data": "28/12/2026",
-      "hora": "12:00",
+      "hora": "08:00",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX103",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "CS JENNA",
+      "data": "29/12/2026",
+      "hora": "18:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
