@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-25T22:13:55.514073-03:00",
+  "atualizado_em": "2026-12-26T00:02:34.389144-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "CS JENNA",
-      "data": "25/12/2026",
-      "hora": "21:40",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "GLOVIS COUNTESS",
       "data": "25/12/2026",
@@ -18,7 +9,7 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX206",
-      "situacao": "MARCADA"
+      "situacao": "INICIADA"
     },
     {
       "navio": "VORIAS",
