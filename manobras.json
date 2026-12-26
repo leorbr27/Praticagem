@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-26T04:21:20.472261-03:00",
+  "atualizado_em": "2026-12-26T06:40:20.671051-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "GREEN SHANGHAI",
-      "data": "26/12/2026",
-      "hora": "04:32",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH102",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "DEEP ORIENT",
       "data": "26/12/2026",
