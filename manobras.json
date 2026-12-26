@@ -1,34 +1,7 @@
 {
-  "atualizado_em": "2026-12-26T00:02:34.389144-03:00",
+  "atualizado_em": "2026-12-26T04:21:20.472261-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "GLOVIS COUNTESS",
-      "data": "25/12/2026",
-      "hora": "22:44",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX206",
-      "situacao": "INICIADA"
-    },
-    {
-      "navio": "VORIAS",
-      "data": "26/12/2026",
-      "hora": "00:15",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX905",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "MAERSK KATALIN",
-      "data": "26/12/2026",
-      "hora": "03:00",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX905",
-      "situacao": "PREVISTA"
-    },
     {
       "navio": "GREEN SHANGHAI",
       "data": "26/12/2026",
@@ -81,6 +54,15 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX206",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "MAERSK KATALIN",
+      "data": "27/12/2026",
+      "hora": "00:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX905",
       "situacao": "PREVISTA"
     },
     {
