@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-26T20:01:57.525636-03:00",
+  "atualizado_em": "2026-12-26T22:56:45.688853-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "COSCO SHIPPING FAN RONG",
-      "data": "26/12/2026",
-      "hora": "19:20",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH103",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "GLOVIS COUNTESS",
       "data": "26/12/2026",
@@ -28,15 +19,6 @@
       "porto": "VIX",
       "berco": "VIX906",
       "situacao": "MARCADA"
-    },
-    {
-      "navio": "ELLA",
-      "data": "27/12/2026",
-      "hora": "00:31",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX206",
-      "situacao": "PREVISTA"
     },
     {
       "navio": "DEEP ORIENT",
@@ -59,7 +41,7 @@
     {
       "navio": "LOG-IN PANTANAL",
       "data": "27/12/2026",
-      "hora": "05:00",
+      "hora": "06:00",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX203",
@@ -84,9 +66,18 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "SW SUNBRIGHT",
+      "data": "27/12/2026",
+      "hora": "16:49",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX201",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "SAPURA ONIX",
       "data": "27/12/2026",
-      "hora": "16:00",
+      "hora": "18:00",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX103",
