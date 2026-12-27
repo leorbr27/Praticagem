@@ -1,34 +1,7 @@
 {
-  "atualizado_em": "2026-12-26T23:22:22.108109-03:00",
+  "atualizado_em": "2026-12-27T05:34:07.530438-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "GLOVIS COUNTESS",
-      "data": "26/12/2026",
-      "hora": "23:31",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX206",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "SEVEN SUN",
-      "data": "26/12/2026",
-      "hora": "23:31",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX906",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "DEEP ORIENT",
-      "data": "27/12/2026",
-      "hora": "02:00",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH101",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "MAERSK KATALIN",
       "data": "27/12/2026",
@@ -36,16 +9,16 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX905",
-      "situacao": "MARCADA"
+      "situacao": "INICIADA"
     },
     {
       "navio": "GREEN MUNGUBA",
       "data": "27/12/2026",
       "hora": "05:01",
-      "tipo": "SAIDA",
+      "tipo": "MANOBRA",
       "porto": "VIX",
-      "berco": "VIX203",
-      "situacao": "PREVISTA"
+      "berco": "VIX203 VIX206",
+      "situacao": "INICIADA"
     },
     {
       "navio": "LOG-IN PANTANAL",
@@ -54,7 +27,7 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX203",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "SAKAR",
