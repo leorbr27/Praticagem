@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-27T05:34:07.530438-03:00",
+  "atualizado_em": "2026-12-27T06:00:07.969870-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "MAERSK KATALIN",
-      "data": "27/12/2026",
-      "hora": "04:00",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX905",
-      "situacao": "INICIADA"
-    },
     {
       "navio": "GREEN MUNGUBA",
       "data": "27/12/2026",
