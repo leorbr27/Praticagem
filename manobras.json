@@ -1,34 +1,7 @@
 {
-  "atualizado_em": "2026-12-27T06:00:07.969870-03:00",
+  "atualizado_em": "2026-12-27T12:37:35.438271-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "GREEN MUNGUBA",
-      "data": "27/12/2026",
-      "hora": "05:01",
-      "tipo": "MANOBRA",
-      "porto": "VIX",
-      "berco": "VIX203 VIX206",
-      "situacao": "INICIADA"
-    },
-    {
-      "navio": "LOG-IN PANTANAL",
-      "data": "27/12/2026",
-      "hora": "06:01",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX203",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "SAKAR",
-      "data": "27/12/2026",
-      "hora": "12:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX207",
-      "situacao": "PREVISTA"
-    },
     {
       "navio": "SW SUNBRIGHT",
       "data": "27/12/2026",
@@ -48,6 +21,33 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "COSCO SHIPPING CHANG QING",
+      "data": "28/12/2026",
+      "hora": "00:19",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX204",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SAKAR",
+      "data": "28/12/2026",
+      "hora": "00:19",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX207",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "NONAKI",
+      "data": "28/12/2026",
+      "hora": "01:19",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX201",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "SKANDI ACU",
       "data": "28/12/2026",
       "hora": "08:00",
@@ -55,6 +55,15 @@
       "porto": "VIX",
       "berco": "VIX103",
       "situacao": "MARCADA"
+    },
+    {
+      "navio": "SAGA JANDAIA",
+      "data": "28/12/2026",
+      "hora": "09:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH101",
+      "situacao": "PREVISTA"
     },
     {
       "navio": "TASSOS N",
@@ -84,39 +93,39 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "SAGA JANDAIA",
-      "data": "29/12/2026",
-      "hora": "05:33",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH102",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SAGA FJORD",
-      "data": "29/12/2026",
-      "hora": "07:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH103",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SAGA NAVIGATOR",
-      "data": "29/12/2026",
-      "hora": "10:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH101",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "CHARIOTEER",
       "data": "29/12/2026",
       "hora": "13:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SAGA NAVIGATOR",
+      "data": "29/12/2026",
+      "hora": "15:30",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH102",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "GREEN MUNGUBA",
+      "data": "29/12/2026",
+      "hora": "16:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX206",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SAGA FJORD",
+      "data": "29/12/2026",
+      "hora": "17:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH103",
       "situacao": "PREVISTA"
     },
     {
