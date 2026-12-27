@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-26T22:56:45.688853-03:00",
+  "atualizado_em": "2026-12-26T23:22:22.108109-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -39,19 +39,19 @@
       "situacao": "MARCADA"
     },
     {
-      "navio": "LOG-IN PANTANAL",
+      "navio": "GREEN MUNGUBA",
       "data": "27/12/2026",
-      "hora": "06:00",
-      "tipo": "ENTRADA",
+      "hora": "05:01",
+      "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX203",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "GREEN MUNGUBA",
+      "navio": "LOG-IN PANTANAL",
       "data": "27/12/2026",
-      "hora": "11:44",
-      "tipo": "SAIDA",
+      "hora": "06:01",
+      "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX203",
       "situacao": "PREVISTA"
@@ -93,6 +93,24 @@
       "situacao": "MARCADA"
     },
     {
+      "navio": "TASSOS N",
+      "data": "28/12/2026",
+      "hora": "10:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "CS JENNA",
+      "data": "28/12/2026",
+      "hora": "12:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "GREEN SHANGHAI",
       "data": "29/12/2026",
       "hora": "04:33",
@@ -129,12 +147,12 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "CS JENNA",
+      "navio": "CHARIOTEER",
       "data": "29/12/2026",
-      "hora": "18:00",
+      "hora": "13:00",
       "tipo": "SAIDA",
       "porto": "PRM",
-      "berco": "PRMPS2",
+      "berco": "PRMPS1",
       "situacao": "PREVISTA"
     },
     {
@@ -144,24 +162,6 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX202",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "CHARIOTEER",
-      "data": "30/12/2026",
-      "hora": "08:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "TASSOS N",
-      "data": "30/12/2026",
-      "hora": "19:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
       "situacao": "PREVISTA"
     }
   ]
