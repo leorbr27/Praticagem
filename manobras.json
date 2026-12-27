@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2026-12-27T17:13:12.983544-03:00",
+  "atualizado_em": "2026-12-27T20:43:19.262418-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "COSCO SHIPPING CHANG QING",
-      "data": "28/12/2026",
-      "hora": "00:19",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX204",
-      "situacao": "PREVISTA"
-    },
     {
       "navio": "SAKAR",
       "data": "28/12/2026",
@@ -18,16 +9,16 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX207",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
-      "navio": "NONAKI",
+      "navio": "ELLA",
       "data": "28/12/2026",
-      "hora": "01:19",
+      "hora": "02:19",
       "tipo": "ENTRADA",
       "porto": "VIX",
-      "berco": "VIX201",
-      "situacao": "PREVISTA"
+      "berco": "VIX207",
+      "situacao": "MARCADA"
     },
     {
       "navio": "SW SUNBRIGHT",
@@ -39,21 +30,30 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "SKANDI ACU",
-      "data": "28/12/2026",
-      "hora": "08:00",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX103",
-      "situacao": "MARCADA"
-    },
-    {
       "navio": "SAGA JANDAIA",
       "data": "28/12/2026",
       "hora": "09:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH101",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "NONAKI",
+      "data": "28/12/2026",
+      "hora": "12:31",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX201",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "COSCO SHIPPING CHANG QING",
+      "data": "28/12/2026",
+      "hora": "15:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX204",
       "situacao": "PREVISTA"
     },
     {
@@ -72,6 +72,24 @@
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SAPURA ONIX",
+      "data": "29/12/2026",
+      "hora": "02:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX103",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SKANDI ACU",
+      "data": "29/12/2026",
+      "hora": "03:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX103",
       "situacao": "PREVISTA"
     },
     {
@@ -117,15 +135,6 @@
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH103",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SAPURA ONIX",
-      "data": "29/12/2026",
-      "hora": "20:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX103",
       "situacao": "PREVISTA"
     },
     {
