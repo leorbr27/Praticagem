@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-27T20:43:19.262418-03:00",
+  "atualizado_em": "2026-12-27T20:49:28.562599-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -27,7 +27,7 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX201",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "SAGA JANDAIA",
