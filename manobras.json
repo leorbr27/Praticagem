@@ -1,20 +1,11 @@
 {
-  "atualizado_em": "2026-12-28T18:55:55.789577-03:00",
+  "atualizado_em": "2026-12-28T19:27:19.793221-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "COSCO SHIPPING CHANG QING",
-      "data": "28/12/2026",
-      "hora": "17:40",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX204",
-      "situacao": "INICIADA"
-    },
-    {
       "navio": "TASSOS N",
       "data": "28/12/2026",
-      "hora": "21:00",
+      "hora": "21:30",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS3",
@@ -23,28 +14,10 @@
     {
       "navio": "NORSE HOKKAIDO",
       "data": "28/12/2026",
-      "hora": "22:00",
+      "hora": "22:30",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "CS JENNA",
-      "data": "28/12/2026",
-      "hora": "23:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "UAL HARRIER",
-      "data": "29/12/2026",
-      "hora": "00:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
@@ -54,6 +27,15 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX905",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "CS JENNA",
+      "data": "29/12/2026",
+      "hora": "02:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
@@ -72,6 +54,15 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX103",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "UAL HARRIER",
+      "data": "29/12/2026",
+      "hora": "03:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
