@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-27T20:49:28.562599-03:00",
+  "atualizado_em": "2026-12-28T00:24:28.824766-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -48,6 +48,15 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "LOG-IN PANTANAL",
+      "data": "28/12/2026",
+      "hora": "13:31",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX203",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "COSCO SHIPPING CHANG QING",
       "data": "28/12/2026",
       "hora": "15:00",
@@ -63,6 +72,15 @@
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "MILA SAN",
+      "data": "28/12/2026",
+      "hora": "17:40",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX204",
       "situacao": "PREVISTA"
     },
     {
