@@ -1,83 +1,65 @@
 {
-  "atualizado_em": "2026-12-28T19:27:19.793221-03:00",
+  "atualizado_em": "2026-12-29T01:03:33.936939-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "TASSOS N",
-      "data": "28/12/2026",
-      "hora": "21:30",
+      "navio": "SAGA JANDAIA",
+      "data": "29/12/2026",
+      "hora": "02:50",
       "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "NORSE HOKKAIDO",
-      "data": "28/12/2026",
-      "hora": "22:30",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "PREVISTA"
+      "porto": "RCH",
+      "berco": "RCH103",
+      "situacao": "MARCADA"
     },
     {
       "navio": "MAERSK KATALIN",
       "data": "29/12/2026",
-      "hora": "01:12",
+      "hora": "04:00",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX905",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "CS JENNA",
-      "data": "29/12/2026",
-      "hora": "02:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SAGA JANDAIA",
-      "data": "29/12/2026",
-      "hora": "02:00",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH103",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "SAPURA ONIX",
       "data": "29/12/2026",
-      "hora": "02:00",
+      "hora": "05:00",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX103",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "UAL HARRIER",
-      "data": "29/12/2026",
-      "hora": "03:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
       "navio": "SKANDI ACU",
       "data": "29/12/2026",
-      "hora": "03:00",
+      "hora": "06:00",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX103",
       "situacao": "PREVISTA"
     },
     {
+      "navio": "CS JENNA",
+      "data": "29/12/2026",
+      "hora": "07:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "UAL HARRIER",
+      "data": "29/12/2026",
+      "hora": "08:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "SAGA FJORD",
       "data": "29/12/2026",
-      "hora": "13:00",
+      "hora": "15:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH103",
