@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T22:38:15.855841-03:00",
+  "atualizado_em": "2026-12-30T04:54:25.334722-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -30,15 +30,6 @@
       "situacao": "MARCADA"
     },
     {
-      "navio": "CHARIOTEER",
-      "data": "30/12/2026",
-      "hora": "06:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "SAPURA TOPAZIO",
       "data": "30/12/2026",
       "hora": "06:00",
@@ -46,15 +37,6 @@
       "porto": "VIX",
       "berco": "VIX906",
       "situacao": "MARCADA"
-    },
-    {
-      "navio": "STAR MINERVA",
-      "data": "30/12/2026",
-      "hora": "07:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
     },
     {
       "navio": "GREEN MUNGUBA",
@@ -66,9 +48,27 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "UAL HARRIER",
+      "navio": "CHARIOTEER",
       "data": "30/12/2026",
       "hora": "08:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "STAR MINERVA",
+      "data": "30/12/2026",
+      "hora": "09:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "UAL HARRIER",
+      "data": "30/12/2026",
+      "hora": "11:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS2",
@@ -102,9 +102,18 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "COSCO SHIPPING JIXIANG",
+      "data": "30/12/2026",
+      "hora": "20:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX206",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "NORSE HOKKAIDO",
       "data": "30/12/2026",
-      "hora": "17:00",
+      "hora": "23:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS3",
@@ -112,20 +121,11 @@
     },
     {
       "navio": "BABITONGA BAY",
-      "data": "30/12/2026",
-      "hora": "18:00",
+      "data": "31/12/2026",
+      "hora": "00:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "COSCO SHIPPING JIXIANG",
-      "data": "30/12/2026",
-      "hora": "20:00",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX206",
       "situacao": "PREVISTA"
     },
     {
