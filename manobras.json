@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T17:38:54.092454-03:00",
+  "atualizado_em": "2026-12-29T22:14:42.526896-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -21,22 +21,13 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "MAERSK KATALIN",
-      "data": "29/12/2026",
-      "hora": "18:34",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX905",
-      "situacao": "MARCADA"
-    },
-    {
       "navio": "SAGA NAVIGATOR",
       "data": "30/12/2026",
       "hora": "03:00",
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH101",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "CHARIOTEER",
@@ -68,7 +59,7 @@
     {
       "navio": "GREEN MUNGUBA",
       "data": "30/12/2026",
-      "hora": "07:00",
+      "hora": "07:29",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX206",
@@ -127,6 +118,24 @@
       "porto": "PRM",
       "berco": "PRMPS3",
       "situacao": "PREVISTA"
+    },
+    {
+      "navio": "COSCO SHIPPING JIXIANG",
+      "data": "30/12/2026",
+      "hora": "20:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX206",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SAPURA TOPAZIO",
+      "data": "31/12/2026",
+      "hora": "18:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX906",
+      "situacao": "MARCADA"
     },
     {
       "navio": "SAGA FJORD",
