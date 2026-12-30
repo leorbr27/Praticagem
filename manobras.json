@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T12:36:38.926936-03:00",
+  "atualizado_em": "2026-12-30T13:34:36.301299-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -84,15 +84,6 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "COSCO SHIPPING JIXIANG",
-      "data": "30/12/2026",
-      "hora": "20:00",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX206",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "ELLA",
       "data": "30/12/2026",
       "hora": "20:32",
@@ -108,6 +99,15 @@
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "COSCO SHIPPING JIXIANG",
+      "data": "31/12/2026",
+      "hora": "17:00",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX206",
       "situacao": "PREVISTA"
     },
     {
