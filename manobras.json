@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T04:54:25.334722-03:00",
+  "atualizado_em": "2026-12-30T05:39:56.901931-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -21,15 +21,6 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "SAGA NAVIGATOR",
-      "data": "30/12/2026",
-      "hora": "03:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH101",
-      "situacao": "MARCADA"
-    },
-    {
       "navio": "SAPURA TOPAZIO",
       "data": "30/12/2026",
       "hora": "06:00",
@@ -37,15 +28,6 @@
       "porto": "VIX",
       "berco": "VIX906",
       "situacao": "MARCADA"
-    },
-    {
-      "navio": "GREEN MUNGUBA",
-      "data": "30/12/2026",
-      "hora": "07:29",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX206",
-      "situacao": "PREVISTA"
     },
     {
       "navio": "CHARIOTEER",
@@ -64,6 +46,15 @@
       "porto": "PRM",
       "berco": "PRMPS1",
       "situacao": "PREVISTA"
+    },
+    {
+      "navio": "STAR HANSA",
+      "data": "30/12/2026",
+      "hora": "10:00",
+      "tipo": "ENTRADA",
+      "porto": "RCH",
+      "berco": "RCH102",
+      "situacao": "MARCADA"
     },
     {
       "navio": "UAL HARRIER",
@@ -93,12 +84,12 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "STAR HANSA",
+      "navio": "GREEN MUNGUBA",
       "data": "30/12/2026",
-      "hora": "15:00",
-      "tipo": "ENTRADA",
-      "porto": "RCH",
-      "berco": "RCH102",
+      "hora": "14:19",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX206",
       "situacao": "PREVISTA"
     },
     {
