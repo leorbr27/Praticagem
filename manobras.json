@@ -1,7 +1,16 @@
 {
-  "atualizado_em": "2026-12-31T13:44:26.733340-03:00",
+  "atualizado_em": "2026-12-31T15:06:03.751521-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
+    {
+      "navio": "BABITONGA BAY",
+      "data": "01/01/2027",
+      "hora": "00:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
     {
       "navio": "SAPURA TOPAZIO",
       "data": "01/01/2027",
@@ -111,28 +120,10 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "SAGA NAVIGATOR",
-      "data": "31/12/2026",
-      "hora": "14:00",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH101",
-      "situacao": "MARCADA"
-    },
-    {
       "navio": "NORSE HOKKAIDO",
       "data": "31/12/2026",
-      "hora": "16:00",
+      "hora": "18:00",
       "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "BABITONGA BAY",
-      "data": "31/12/2026",
-      "hora": "17:00",
-      "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS3",
       "situacao": "PREVISTA"
@@ -140,7 +131,7 @@
     {
       "navio": "COSCO SHIPPING JIXIANG",
       "data": "31/12/2026",
-      "hora": "17:00",
+      "hora": "20:00",
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX206",
