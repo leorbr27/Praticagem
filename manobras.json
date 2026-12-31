@@ -1,14 +1,23 @@
 {
-  "atualizado_em": "2026-12-30T23:58:23.978983-03:00",
+  "atualizado_em": "2026-12-31T05:40:51.837417-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
       "navio": "MILA SAN",
       "data": "01/01/2027",
-      "hora": "08:00",
+      "hora": "04:30",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX203",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "MILA SAN",
+      "data": "01/01/2027",
+      "hora": "05:30",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     },
     {
@@ -39,21 +48,12 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "NORSE HOKKAIDO",
-      "data": "02/01/2027",
-      "hora": "05:00",
+      "navio": "LOG-IN DISCOVERY",
+      "data": "01/01/2027",
+      "hora": "16:31",
       "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "MILA SAN",
-      "data": "02/01/2027",
-      "hora": "06:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
+      "porto": "VIX",
+      "berco": "VIX204",
       "situacao": "PREVISTA"
     },
     {
@@ -66,6 +66,24 @@
       "situacao": "PREVISTA"
     },
     {
+      "navio": "STAR MINERVA",
+      "data": "03/01/2027",
+      "hora": "12:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "ORAWA",
+      "data": "03/01/2027",
+      "hora": "13:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS1",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "GREEN OSHIMA",
       "data": "04/01/2027",
       "hora": "22:00",
@@ -75,39 +93,39 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "STAR MINERVA",
-      "data": "06/01/2027",
-      "hora": "20:00",
-      "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS1",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "ELLA",
-      "data": "31/12/2026",
-      "hora": "02:12",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX207",
-      "situacao": "MARCADA"
-    },
-    {
       "navio": "UAL HARRIER",
       "data": "31/12/2026",
-      "hora": "14:00",
+      "hora": "09:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS2",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "NORSE HOKKAIDO",
+      "data": "31/12/2026",
+      "hora": "12:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
       "situacao": "PREVISTA"
     },
     {
       "navio": "BABITONGA BAY",
       "data": "31/12/2026",
-      "hora": "15:00",
+      "hora": "13:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
-      "berco": "PRMPS2",
+      "berco": "PRMPS3",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SAGA NAVIGATOR",
+      "data": "31/12/2026",
+      "hora": "14:00",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH101",
       "situacao": "PREVISTA"
     },
     {
@@ -117,15 +135,6 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX206",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SAGA NAVIGATOR",
-      "data": "31/12/2026",
-      "hora": "17:38",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH101",
       "situacao": "PREVISTA"
     },
     {
