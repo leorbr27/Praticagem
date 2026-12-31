@@ -1,11 +1,29 @@
 {
-  "atualizado_em": "2026-12-31T07:32:32.125908-03:00",
+  "atualizado_em": "2026-12-31T13:44:26.733340-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
+      "navio": "SAPURA TOPAZIO",
+      "data": "01/01/2027",
+      "hora": "04:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX906",
+      "situacao": "MARCADA"
+    },
+    {
+      "navio": "SAGA FJORD",
+      "data": "01/01/2027",
+      "hora": "08:00",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH103",
+      "situacao": "PREVISTA"
+    },
+    {
       "navio": "MILA SAN",
       "data": "01/01/2027",
-      "hora": "04:30",
+      "hora": "08:00",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX203",
@@ -14,19 +32,10 @@
     {
       "navio": "MILA SAN",
       "data": "01/01/2027",
-      "hora": "05:30",
+      "hora": "09:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS2",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "ALLIANCE DIVA",
-      "data": "01/01/2027",
-      "hora": "09:28",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX202",
       "situacao": "PREVISTA"
     },
     {
@@ -54,6 +63,15 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX204",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "ALLIANCE DIVA",
+      "data": "01/01/2027",
+      "hora": "17:31",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX202",
       "situacao": "PREVISTA"
     },
     {
@@ -93,18 +111,18 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "UAL HARRIER",
+      "navio": "SAGA NAVIGATOR",
       "data": "31/12/2026",
-      "hora": "08:00",
+      "hora": "14:00",
       "tipo": "SAIDA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
+      "porto": "RCH",
+      "berco": "RCH101",
       "situacao": "MARCADA"
     },
     {
       "navio": "NORSE HOKKAIDO",
       "data": "31/12/2026",
-      "hora": "12:00",
+      "hora": "16:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS3",
@@ -113,19 +131,10 @@
     {
       "navio": "BABITONGA BAY",
       "data": "31/12/2026",
-      "hora": "13:00",
+      "hora": "17:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SAGA NAVIGATOR",
-      "data": "31/12/2026",
-      "hora": "14:00",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH101",
       "situacao": "PREVISTA"
     },
     {
@@ -135,24 +144,6 @@
       "tipo": "ENTRADA",
       "porto": "VIX",
       "berco": "VIX206",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SAPURA TOPAZIO",
-      "data": "31/12/2026",
-      "hora": "18:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX906",
-      "situacao": "MARCADA"
-    },
-    {
-      "navio": "SAGA FJORD",
-      "data": "31/12/2026",
-      "hora": "23:00",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH103",
       "situacao": "PREVISTA"
     }
   ]
