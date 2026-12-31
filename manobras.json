@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T05:40:51.837417-03:00",
+  "atualizado_em": "2026-12-31T07:32:32.125908-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -95,11 +95,11 @@
     {
       "navio": "UAL HARRIER",
       "data": "31/12/2026",
-      "hora": "09:00",
+      "hora": "08:00",
       "tipo": "SAIDA",
       "porto": "PRM",
       "berco": "PRMPS2",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "NORSE HOKKAIDO",
