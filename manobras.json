@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T00:58:15.186911-03:00",
+  "atualizado_em": "2027-01-01T07:15:18.454540-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -14,28 +14,19 @@
     {
       "navio": "MILA SAN",
       "data": "01/01/2027",
-      "hora": "09:00",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS3",
-      "situacao": "PREVISTA"
-    },
-    {
-      "navio": "SAGA FJORD",
-      "data": "01/01/2027",
-      "hora": "10:00",
+      "hora": "14:00",
       "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH103",
+      "porto": "VIX",
+      "berco": "VIX203",
       "situacao": "PREVISTA"
     },
     {
       "navio": "MILA SAN",
       "data": "01/01/2027",
-      "hora": "14:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX203",
+      "hora": "15:00",
+      "tipo": "ENTRADA",
+      "porto": "PRM",
+      "berco": "PRMPS3",
       "situacao": "PREVISTA"
     },
     {
@@ -63,6 +54,15 @@
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX202",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "SAGA FJORD",
+      "data": "01/01/2027",
+      "hora": "21:20",
+      "tipo": "SAIDA",
+      "porto": "RCH",
+      "berco": "RCH103",
       "situacao": "PREVISTA"
     },
     {
@@ -126,6 +126,15 @@
       "tipo": "ENTRADA",
       "porto": "RCH",
       "berco": "RCH101",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "BABITONGA BAY",
+      "data": "05/01/2027",
+      "hora": "08:00",
+      "tipo": "SAIDA",
+      "porto": "PRM",
+      "berco": "PRMPS2",
       "situacao": "PREVISTA"
     }
   ]
