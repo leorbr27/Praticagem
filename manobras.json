@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2027-01-01T17:26:04.799156-03:00",
+  "atualizado_em": "2027-01-01T20:33:46.860797-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "ALLIANCE DIVA",
-      "data": "01/01/2027",
-      "hora": "17:31",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX202",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "SAGA FJORD",
       "data": "01/01/2027",
@@ -21,27 +12,18 @@
       "situacao": "MARCADA"
     },
     {
-      "navio": "LOG-IN DISCOVERY",
-      "data": "01/01/2027",
-      "hora": "22:06",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX204",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "STAR HANSA",
-      "data": "02/01/2027",
-      "hora": "00:00",
+      "data": "01/01/2027",
+      "hora": "23:00",
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH102",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "MILA SAN",
       "data": "02/01/2027",
-      "hora": "04:00",
+      "hora": "05:00",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX203",
@@ -50,28 +32,28 @@
     {
       "navio": "MILA SAN",
       "data": "02/01/2027",
-      "hora": "05:00",
+      "hora": "06:00",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS3",
       "situacao": "PREVISTA"
     },
     {
-      "navio": "GREEN SANTOS",
-      "data": "02/01/2027",
-      "hora": "05:41",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX203",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "NONAKI",
       "data": "02/01/2027",
-      "hora": "10:25",
+      "hora": "09:25",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX201",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "GREEN SANTOS",
+      "data": "02/01/2027",
+      "hora": "10:25",
+      "tipo": "ENTRADA",
+      "porto": "VIX",
+      "berco": "VIX203",
       "situacao": "PREVISTA"
     },
     {
