@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T23:44:18.303512-03:00",
+  "atualizado_em": "2027-01-01T00:58:15.186911-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -127,15 +127,6 @@
       "porto": "RCH",
       "berco": "RCH101",
       "situacao": "PREVISTA"
-    },
-    {
-      "navio": "BABITONGA BAY",
-      "data": "31/12/2026",
-      "hora": "22:20",
-      "tipo": "ENTRADA",
-      "porto": "PRM",
-      "berco": "PRMPS2",
-      "situacao": "INICIADA"
     }
   ]
 }
