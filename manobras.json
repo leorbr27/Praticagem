@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T20:29:40.129733-03:00",
+  "atualizado_em": "2026-12-31T23:44:18.303512-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
@@ -10,15 +10,6 @@
       "porto": "VIX",
       "berco": "VIX906",
       "situacao": "MARCADA"
-    },
-    {
-      "navio": "MILA SAN",
-      "data": "01/01/2027",
-      "hora": "08:00",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX203",
-      "situacao": "PREVISTA"
     },
     {
       "navio": "MILA SAN",
@@ -36,6 +27,15 @@
       "tipo": "SAIDA",
       "porto": "RCH",
       "berco": "RCH103",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "MILA SAN",
+      "data": "01/01/2027",
+      "hora": "14:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX203",
       "situacao": "PREVISTA"
     },
     {
@@ -57,21 +57,30 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "LOG-IN DISCOVERY",
-      "data": "01/01/2027",
-      "hora": "16:31",
-      "tipo": "SAIDA",
-      "porto": "VIX",
-      "berco": "VIX204",
-      "situacao": "PREVISTA"
-    },
-    {
       "navio": "ALLIANCE DIVA",
       "data": "01/01/2027",
       "hora": "17:31",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX202",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "LOG-IN DISCOVERY",
+      "data": "01/01/2027",
+      "hora": "22:06",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX204",
+      "situacao": "PREVISTA"
+    },
+    {
+      "navio": "NONAKI",
+      "data": "01/01/2027",
+      "hora": "23:00",
+      "tipo": "SAIDA",
+      "porto": "VIX",
+      "berco": "VIX201",
       "situacao": "PREVISTA"
     },
     {
@@ -120,22 +129,13 @@
       "situacao": "PREVISTA"
     },
     {
-      "navio": "COSCO SHIPPING JIXIANG",
-      "data": "31/12/2026",
-      "hora": "20:30",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX206",
-      "situacao": "MARCADA"
-    },
-    {
       "navio": "BABITONGA BAY",
       "data": "31/12/2026",
       "hora": "22:20",
       "tipo": "ENTRADA",
       "porto": "PRM",
       "berco": "PRMPS2",
-      "situacao": "MARCADA"
+      "situacao": "INICIADA"
     }
   ]
 }
