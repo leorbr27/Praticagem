@@ -1,16 +1,7 @@
 {
-  "atualizado_em": "2027-01-01T20:33:46.860797-03:00",
+  "atualizado_em": "2027-01-01T22:29:03.651483-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
-    {
-      "navio": "SAGA FJORD",
-      "data": "01/01/2027",
-      "hora": "21:00",
-      "tipo": "SAIDA",
-      "porto": "RCH",
-      "berco": "RCH103",
-      "situacao": "MARCADA"
-    },
     {
       "navio": "STAR HANSA",
       "data": "01/01/2027",
