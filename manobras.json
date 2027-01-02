@@ -1,24 +1,15 @@
 {
-  "atualizado_em": "2027-01-02T05:23:09.189911-03:00",
+  "atualizado_em": "2027-01-02T07:46:46.821684-03:00",
   "fonte": "https://www.praticagem.org.br/manobras-previstas.html",
   "manobras": [
     {
-      "navio": "GREEN SANTOS",
-      "data": "02/01/2027",
-      "hora": "05:41",
-      "tipo": "ENTRADA",
-      "porto": "VIX",
-      "berco": "VIX203",
-      "situacao": "MARCADA"
-    },
-    {
       "navio": "NONAKI",
       "data": "02/01/2027",
-      "hora": "09:25",
+      "hora": "10:25",
       "tipo": "SAIDA",
       "porto": "VIX",
       "berco": "VIX201",
-      "situacao": "PREVISTA"
+      "situacao": "MARCADA"
     },
     {
       "navio": "NANDU ARROW",
